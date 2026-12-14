@@ -8,12 +8,14 @@
 
     display: flex;
 
+    flex-direction: column;
+
     justify-content: center;
     align-items: center;
 
-    gap: 4.2rem;
+    gap: 1.45rem;
 
-    padding: 4.2rem 3.6vw;
+    padding: clamp(5rem, 9vh, 8rem) 3.6vw;
 
     background:
         radial-gradient(
@@ -56,52 +58,25 @@
 }
 
 
-/* ===========================
-   LEFT SIDE
-=========================== */
-
-.testimonial-left {
-
-    width: min(16.8rem, 35vw);
-
-    z-index: 20;
-
-}
-
-
-.testimonial-eyebrow {
-
-    margin-bottom: .48rem;
-
-    color: #B08A32;
-
-    letter-spacing: .108rem;
-
-    font-size: .9rem;
-
-    font-weight: 600;
-
-    text-transform: uppercase;
-
-}
-
-
-.testimonial-left h2 {
-
+/* Oversized type sits behind the cards and moves at a different scroll rate. */
+.testimonial-backdrop-title {
+    position: absolute;
+    z-index: 1;
+    top: 49%;
+    left: 50%;
+    width: max-content;
+    max-width: none;
     margin: 0;
-
-    font-size: clamp(
-        1.872rem,
-        2.9952vw,
-        3.1824rem
-    );
-
-    line-height: 1.05;
-
-    font-weight: 800;
-
-    color: #171717;
-
+    color: #c7ccd7;
+    font-size: clamp(5rem, 12.4vw, 13rem);
+    font-weight: 900;
+    line-height: .85;
+    letter-spacing: -.075em;
+    white-space: nowrap;
+    user-select: none;
+    pointer-events: none;
+    transform: translate3d(-50%, calc(-50% + var(--testimonial-parallax, 0px)), 0);
+    will-change: transform;
 }
 
 
@@ -112,6 +87,8 @@
 .testimonial-stack {
 
     position: relative;
+
+    z-index: 2;
 
     width: min(15.6rem, 40vw);
 
@@ -584,9 +561,15 @@
 
     align-items: center;
 
+    justify-content: center;
+
+    position: relative;
+
+    z-index: 3;
+
     gap: .32rem;
 
-    margin-top: .9rem;
+    margin-top: .25rem;
 
 }
 
@@ -674,29 +657,9 @@
 
         flex-direction: column;
 
-        gap: 2.4rem;
+        gap: 1.2rem;
 
-        padding: 3.6rem 1.2rem;
-
-    }
-
-
-    /* --------------------------
-       LEFT SIDE
-    -------------------------- */
-
-    .testimonial-left {
-
-        width: 100%;
-
-        text-align: center;
-
-    }
-
-
-    .testimonial-loader {
-
-        justify-content: center;
+        padding: 5rem 1.2rem;
 
     }
 
@@ -722,8 +685,13 @@
 
     .testimonials {
 
-        padding: 3rem .6rem;
+        padding: 4.5rem .6rem;
 
+    }
+
+    .testimonial-backdrop-title {
+        top: 46%;
+        font-size: clamp(2.6rem, 11vw, 4rem);
     }
 
 

@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/style.css?v=20261214-stadium-divider">
 
 
     <title>Mehr version Alpha v2</title>
@@ -96,7 +96,7 @@
             Contact
         </a>
 
-        <a href="./gallery_page/gallery.html">
+        <a href="./about_us_page/about_page.html#gallery">
             Gallery
         </a>
 
@@ -135,7 +135,7 @@
             Contact
         </a>
 
-        <a href="./gallery_page/gallery.html">
+        <a href="./about_us_page/about_page.html#gallery">
             Gallery
         </a>
 
@@ -464,31 +464,7 @@
 =========================== -->
 
 <section class="testimonials">
-
-
-
-    <!-- Left Side -->
-
-    <div class="testimonial-left">
-
-        <p class="testimonial-eyebrow">
-            TESTIMONIALS
-        </p>
-
-        <h2>
-            Trusted by businesses
-            <br>
-            across industries.
-        </h2>
-
-        <div class="testimonial-loader">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-
-    </div>
+    <h2 class="testimonial-backdrop-title">TESTIMONIALS</h2>
 
 
 <!-- ===========================
@@ -840,12 +816,14 @@
 
 </div>
 
+    <div class="testimonial-loader" aria-label="Choose a testimonial"></div>
+
 </section>
 
 
 <!-- REBRANDING SECTION -->
 
-<section class="evolution_section">
+<section class="evolution_section" hidden>
     <div class="evolution_container">
 
         <div class="evolution_eyebrow">OUR EVOLUTION</div>
@@ -880,338 +858,262 @@
 PROJECTS
 ============================== -->
 
-<section class="projects-section">
-
-    <div class="projects-header">
-
-        <div class="projects-heading">
-
-            <h2>
-                Our Ventures.
-            </h2>
-
-        </div>
-
-
+<section class="projects-section" id="ventures" aria-labelledby="ventures-title">
+    <div class="ventures-heading">
+        <span class="ventures-heading-label">MEHR GLOBAL / SELECTED WORK</span>
+        <h2 id="ventures-title">Our Ventures.</h2>
     </div>
 
+    <div class="ventures-carousel" role="region" aria-roledescription="carousel" aria-label="Mehr Global projects">
+        <div class="ventures-slides" aria-live="polite">
+            <article class="venture-slide venture-slide--stc is-active" data-venture-slide role="group" aria-roledescription="slide" aria-label="Fibre Duct Laying Project, Al Wajh" aria-hidden="false">
+                <div class="venture-slide-visual venture-stc-scene" aria-hidden="true">
+                    <img class="venture-stc-logo" src="./assets/ventures/stc-logo.svg" alt="" width="1000" height="500" decoding="async">
+                    <img class="venture-stc-land" src="./assets/ventures/alwajh-foreground.png" alt="" width="1774" height="887" decoding="async">
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">STC / AL WAJH</span>
+                    <h3>Fibre duct<br><em>laying.</em></h3>
+                    <p>Red Sea Highway, Al Wajh</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="0" aria-controls="venture-case-study" aria-expanded="false">
+                        <span>Explore this project</span><span aria-hidden="true">↗</span>
+                    </button>
+                </div>
+                <span class="venture-slide-side-note">TELECOMMUNICATIONS / INFRASTRUCTURE</span>
+            </article>
 
-    <div class="projects-showcase">
+            <article class="venture-slide venture-slide--view" data-venture-slide role="group" aria-roledescription="slide" aria-label="HVAC Maintenance Works at The View Mall Riyadh" aria-hidden="true">
+                <div class="venture-slide-visual venture-view-scene" aria-hidden="true">
+                    <span class="venture-view-wordmark">THE VIEW</span>
+                    <div class="venture-view-fan"><span></span><span></span><span></span><span></span><i></i></div>
+                    <span class="venture-view-air venture-view-air--one"></span>
+                    <span class="venture-view-air venture-view-air--two"></span>
+                    <span class="venture-view-air venture-view-air--three"></span>
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">THE VIEW MALL / RIYADH</span>
+                    <h3>HVAC<br><em>maintenance.</em></h3>
+                    <p>July–September 2026 / The View Mall Riyadh</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="1" aria-controls="venture-case-study" aria-expanded="false"><span>Explore this project</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">AIR / COMFORT / CONTINUITY</span>
+            </article>
 
-        <!-- COUNTER -->
+            <article class="venture-slide venture-slide--medical" data-venture-slide role="group" aria-roledescription="slide" aria-label="Oil Testing at Prince Sultan Military Medical City" aria-hidden="true">
+                <div class="venture-slide-visual venture-medical-scene" aria-hidden="true">
+                    <span class="venture-medical-drop"></span>
+                    <div class="venture-medical-vial"><span class="venture-medical-vial-neck"></span><span class="venture-medical-fluid"></span><span class="venture-medical-glint"></span></div>
+                    <span class="venture-medical-ripple"></span>
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">PRINCE SULTAN MILITARY MEDICAL CITY</span>
+                    <h3>Oil<br><em>testing.</em></h3>
+                    <p>Electrical and mechanical equipment testing</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="2" aria-controls="venture-case-study" aria-expanded="false"><span>Explore this project</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">EQUIPMENT / TESTING / RELIABILITY</span>
+            </article>
 
-        <div class="projects-counter">
+            <article class="venture-slide venture-slide--stadium" data-venture-slide role="group" aria-roledescription="slide" aria-label="Third Party Inspection Services at King Fahad Sports Complex Riyadh" aria-hidden="true">
+                <div class="venture-slide-visual venture-stadium-scene" aria-hidden="true">
+                    <span class="venture-stadium-artwork"><img src="./assets/ventures/king-fahd-stadium-illustration.png" alt="" loading="lazy" decoding="async"></span>
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">KING FAHAD SPORTS COMPLEX / RIYADH</span>
+                    <h3>Third party<br><em>inspections.</em></h3>
+                    <p>Electrical systems / site quality surveillance</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="3" aria-controls="venture-case-study" aria-expanded="false"><span>Explore this project</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">INDEPENDENT / ONSITE / PRECISE</span>
+            </article>
 
-            <span class="projects-current">01</span>
+            <article class="venture-slide venture-slide--tower" data-venture-slide role="group" aria-roledescription="slide" aria-label="Four Seasons Hotel renovation at Kingdom Centre Riyadh" aria-hidden="true">
+                <div class="venture-slide-visual venture-tower-scene" aria-hidden="true">
+                    <svg class="venture-tower-silhouette" viewBox="0 0 320 560" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M66 0h188l-35 540H101L66 0Zm49 69 8 90c2 21 15 33 37 33s35-12 37-33l8-90h-90Z"/><path fill="currentColor" d="M90 520h140v40H90z"/></svg>
+                    <img class="venture-fs-tree" src="./assets/ventures/four-seasons-tree.svg" alt="" width="667" height="1018" decoding="async">
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">FOUR SEASONS / KINGDOM CENTRE</span>
+                    <h3>Renovating<br><em>an icon.</em></h3>
+                    <p>Civil, plumbing and restroom painting works</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="4" aria-controls="venture-case-study" aria-expanded="false"><span>Explore this project</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">HOSPITALITY / RENOVATION / RIYADH</span>
+            </article>
 
-            <span class="projects-slash">/</span>
-
-            <span class="projects-total">10</span>
-
+            <article class="venture-slide venture-slide--qiddiya" data-venture-slide role="group" aria-roledescription="slide" aria-label="FAT Inspection for Qiddiya Sport Park Project" aria-hidden="true">
+                <div class="venture-slide-visual venture-qiddiya-scene" aria-hidden="true">
+                    <img class="venture-qiddiya-logo" src="./assets/ventures/qiddiya-logo.svg" alt="" width="1000" height="1000" decoding="async">
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">QIDDIYA SPORT PARK</span>
+                    <h3>FAT<br><em>inspection.</em></h3>
+                    <p>Genset, transformer, RMU and switchgear FAT</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="5" aria-controls="venture-case-study" aria-expanded="false"><span>Explore this project</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">SPORT PARK / ACCEPTANCE / QIDDIYA</span>
+            </article>
         </div>
 
-
-        <!-- GALLERY -->
-
-        <div class="projects-viewport">
-
-            <div class="projects-track">
-
-
-                <!-- PROJECT 1 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_5.webp"
-                        alt="Project 5"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            01
-                        </span>
-
-                        <h3>
-                            Project Name
-                        </h3>
-
-                        <p>
-                            Category
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 2 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_9.webp"
-                        alt="Mehr Global venture 09"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            02
-                        </span>
-
-                        <h3>
-                            Project Name
-                        </h3>
-
-                        <p>
-                            Category
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 3 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_1.webp"
-                        alt="Project 1"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            03
-                        </span>
-
-                        <h3>
-                            Project Name
-                        </h3>
-
-                        <p>
-                            Category
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 4 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_2.webp"
-                        alt="Project 2"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            04
-                        </span>
-
-                        <h3>
-                            Project Name
-                        </h3>
-
-                        <p>
-                            Category
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 5 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_3.webp"
-                        alt="Project 3"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            05
-                        </span>
-
-                        <h3>
-                            Project Name
-                        </h3>
-
-                        <p>
-                            Category
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 6 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_4.webp"
-                        alt="Project 4"
-                        loading="lazy"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">06</span>
-
-                        <h3>Mehr Global Venture</h3>
-
-                        <p>Project showcase</p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 7 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_6.webp"
-                        alt="Mehr Global venture 06"
-                        loading="lazy"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">07</span>
-
-                        <h3>Mehr Global Venture</h3>
-
-                        <p>Project showcase</p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 8 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_7.webp"
-                        alt="Mehr Global venture 07"
-                        loading="lazy"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">08</span>
-
-                        <h3>Mehr Global Venture</h3>
-
-                        <p>Project showcase</p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 9 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_8.webp"
-                        alt="Mehr Global venture 08"
-                        loading="lazy"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">09</span>
-
-                        <h3>Mehr Global Venture</h3>
-
-                        <p>Project showcase</p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 10 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_10.webp"
-                        alt="Mehr Global venture 10"
-                        loading="lazy"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">10</span>
-
-                        <h3>Mehr Global Venture</h3>
-
-                        <p>Project showcase</p>
-
-                    </div>
-
-                </article>
-
+        <section class="venture-case-study" id="venture-case-study" aria-label="Project details" hidden>
+            <img class="venture-stadium-detail-art" src="./assets/ventures/king-fahd-stadium-illustration.png" alt="" loading="lazy" decoding="async" aria-hidden="true">
+            <div class="venture-study-bar">
+                <span>STC / PROJECT PROFILE</span>
+                <button type="button" class="venture-study-close" data-close-venture-study>Back to cover <span aria-hidden="true">↶</span></button>
             </div>
 
+            <div class="venture-study-panel venture-study-panel--stc" data-study-panel="0">
+            <div class="venture-study-layout">
+                <div class="venture-study-gallery" aria-label="STC project site photos">
+                    <figure class="venture-study-photo venture-study-photo--hero">
+                        <img src="./assets/ventures/stc-alwajh-excavator-ducts.jpeg" alt="Backhoe and orange ducts at the Al Wajh roadside worksite" loading="lazy" decoding="async">
+                        <figcaption>01 / SITE OPERATIONS</figcaption>
+                    </figure>
+                    <figure class="venture-study-photo">
+                        <img src="./assets/ventures/stc-alwajh-duct-trench.jpeg" alt="Two workers beside a trench carrying orange ducts" loading="lazy" decoding="async">
+                        <figcaption>02 / DUCT ROUTE</figcaption>
+                    </figure>
+                    <figure class="venture-study-photo">
+                        <img src="./assets/ventures/stc-alwajh-excavation-crew.jpeg" alt="Excavator and site crew working along the trench" loading="lazy" decoding="async">
+                        <figcaption>03 / FIELD TEAM</figcaption>
+                    </figure>
+                </div>
+
+                <div class="venture-study-content">
+                    <span class="venture-study-eyebrow">AL WAJH / RED SEA HIGHWAY</span>
+                    <h3 id="venture-case-study-title">Fibre duct <em>laying.</em></h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <div class="venture-study-progress" aria-label="8.2 kilometres of fibre duct laid">
+                        <strong>8.2 <span>km</span></strong>
+                        <span>Fibre duct laid</span>
+                    </div>
+                    <span class="venture-study-work">Trenching / duct placement</span>
+                </div>
+            </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--view" data-study-panel="1" hidden>
+                <div class="venture-view-detail-copy">
+                    <span class="venture-detail-kicker">THE VIEW MALL / RIYADH</span>
+                    <h3>HVAC<br>maintenance.</h3>
+                    <p class="venture-detail-period">July 2026 – September 2026</p>
+                    <ul class="venture-detail-services">
+                        <li>Robotic Inspection</li>
+                        <li>Robotic Cleaning</li>
+                        <li>Microbial Decontamination</li>
+                        <li>HVAC Deep Cleaning</li>
+                        <li>Indoor Air Quality (IAQ) Enhancement</li>
+                    </ul>
+                </div>
+                <div class="venture-view-detail-visual">
+                    <figure class="venture-view-detail-photo venture-view-detail-photo--equipment">
+                        <img src="./assets/ventures/view-mall-hvac-equipment.jpeg" alt="Maintenance team working on HVAC equipment at The View Mall" loading="lazy" decoding="async">
+                        <figcaption>01 / EQUIPMENT MAINTENANCE</figcaption>
+                    </figure>
+                    <figure class="venture-view-detail-photo venture-view-detail-photo--site">
+                        <img src="./assets/ventures/view-mall-hvac-site.jpeg" alt="HVAC maintenance work at The View Mall site" loading="lazy" decoding="async">
+                        <figcaption>02 / SITE WORKS</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--medical" data-study-panel="2" hidden>
+                <div class="venture-medical-detail-head">
+                    <span class="venture-detail-kicker">PRINCE SULTAN MILITARY MEDICAL CITY</span>
+                    <h3>Oil <em>testing.</em></h3>
+                    <p>Electrical and mechanical equipment testing.</p>
+                </div>
+                <div class="venture-medical-detail-body">
+                    <div class="venture-medical-detail-sample" aria-hidden="true"><span class="venture-medical-detail-drop"></span><span>QUALITY / ANALYSIS</span></div>
+                    <div class="venture-medical-detail-notes">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                        <div class="venture-placeholder">EQUIPMENT PHOTO TO COME</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--stadium" data-study-panel="3" hidden>
+                <div class="venture-stadium-detail-copy">
+                    <div class="venture-stadium-detail-top">
+                        <span class="venture-detail-kicker">KING FAHAD SPORTS COMPLEX / RIYADH</span>
+                        <span class="venture-stadium-detail-stamp">INDEPENDENT / ONSITE</span>
+                    </div>
+                    <h3>Third party<br><em>inspections.</em></h3>
+                    <ul class="venture-detail-services">
+                        <li>Electrical System Integrity Assessment</li>
+                        <li>Site Quality Surveillance</li>
+                        <li>Electrical Workmanship Inspection</li>
+                        <li>Installation Quality Control</li>
+                    </ul>
+                </div>
+                <div class="venture-stadium-detail-frames">
+                    <figure class="venture-stadium-detail-photo"><img src="./assets/ventures/king-fahad-sports-city-inspection-site.jpeg" alt="Inspection team at the King Fahad Sports Complex work site" loading="lazy" decoding="async"></figure>
+                    <figure class="venture-stadium-detail-photo"><img src="./assets/ventures/king-fahad-sports-city-inspection-team.jpeg" alt="Inspectors examining equipment at King Fahad Sports Complex" loading="lazy" decoding="async"></figure>
+                </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--tower" data-study-panel="4" hidden>
+                <div class="venture-tower-detail-copy">
+                    <span class="venture-detail-kicker">FOUR SEASONS / KINGDOM CENTRE</span>
+                    <h3>Renovating<br><em>an icon.</em></h3>
+                    <p>Civil and plumbing work</p>
+                    <ul class="venture-detail-services">
+                        <li>Housekeeping restroom work</li>
+                        <li>Painting work</li>
+                    </ul>
+                </div>
+                <div class="venture-tower-detail-art">
+                    <figure class="venture-tower-detail-photo venture-tower-detail-photo--main">
+                        <img src="./assets/ventures/four-seasons-renovation-works.jpeg" alt="Renovation crew working inside the Four Seasons Hotel" loading="lazy" decoding="async">
+                    </figure>
+                    <figure class="venture-tower-detail-photo">
+                        <img src="./assets/ventures/four-seasons-finishing-works.jpeg" alt="Workers carrying out interior finishing work" loading="lazy" decoding="async">
+                    </figure>
+                    <figure class="venture-tower-detail-photo">
+                        <img src="./assets/ventures/four-seasons-work-area.jpeg" alt="Cordoned renovation area at the Four Seasons Hotel" loading="lazy" decoding="async">
+                    </figure>
+                </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--qiddiya" data-study-panel="5" hidden>
+                <div class="venture-qiddiya-detail-head">
+                    <img class="venture-qiddiya-detail-logo" src="./assets/ventures/qiddiya-logo.svg" alt="Qiddiya logo" width="1000" height="1000" loading="lazy" decoding="async">
+                    <span class="venture-detail-kicker">QIDDIYA SPORT PARK</span>
+                    <h3>FAT <em>inspection.</em></h3>
+                    <ul class="venture-detail-services">
+                        <li>Genset Inspection &amp; Testing</li>
+                        <li>Power Transformer FAT</li>
+                        <li>RMU Quality Inspection</li>
+                        <li>LV/MV Switchgear FAT</li>
+                        <li>Electrical Quality Assurance &amp; Compliance</li>
+                    </ul>
+                </div>
+                <div class="venture-qiddiya-detail-track">
+                    <div class="venture-qiddiya-detail-gallery">
+                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-test-equipment.jpeg" alt="Electrical equipment prepared for factory acceptance testing" loading="lazy" decoding="async"></figure>
+                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-electrical-connections.jpeg" alt="Electrical connections set up for testing" loading="lazy" decoding="async"></figure>
+                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-power-analyzer.jpeg" alt="Power quality analyzer used during testing" loading="lazy" decoding="async"></figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <button class="venture-arrow venture-arrow--prev" type="button" aria-label="Previous project"><span aria-hidden="true">←</span></button>
+        <button class="venture-arrow venture-arrow--next" type="button" aria-label="Next project"><span aria-hidden="true">→</span></button>
+        <div class="venture-carousel-footer">
+            <div class="venture-carousel-progress" aria-label="Choose a project">
+                <button class="is-active" type="button" data-venture-go="0" aria-label="Show STC project" aria-current="true"></button>
+                <button type="button" data-venture-go="1" aria-label="Show The View Mall project"></button>
+                <button type="button" data-venture-go="2" aria-label="Show Prince Sultan Military Medical City project"></button>
+                <button type="button" data-venture-go="3" aria-label="Show King Fahad Sports Complex project"></button>
+                <button type="button" data-venture-go="4" aria-label="Show Four Seasons Hotel project"></button>
+                <button type="button" data-venture-go="5" aria-label="Show Qiddiya Sport Park project"></button>
+            </div>
         </div>
-
     </div>
-
-
-    <!-- NAVIGATION -->
-
-    <div class="projects-navigation">
-
-        <button
-            class="project-nav project-prev"
-            aria-label="Previous project"
-        >
-            ←
-        </button>
-
-        <button
-            class="project-nav project-next"
-            aria-label="Next project"
-        >
-            →
-        </button>
-
-    </div>
-
 </section>
 
-
-<!-- PROJECT IMAGE LIGHTBOX -->
-<div class="projects-lightbox" id="projectsLightbox" aria-hidden="true">
-    <div class="projects-lightbox-dialog" role="dialog" aria-modal="true" aria-label="Expanded project image">
-        <button class="projects-lightbox-close" type="button" aria-label="Close expanded image">&times;</button>
-        <img class="projects-lightbox-image" src="" alt="">
-        <p class="projects-lightbox-caption"></p>
-    </div>
-</div>
-
-    <!-- ==========================
+<!-- ==========================
 MIIKU CHAN
 ========================== -->
 
@@ -1311,7 +1213,7 @@ MIIKU CHAN
     <!-- FULL SECTION BACKGROUND -->
     <img
         class="contact-bg"
-        src="./assets/section_imgs/contact_riyadh.webp"
+        src="./assets/section_imgs/contact_saudi_riyadh_nightscape.png"
         alt=""
         data-office-background="saudi"
     >
@@ -1688,3 +1590,8 @@ MIIKU CHAN
 </body>
 
 </html>
+
+
+
+
+\n

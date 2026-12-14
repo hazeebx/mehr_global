@@ -735,7 +735,7 @@ const contactBackground =
     document.querySelector(".contact-bg");
 
 const officeBackgrounds = {
-    saudi: "./assets/section_imgs/contact_riyadh.webp",
+    saudi: "./assets/section_imgs/contact_saudi_riyadh_nightscape.png",
     canada: "./assets/section_imgs/contact_canada.webp",
     australia: "./assets/section_imgs/contact_australia.webp",
     india: "./assets/section_imgs/contact_india.webp"

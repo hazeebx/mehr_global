@@ -17,13 +17,6 @@ const projectsPrev =
 const projectsNext =
     document.querySelector(".project-next");
 
-const projectsCurrent =
-    document.querySelector(".projects-current");
-
-const projectsTotal =
-    document.querySelector(".projects-total");
-
-
 if (
     projectsTrack &&
     projectsViewport &&
@@ -33,15 +26,6 @@ if (
 ) {
 
     let currentIndex = 0;
-
-
-    /* ==============================
-    TOTAL
-    ============================== */
-
-    projectsTotal.textContent =
-        String(projectsSlides.length)
-            .padStart(2, "0");
 
 
     /* ==============================
@@ -71,10 +55,16 @@ if (
             projectsSlides.length - visibleSlides
         );
 
+        const maxOffset = Math.max(
+            0,
+            projectsTrack.scrollWidth - projectsViewport.clientWidth
+        );
+
         return {
             slideWidth,
             gap,
-            maxIndex
+            maxIndex,
+            maxOffset
         };
     }
 
@@ -84,18 +74,14 @@ if (
         const {
             slideWidth,
             gap,
-            maxIndex
+            maxIndex,
+            maxOffset
         } = getCarouselState();
 
         currentIndex = Math.min(currentIndex, maxIndex);
 
         projectsTrack.style.transform =
-            `translateX(-${currentIndex * (slideWidth + gap)}px)`;
-
-
-        projectsCurrent.textContent =
-            String(currentIndex + 1)
-                .padStart(2, "0");
+            `translateX(-${Math.min(currentIndex * (slideWidth + gap), maxOffset)}px)`;
 
 
         projectsPrev.disabled =
@@ -263,3 +249,18 @@ if (
         }
     });
 }
+
+const brochureToggle = document.querySelector(".ventures-brochure-toggle");
+const brochure = document.getElementById("venturesBrochure");
+
+if (brochureToggle && brochure) {
+    const toggleLabel = brochureToggle.querySelector(".ventures-brochure-toggle-label");
+
+    brochureToggle.addEventListener("click", () => {
+        const opening = brochure.hidden;
+        brochure.hidden = !opening;
+        brochureToggle.setAttribute("aria-expanded", String(opening));
+        toggleLabel.textContent = opening ? "Close project portfolio" : "Explore our projects";
+    });
+}
+

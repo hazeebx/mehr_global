@@ -7,6 +7,7 @@ import "./prefetch_global.js";
 import "./clients.js";
 import "./testimonials.js";
 import "./evolution.js";
-import "./projects.js";
 import "./miiku_chan.js";
 import "./contact.js";
+import "./ventures_parallax.js";
+

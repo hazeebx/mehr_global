@@ -2,6 +2,98 @@
    ABOUT — SHARED
 ========================================================= */
 
+.founders {
+    padding: clamp(2rem, 4vw, 4rem) 4vw;
+    background: #fff;
+    color: #1c1c1c;
+}
+
+.founders-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1rem, 2vw, 2rem);
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.founders-column {
+    min-width: 0;
+}
+
+.founders-heading {
+    text-align: left;
+}
+
+.founders-heading .about-eyebrow {
+    margin-bottom: 0;
+    color: #a87500;
+}
+
+.founders-portraits {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: clamp(2rem, 3vw, 3rem) clamp(.5rem, 1vw, 1.25rem);
+    margin: 2rem auto 0;
+}
+
+.founder {
+    grid-column: span 2;
+    min-width: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.founder-four { grid-column: 2 / span 2; }
+.founder-five { grid-column: 4 / span 2; }
+
+.founder::before {
+    content: "";
+    display: block;
+    width: min(72%, 115px);
+    aspect-ratio: 14.307875 / 15.30624;
+    margin: 0 auto -58%;
+    background: url("../../assets/founders/orange-icon.svg") center / contain no-repeat;
+    transform: rotate(-12deg);
+}
+
+.founder:nth-child(even)::before { transform: rotate(12deg); }
+
+.founder img {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: clamp(160px, 16vw, 220px);
+    object-fit: contain;
+    object-position: center bottom;
+    filter: grayscale(1);
+}
+
+.founder figcaption {
+    margin-top: .6rem;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+@media (max-width: 800px) {
+    .founders-layout { grid-template-columns: minmax(0, 1fr); }
+    .founders-column-open { display: none; }
+}
+
+@media (max-width: 700px) {
+    .founders-portraits { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 1rem; }
+    .founder, .founder-four, .founder-five { grid-column: auto; }
+    .founder-five { grid-column: 1 / -1; width: min(100%, 280px); justify-self: center; }
+    .founder img { height: clamp(190px, 38vw, 280px); }
+    .founder::before { width: min(75%, 140px); }
+}
+
+@media (max-width: 420px) {
+    .founders-portraits { column-gap: .5rem; }
+    .founder img { height: 190px; }
+    .founder figcaption { font-size: 1rem; }
+}
+
 .about-eyebrow {
 
     margin: 0 0 1.2rem;
@@ -597,6 +689,65 @@
     line-height: 1.8;
 }
 
+
+/* =========================================================
+   GALLERY
+========================================================= */
+
+.about-gallery {
+    padding: 5rem 6vw;
+    background: #fff;
+    color: #111;
+    scroll-margin-top: 1.5rem;
+}
+
+html { scroll-behavior: smooth; }
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+}
+
+.about-gallery-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.about-gallery h2 {
+    margin: 0 0 2rem;
+    font-size: clamp(2rem, 3.4vw, 3.5rem);
+    letter-spacing: -.05em;
+}
+
+.about-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: .8rem;
+}
+
+.about-gallery-grid img,
+.about-gallery-placeholder {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: .4rem;
+}
+
+.about-gallery-placeholder {
+    background: #f2f2f2;
+}
+
+@media (max-width: 900px) {
+    .about-gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    .about-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
 
 /* =========================================================
    FEATURE IMAGE

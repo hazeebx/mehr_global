@@ -8,6 +8,25 @@ if (stack) {
 
     const cards = [...stack.querySelectorAll(".testimonial-card")];
     const loader = document.querySelector(".testimonial-loader");
+    const section = stack.closest(".testimonials");
+    const backdropTitle = section?.querySelector(".testimonial-backdrop-title");
+
+    if (backdropTitle && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        let parallaxFrame = 0;
+        const updateBackdrop = () => {
+            parallaxFrame = 0;
+            const bounds = section.getBoundingClientRect();
+            const distance = bounds.top + bounds.height / 2 - window.innerHeight / 2;
+            const shift = Math.max(-90, Math.min(90, -distance * 0.16));
+            backdropTitle.style.setProperty("--testimonial-parallax", `${shift.toFixed(1)}px`);
+        };
+        const scheduleBackdrop = () => {
+            if (!parallaxFrame) parallaxFrame = requestAnimationFrame(updateBackdrop);
+        };
+        window.addEventListener("scroll", scheduleBackdrop, { passive: true });
+        window.addEventListener("resize", scheduleBackdrop);
+        updateBackdrop();
+    }
 
     let currentIndex = 0;
     let paused = false;
