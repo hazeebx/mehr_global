@@ -7,7 +7,7 @@ import "./prefetch_global.js";
 import "./clients.js";
 import "./testimonials.js?v=arabic-pages";
 import "./evolution.js";
-import "./miiku_chan.js?v=arabic-pages";
+import "./miiku_chan.js?v=arabic-brand";
 import "./contact.js?v=arabic-pages";
 import "./ventures_parallax.js?v=arabic-pages";
 

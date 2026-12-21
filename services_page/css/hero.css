@@ -27,7 +27,6 @@ body {
 .services-hero.hero > #c {
     position: absolute;
     inset: 0;
-    opacity: .28;
     pointer-events: none;
 }
 

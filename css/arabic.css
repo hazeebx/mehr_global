@@ -12,8 +12,9 @@ body {
 }
 
 .header .nav-right {
-    margin-left: 0;
-    margin-inline-start: auto;
+    order: -1;
+    margin-right: 0;
+    margin-left: auto;
 }
 
 .hero-left h1,

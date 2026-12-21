@@ -9,7 +9,6 @@
 .about-intro > #c {
     position: absolute;
     inset: 0;
-    opacity: .28;
     pointer-events: none;
 }
 
@@ -172,6 +171,9 @@
 }
 
 .founder-designation {
+    display: grid;
+    align-content: center;
+    min-block-size: 2.6em;
     color: #695336;
     font-size: .75rem;
     line-height: 1.3;

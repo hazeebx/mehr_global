@@ -286,13 +286,14 @@
 /* LANGUAGE */
 
 .mobile-nav .mobile-language {
-
-    margin-top: 1rem;
-
+    position: absolute;
+    top: 20px;
+    right: 4.5rem;
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
     font-size: 1rem;
-
     color: #f0e3b8;
-
 }
 
 

@@ -1,7 +1,7 @@
 @import url("loading_screen.css");
 @import url("hero.css");
 @import url("services_section.css");
-@import url("header.css");
+@import url("header.css?v=language-right");
 @import url("clients.css?v=clients-balanced");
 @import url("metrics.css?v=20261214-impact-speed");
 @import url("testimonials.css");
