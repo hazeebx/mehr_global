@@ -14,6 +14,8 @@ console.log("=================================");
 const contactForm =
     document.getElementById("contactForm");
 
+const isArabicContact = document.documentElement.lang === "ar";
+
 console.log(
     "Contact form element:",
     contactForm
@@ -370,7 +372,7 @@ if (contactForm) {
                 if (formStatus) {
 
                     formStatus.textContent =
-                        "Please check the highlighted fields.";
+                        isArabicContact ? "يرجى مراجعة الحقول المحددة." : "Please check the highlighted fields.";
 
                     formStatus.className =
                         "form-status error";
@@ -545,7 +547,7 @@ if (contactForm) {
                     if (formStatus) {
 
                         formStatus.textContent =
-                            "Message sent successfully.";
+                            isArabicContact ? "أُرسلت رسالتك بنجاح." : "Message sent successfully.";
 
                         formStatus.className =
                             "form-status success";
@@ -556,7 +558,7 @@ if (contactForm) {
                     if (submitText) {
 
                         submitText.textContent =
-                            "SENT ✓";
+                            isArabicContact ? "تم الإرسال ✓" : "SENT ✓";
 
                         submitText.style.display =
                             "inline";
@@ -580,7 +582,7 @@ if (contactForm) {
                         if (submitText) {
 
                             submitText.textContent =
-                                "SUBMIT";
+                                isArabicContact ? "إرسال" : "SUBMIT";
 
                         }
 
@@ -660,7 +662,7 @@ if (contactForm) {
                 if (formStatus) {
 
                     formStatus.textContent =
-                        "Couldn't send your message. Please try again.";
+                        isArabicContact ? "تعذّر إرسال رسالتك. يرجى المحاولة مرة أخرى." : "Couldn't send your message. Please try again.";
 
                     formStatus.className =
                         "form-status error";
@@ -736,9 +738,9 @@ const contactBackground =
 
 const officeBackgrounds = {
     saudi: "./assets/section_imgs/contact_saudi_riyadh_nightscape.png",
-    canada: "./assets/section_imgs/contact_canada.webp",
-    australia: "./assets/section_imgs/contact_australia.webp",
-    india: "./assets/section_imgs/contact_india.webp"
+    canada: "./assets/section_imgs/contact_canada_gold.webp",
+    australia: "./assets/section_imgs/contact_australia_gold.webp",
+    india: "./assets/section_imgs/contact_india_gold.webp"
 };
 
 let backgroundRequest = 0;
@@ -818,11 +820,12 @@ if (officeTabs.length && officePanels.length) {
 
             event.preventDefault();
 
+            const nextKey = getComputedStyle(tab).direction === "rtl" ? "ArrowLeft" : "ArrowRight";
             const nextIndex = event.key === "Home"
                 ? 0
                 : event.key === "End"
                     ? officeTabs.length - 1
-                    : (index + (event.key === "ArrowRight" ? 1 : -1) + officeTabs.length) % officeTabs.length;
+                    : (index + (event.key === nextKey ? 1 : -1) + officeTabs.length) % officeTabs.length;
 
             officeTabs[nextIndex].focus();
             showOffice(officeTabs[nextIndex].dataset.office);

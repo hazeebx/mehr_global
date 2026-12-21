@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width,initial-scale=1"
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="./css/style.css?v=services-hero-compact"
+    >
+
+    <title>الخدمات | مِهر العالمية</title>
+
+    <link rel="alternate" hreflang="en" href="services.html">
+    <link rel="alternate" hreflang="ar" href="services_ar.html">
+    <link rel="stylesheet" href="../css/arabic.css?v=1">
+    <script type="module" src="../js/language.js?v=1"></script>
+</head>
+
+
+<body class="services-page">
+
+
+
+<!-- =========================================================
+     HEADER
+     ========================================================= -->
+
+<header class="header">
+
+    <!-- Main Navigation -->
+
+    <nav class="nav-left">
+
+        <a
+            href="../mehr_ar_text_only.html"
+        >
+            الرئيسية
+        </a>
+
+        <a href="../about_us_page/about_ar.html">
+            من نحن
+        </a>
+
+        <a href="services_ar.html" aria-current="page">
+            الخدمات
+        </a>
+
+
+        <a href="../mehr_ar_text_only.html#contact_section">
+            تواصل معنا
+        </a>
+
+
+        <a href="../about_us_page/about_ar.html#gallery">
+            المعرض
+        </a>
+
+    </nav>
+
+
+    <!-- Right Side -->
+
+    <div class="nav-right">
+
+        <a href="services.html" class="language" hreflang="en" lang="en" dir="ltr">English</a>
+
+    </div>
+
+</header>
+
+
+<main>
+    <section class="hero services-hero" aria-labelledby="services-title">
+        <canvas id="c" aria-hidden="true"></canvas>
+        <div class="services-hero-content">
+            <h1 id="services-title">خدماتنا.</h1>
+            <p>تعرّف على كيفية دعم مِهر لعملياتك، من نظم الإدارة وتقنية المعلومات إلى المقاولات والتصميم.</p>
+        </div>
+    </section>
+
+<section class="services-layout" aria-label="تصفح الخدمات">
+
+    <aside class="service-master-nav">
+
+        <div class="master-tabs" role="tablist" aria-label="الخدمات">
+            <button class="master-tab" data-service="iso" type="button">
+                <span class="master-tab-dot"></span>
+                <span>ISO</span>
+            </button>
+
+            <button class="master-tab active" data-service="it" type="button">
+                <span class="master-tab-dot"></span>
+                <span>تقنية المعلومات</span>
+            </button>
+
+            <button class="master-tab" data-service="contracting" type="button">
+                <span class="master-tab-dot"></span>
+                <span>المقاولات</span>
+            </button>
+
+            <button class="master-tab is-disabled" data-service="training" type="button" disabled aria-disabled="true" title="التدريب غير متاح مؤقتًا">
+                <span class="master-tab-dot"></span>
+                <span>التدريب</span>
+            </button>
+
+            <button class="master-tab" data-service="api" type="button">
+                <span class="master-tab-dot"></span>
+                <span>API</span>
+            </button>
+
+            <button class="master-tab" data-service="design" type="button">
+                <span class="master-tab-dot"></span>
+                <span>التصميم</span>
+            </button>
+
+            <button class="master-tab" data-service="saas" type="button">
+                <span class="master-tab-dot"></span>
+                <span>SaaS</span>
+            </button>
+        </div>
+    </aside>
+
+
+    <section class="service-stage">
+
+        <!-- =====================================================
+             IT
+        ====================================================== -->
+        <section class="service-panel active" data-panel="it">
+            <div class="explorer">
+
+                <aside class="explorer-sidebar">
+                    <div class="explorer-sidebar-head">
+                        <h2>خدمات تقنية المعلومات</h2>
+                        <p>استكشف حلولنا التقنية وقدراتنا الرقمية.</p>
+                    </div>
+
+                    <label class="search-box">
+                        <span>⌕</span>
+                        <input id="itSearch" type="search" placeholder="ابحث في خدمات تقنية المعلومات…" aria-label="البحث في خدمات تقنية المعلومات">
+                    </label>
+
+                    <div class="explorer-list" id="itList"></div>
+                </aside>
+
+                <article class="explorer-content">
+                    <div class="content-top">
+                        <div>
+                            <div class="eyebrow" id="itEyebrow">خدمات تقنية المعلومات</div>
+                            <h2 id="itTitle">البنية التحتية لتقنية المعلومات</h2>
+                            <h3 id="itSubtitle">الشبكات والأنظمة</h3>
+                            <div class="accent-line"></div>
+                            <p id="itDescription"></p>
+                        </div>
+
+                        <img id="itImage" class="hero-image" alt="">
+                    </div>
+
+                    <div class="content-bottom">
+                        <div>
+                            <h3 class="section-title">أبرز القدرات</h3>
+                            <div class="check-grid" id="itCapabilities"></div>
+                        </div>
+
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             ISO
+        ====================================================== -->
+        <section class="service-panel" data-panel="iso">
+            <div class="explorer">
+
+                <aside class="explorer-sidebar">
+                    <div class="explorer-sidebar-head">
+                        <h2>معايير الأيزو</h2>
+                        <p>تصفح مجموعتنا من معايير الأيزو وشهاداتها.</p>
+                    </div>
+
+                    <label class="search-box">
+                        <span>⌕</span>
+                        <input id="isoSearch" type="search" placeholder="ابحث في معايير الأيزو…" aria-label="البحث في معايير الأيزو">
+                    </label>
+
+                    <div class="explorer-list" id="isoList"></div>
+                </aside>
+
+                <article class="explorer-content">
+                    <div class="content-top">
+                        <div>
+                            <div class="eyebrow">شهادات الأيزو</div>
+                            <h2 id="isoTitle">ISO 9001:2015</h2>
+                            <h3 id="isoSubtitle">نظام إدارة الجودة</h3>
+                            <div class="accent-line"></div>
+                            <p id="isoDescription"></p>
+                        </div>
+
+                        <img id="isoImage" class="hero-image" alt="">
+                    </div>
+
+                    <div class="content-bottom">
+                        <div>
+                            <h3 class="section-title">أبرز الفوائد</h3>
+                            <div class="check-grid" id="isoBenefits"></div>
+                        </div>
+
+                        <div class="consultation-card">
+                            <div class="consultation-arrow">▣</div>
+                            <h4>هل أنت جاهز للحصول على الشهادة؟</h4>
+                            <p>يساعدك خبراؤنا في الحصول على شهادة الأيزو.</p>
+                            <button type="button">اطلب استشارة ←</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+<!-- =====================================================
+     CONTRACTING
+====================================================== -->
+<section class="service-panel" data-panel="contracting">
+
+    <div class="explorer">
+
+        <aside class="explorer-sidebar">
+
+            <div class="explorer-sidebar-head">
+                <h2>خدمات المقاولات</h2>
+                <p>
+                    استكشف خدمات التشغيل والصيانة ودعم المرافق.
+                </p>
+            </div>
+
+            <label class="search-box">
+                <span>⌕</span>
+                <input
+                    id="contractingSearch"
+                    type="search"
+                    placeholder="ابحث في خدمات المقاولات…"
+                    aria-label="البحث في خدمات المقاولات"
+                >
+            </label>
+
+            <div
+                class="explorer-list"
+                id="contractingList"
+            ></div>
+
+        </aside>
+
+
+        <article class="explorer-content">
+
+            <div class="content-top">
+
+                <div>
+
+                    <div
+                        class="eyebrow"
+                        id="contractingEyebrow"
+                    >
+                        خدمات المقاولات
+                    </div>
+
+                    <h2 id="contractingTitle">
+                        خدمات صيانة أنظمة التكييف
+                    </h2>
+
+                    <h3 id="contractingSubtitle">
+                        التدفئة والتهوية وتكييف الهواء
+                    </h3>
+
+                    <div class="accent-line"></div>
+
+                    <p id="contractingDescription"></p>
+
+                </div>
+
+
+                <img
+                    id="contractingImage"
+                    class="hero-image"
+                    alt=""
+                >
+
+            </div>
+
+
+            <div class="content-bottom">
+
+                <div>
+
+                    <h3 class="section-title">
+                        أبرز الخدمات
+                    </h3>
+
+                    <div
+                        class="check-grid"
+                        id="contractingCapabilities"
+                    ></div>
+
+                </div>
+
+
+                <div class="consultation-card">
+
+                    <div class="consultation-arrow">
+                        ↗
+                    </div>
+
+                    <h4>
+                        هل تحتاج إلى دعم لمرافقك؟
+                    </h4>
+
+                    <p>
+                        تحدث إلى فريق المقاولات حول متطلبات التشغيل والصيانة.
+                    </p>
+
+                    <a class="consultation-link" href="../mehr_ar_text_only.html#contact_section">
+                        ناقش مشروعك ←
+                    </a>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+        <!-- =====================================================
+             TRAINING
+        ====================================================== -->
+        <section class="service-panel" data-panel="training">
+            <div class="simple-service">
+                <div class="training-heading">
+                    <div>
+                        <div class="eyebrow">التدريب والتطوير</div>
+                        <h2>مهارات تساعد<br><span>الناس على التقدم.</span></h2>
+                    </div>
+                    <p>برامج تدريبية للفرق والمهنيين تركز على التطبيق العملي.</p>
+                </div>
+
+                <div class="training-layout">
+                    <article class="training-feature">
+                        <div class="course-meta"><span>البرنامج المميز</span><span>5 أيام</span></div>
+                        <div class="course-symbol">T</div>
+                        <h3>نظم الإدارة<br>كبير المدققين</h3>
+                        <p>برنامج عملي يغطي التخطيط للتدقيق وجمع الأدلة وإعداد التقارير والتحسين المستمر.</p>
+                        <div class="course-tags"><span>شهادة</span><span>مدرب مباشر</span><span>تمارين عملية</span></div>
+                        <button class="dark-button" type="button">عرض البرنامج ←</button>
+                    </article>
+
+                    <div class="course-list">
+                        <article><span>01</span><div><small>الجودة</small><h4>التدقيق الداخلي وفق ISO 9001</h4><p>يومان · بإشراف مدرب</p></div><b>→</b></article>
+                        <article><span>02</span><div><small>السلامة</small><h4>التوعية بمعيار ISO 45001</h4><p>يوم واحد · تدريب للفرق</p></div><b>→</b></article>
+                        <article><span>03</span><div><small>البيئة</small><h4>تطبيق ISO 14001</h4><p>3 أيام · ورشة عمل تطبيقية</p></div><b>→</b></article>
+                        <article><span>04</span><div><small>الأمن</small><h4>أساسيات أمن المعلومات</h4><p>يومان · بإشراف مدرب</p></div><b>→</b></article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+       <!-- =====================================================
+     API
+====================================================== -->
+
+<section class="service-panel" data-panel="api">
+
+    <div class="explorer">
+
+        <!-- API SIDEBAR -->
+        <aside class="explorer-sidebar">
+
+            <div class="explorer-sidebar-head">
+                <h2>خدمات API</h2>
+                <p>استكشف معايير API وشهاداتها وبرامجها المتخصصة.</p>
+            </div>
+
+            <label class="search-box">
+                <span>⌕</span>
+                <input
+                    id="apiSearch"
+                    type="search"
+                    placeholder="ابحث في خدمات API…"
+                    aria-label="البحث في خدمات API"
+                >
+            </label>
+
+            <div
+                class="explorer-list"
+                id="apiList"
+            ></div>
+
+        </aside>
+
+
+        <!-- API CONTENT -->
+        <article class="explorer-content">
+
+            <div class="content-top">
+
+                <div>
+
+                    <div class="eyebrow">
+                        خدمات API
+                    </div>
+
+                    <h2 id="apiTitle">
+                        API Spec Q1
+                    </h2>
+
+                    <h3 id="apiSubtitle">
+                        نظام إدارة الجودة
+                    </h3>
+
+                    <div class="accent-line"></div>
+
+                    <p id="apiDescription"></p>
+
+                </div>
+
+
+                <img
+                    id="apiImage"
+                    class="hero-image"
+                    alt=""
+                >
+
+            </div>
+
+
+            <div class="content-bottom">
+
+                <div>
+
+                    <h3 class="section-title">
+                        أبرز القدرات
+                    </h3>
+
+                    <div
+                        class="check-grid"
+                        id="apiCapabilities"
+                    ></div>
+
+                </div>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+        <!-- =====================================================
+             DESIGN
+        ====================================================== -->
+        <section class="service-panel" data-panel="design">
+            <div class="design-service">
+                <header class="design-service-heading">
+                    <div class="design-service-heading-copy">
+                        <div class="eyebrow">التصميم</div>
+                        <h2>حلول إبداعية بأثر رقمي.</h2>
+                    </div>
+                    <section class="design-cta">
+                        <a href="../mehr_ar_text_only.html#contact_section">تواصل معنا <span aria-hidden="true">→</span></a>
+                    </section>
+                </header>
+
+                <div class="design-card-grid">
+                    <article class="design-card">
+                        <div class="design-card-overview">
+                            <div class="design-card-icon" aria-hidden="true">
+                                <img src="../assets/design_services_icons/web_design.svg" alt="">
+                            </div>
+                            <h3>تصميم المواقع</h3>
+                            <p>مواقع حديثة ومتجاوبة تعكس هويتك وتتفاعل مع جمهورك.</p>
+                            <ul>
+                                <li>تصميم مخصص لتجربة المستخدم وواجهاته</li>
+                                <li>تصاميم متجاوبة تبدأ بالجوال</li>
+                                <li>أسس تدعم تحسين الظهور في محركات البحث</li>
+                                <li>دمج أنظمة إدارة المحتوى</li>
+                            </ul>
+                            <img src="../assets/design_services_thumbnails/web_design_thumbnail.webp" alt="تصميم موقع متجاوب معروض على أجهزة مختلفة">
+                            <button class="design-card-toggle" type="button" aria-expanded="false">اعرف المزيد <span aria-hidden="true">→</span></button>
+                        </div>
+                        <div class="design-card-detail" aria-hidden="true">
+                            <span class="design-detail-label">تصميم المواقع</span>
+                            <h3>تصميم يسهل استخدامه وتذكّره.</h3>
+                            <p>نحوّل أهدافك إلى حضور رقمي واضح برسائل مفهومة ومسارات سهلة الاستخدام وهوية بصرية تناسب كل شاشة.</p>
+                            <p>من المخطط الأولي إلى الإطلاق، نعمل معك لاتخاذ قرارات عملية تراعي الأشخاص الذين تريد الوصول إليهم.</p>
+                            <button class="design-card-back" type="button">العودة إلى النظرة العامة →</button>
+                        </div>
+                    </article>
+
+                    <article class="design-card">
+                        <div class="design-card-overview">
+                            <div class="design-card-icon" aria-hidden="true">
+                                <img src="../assets/design_services_icons/full_stack.svg" alt="">
+                            </div>
+                            <h3>تطوير الواجهات والأنظمة الخلفية</h3>
+                            <p>تطبيقات ويب متكاملة بواجهات قابلة للتوسع وأنظمة خلفية تدعمها.</p>
+                            <ul>
+                                <li>تطبيقات ويب مخصصة</li>
+                                <li>تطوير الواجهات والأنظمة الخلفية</li>
+                                <li>تصميم قواعد البيانات</li>
+                                <li>واجهات برمجة التطبيقات وعمليات التكامل</li>
+                            </ul>
+                            <img src="../assets/design_services_thumbnails/full_stack_thumbnail.webp" alt="مساحة عمل لتطوير التطبيقات المتكاملة">
+                            <button class="design-card-toggle" type="button" aria-expanded="false">اعرف المزيد <span aria-hidden="true">→</span></button>
+                        </div>
+                        <div class="design-card-detail" aria-hidden="true">
+                            <span class="design-detail-label">تطوير الواجهات والأنظمة الخلفية</span>
+                            <h3>تقنية تدعم المرحلة المقبلة من نموك.</h3>
+                            <p>نبني منتجات رقمية موثوقة تناسب طريقة عمل فريقك، ونربط الواجهات بالأنظمة والبيانات وسير العمل.</p>
+                            <p>نخطط لكل مشروع ليكون سهل الاستخدام اليوم وقابلًا للتطوير غدًا، بحيث يتوسع مع أعمالك.</p>
+                            <button class="design-card-back" type="button">العودة إلى النظرة العامة →</button>
+                        </div>
+                    </article>
+
+                    <article class="design-card">
+                        <div class="design-card-overview">
+                            <div class="design-card-icon" aria-hidden="true">
+                                <img src="../assets/design_services_icons/brand_identity.svg" alt="">
+                            </div>
+                            <h3>الهوية البصرية</h3>
+                            <p>هوية مميزة تسهل معرفة علامتك وتعزز مصداقيتها وثقة عملائها.</p>
+                            <ul>
+                                <li>تصميم الشعارات</li>
+                                <li>أنظمة الهوية البصرية</li>
+                                <li>بطاقات الأعمال والمطبوعات المكتبية</li>
+                                <li>دليل الهوية</li>
+                            </ul>
+                            <img src="../assets/design_services_thumbnails/brand_design.webp" alt="عرض تقديمي لتصميم هوية بصرية">
+                            <button class="design-card-toggle" type="button" aria-expanded="false">اعرف المزيد <span aria-hidden="true">→</span></button>
+                        </div>
+                        <div class="design-card-detail" aria-hidden="true">
+                            <span class="design-detail-label">الهوية البصرية</span>
+                            <h3>هوية تعبّر عن رؤيتك.</h3>
+                            <p>العلامة القوية تحافظ على اتساقها عبر القنوات. نصمم عناصرها البصرية واللغوية كي يستطيع فريقك استخدامها بثقة.</p>
+                            <p>والنتيجة هوية مرنة تشبهك، من الانطباع الأول إلى أصغر التفاصيل اليومية.</p>
+                            <button class="design-card-back" type="button">العودة إلى النظرة العامة →</button>
+                        </div>
+                    </article>
+
+                    <article class="design-card">
+                        <div class="design-card-overview">
+                            <div class="design-card-icon" aria-hidden="true">
+                                <img src="../assets/design_services_icons/marketing_design.svg" alt="">
+                            </div>
+                            <h3>التصميم التسويقي</h3>
+                            <p>مواد لافتة توصل رسالتك بوضوح وتدعم أهدافك.</p>
+                            <ul>
+                                <li>الكتيبات والملفات التعريفية للشركات</li>
+                                <li>المنشورات والملصقات</li>
+                                <li>العروض التقديمية</li>
+                                <li>تصاميم منصات التواصل الاجتماعي</li>
+                            </ul>
+                            <img src="../assets/design_services_thumbnails/marketing_design.webp" alt="مواد تصميم الحملات التسويقية">
+                            <button class="design-card-toggle" type="button" aria-expanded="false">اعرف المزيد <span aria-hidden="true">→</span></button>
+                        </div>
+                        <div class="design-card-detail" aria-hidden="true">
+                            <span class="design-detail-label">التصميم التسويقي</span>
+                            <h3>رسالة واضحة تلفت الانتباه.</h3>
+                            <p>نصمم الحملات والمواد التسويقية كي تعبّر عن أفكارك بوضوح، في العروض والاجتماعات والمنصات الرقمية والمطبوعات.</p>
+                            <p>نحرص على أن تنسجم كل قطعة مع هويتك، ويسهل فهمها وتترك انطباعًا لدى جمهورك.</p>
+                            <button class="design-card-back" type="button">العودة إلى النظرة العامة →</button>
+                        </div>
+                    </article>
+                </div>
+
+                <section class="design-value-strip" aria-label="لماذا تختار خدمات التصميم من مِهر العالمية؟">
+                    <div><strong>لماذا تعمل معنا؟</strong><span>تصميم مدروس يخدم أهدافك.</span></div>
+                    <div><strong>التركيز على العميل</strong><span>نراعي جمهورك وأولوياتك ووتيرة عملك.</span></div>
+                    <div><strong>الجودة والموثوقية</strong><span>تنفيذ دقيق من الفكرة إلى التسليم.</span></div>
+                    <div><strong>حلول قابلة للتوسع</strong><span>أنظمة تتطور مع نمو أعمالك.</span></div>
+                </section>
+
+            </div>
+        </section>
+
+
+        <!-- =====================================================
+             SAAS
+        ====================================================== -->
+        <section class="service-panel" data-panel="saas">
+            <div class="saas-service">
+                <header class="saas-service-heading">
+                    <div class="eyebrow">منتجاتنا السحابية</div>
+                    <h2>أدوات تناسب طريقة عمل الفرق.</h2>
+                     </header>
+
+                <article class="saas-product-card" id="isoft-details">
+                    <div class="saas-product-copy">
+                        <span class="saas-product-status">المنتج المميز</span>
+                        <h3>iSoft</h3>
+                        <p>منصة تربط العمليات وتمنح الفرق رؤية أوضح للأفراد والإجراءات والأداء في مكان واحد.</p>
+                        <div class="saas-product-points">
+                            <span>إدارة سير العمل من مكان واحد</span>
+                            <span>متابعة الأداء لحظيًا</span>
+                            <span>مصممة للفرق المتنامية</span>
+                        </div>
+                        <a class="saas-demo-button" href="../mehr_ar_text_only.html#contact_section">اطلب عرضًا توضيحيًا <span aria-hidden="true">→</span></a>
+                    </div>
+
+                    <figure class="saas-product-visual" data-saas-carousel aria-label="معاينات منصة iSoft" aria-roledescription="carousel">
+                        <div class="saas-carousel-track">
+                            <img class="saas-carousel-slide is-active" src="../assets/saas_preview_pics/saas_1_1.webp" alt="لوحة iSoft تعرض مخططات التدقيق وإدارة التغيير والمخاطر" aria-hidden="false" role="button" tabindex="0" aria-label="تكبير معاينة لوحة iSoft">
+                            <img class="saas-carousel-slide" src="../assets/saas_preview_pics/saas_1_2.webp" alt="واجهة سجلات إدارة المخاطر في iSoft" aria-hidden="true" role="button" tabindex="-1" aria-label="تكبير معاينة إدارة المخاطر في iSoft">
+                        </div>
+                        <button class="saas-carousel-control saas-carousel-previous" type="button" aria-label="عرض معاينة iSoft السابقة">←</button>
+                        <button class="saas-carousel-control saas-carousel-next" type="button" aria-label="عرض معاينة iSoft التالية">→</button>
+                        <span class="saas-carousel-status" aria-live="polite">1 / 2</span>
+                        <figcaption><span>معاينة منصة iSoft</span></figcaption>
+                    </figure>
+                </article>
+
+                <section class="saas-future" id="saas-future" aria-labelledby="saas-future-title">
+                    <div class="saas-future-copy">
+                        <span class="saas-future-kicker">قيد التطوير</span>
+                        <h3 id="saas-future-title">المزيد من المنتجات السحابية قريبًا.</h3>
+                        <p>نعمل على تطوير منتجات برمجية للفرق الحديثة، وسنضيفها إلى هذا القسم عند إطلاقها.</p>
+                    </div>
+                    <div class="saas-future-canvas" aria-hidden="true">
+                        <span></span><span></span><span></span>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+    </section>
+</section>
+</main>
+
+
+<div class="saas-image-lightbox" id="saasImageLightbox" aria-hidden="true">
+    <div class="saas-image-lightbox-dialog" role="dialog" aria-modal="true" aria-label="معاينة مكبّرة لمنصة iSoft">
+        <button class="saas-image-lightbox-close" type="button" aria-label="إغلاق الصورة المكبرة">×</button>
+        <button class="saas-image-lightbox-control saas-image-lightbox-previous" type="button" aria-label="عرض المعاينة المكبّرة السابقة">←</button>
+        <img class="saas-image-lightbox-image" src="" alt="">
+        <button class="saas-image-lightbox-control saas-image-lightbox-next" type="button" aria-label="عرض المعاينة المكبّرة التالية">→</button>
+        <p class="saas-image-lightbox-caption"></p>
+    </div>
+</div>
+
+
+
+
+<!-- =========================================================
+     GSAP
+     ========================================================= -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"
+></script>
+
+
+<script
+    src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"
+></script>
+
+
+<!-- =========================================================
+     MAIN JS
+     ========================================================= -->
+
+<script
+    type="module"
+    src="./js/script.js?v=arabic-pages"
+></script>
+
+
+</body>
+
+</html>

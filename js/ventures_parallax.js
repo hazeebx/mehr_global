@@ -1,4 +1,5 @@
 const carousel = document.querySelector('.ventures-carousel');
+const isArabicVentures = document.documentElement.lang === 'ar';
 
 if (carousel) {
     const slides = [...carousel.querySelectorAll('[data-venture-slide]')];
@@ -112,8 +113,11 @@ if (carousel) {
             activeTrigger = trigger;
             studyPanels.forEach((panel) => { panel.hidden = Number(panel.dataset.studyPanel) !== index; });
             study.dataset.project = String(index);
-            study.setAttribute('aria-label', `${slides[index].getAttribute('aria-label')} details`);
-            study.querySelector('.venture-study-bar > span').textContent = `PROJECT 0${index + 1} / PROFILE`;
+            const projectLabel = slides[index].getAttribute('aria-label');
+            study.setAttribute('aria-label', isArabicVentures ? `تفاصيل ${projectLabel}` : `${projectLabel} details`);
+            study.querySelector('.venture-study-bar > span').textContent = isArabicVentures
+                ? `المشروع 0${index + 1} / نبذة`
+                : `PROJECT 0${index + 1} / PROFILE`;
             positionStudyReveal();
             study.hidden = false;
             study.getBoundingClientRect();

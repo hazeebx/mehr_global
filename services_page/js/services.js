@@ -1,9 +1,21 @@
+import arabicServiceCopy from "./services-ar-copy.js?v=1";
+
+const isArabicServices = document.documentElement.lang === "ar";
+
+function localizedCatalog(value) {
+    if (!isArabicServices) return value;
+    if (typeof value === "string") {
+        return Object.hasOwn(arabicServiceCopy, value) ? arabicServiceCopy[value] : value;
+    }
+    if (Array.isArray(value)) return value.map(localizedCatalog);
+    return Object.fromEntries(Object.entries(value).map(([key, entry]) => [key, localizedCatalog(entry)]));
+}
 
 // ============================================================
 // SERVICE DATA
 // ============================================================
 
-const itData = {
+const itData = localizedCatalog({
     "27001": {
         title: "ISO 27001",
         subtitle: "Information Security Management System",
@@ -57,9 +69,9 @@ const itData = {
             "Business and IT alignment"
         ]
     }
-};
+});
 
-const isoData = {
+const isoData = localizedCatalog({
     "9001": {
         title: "ISO 9001:2015",
         subtitle: "Quality Management System",
@@ -183,7 +195,7 @@ const isoData = {
 
 
 
-};
+});
 
 
 // ============================================================
@@ -281,7 +293,7 @@ renderItList();
 
 const isoList = document.getElementById("isoList");
 
-const isoLabels = {
+const isoLabels = localizedCatalog({
     "9001": ["◎", "ISO 9001:2015", "Quality Management System"],
     "14001": ["◯", "ISO 14001:2015", "Environmental Management System"],
     "45001": ["♙", "ISO 45001:2018", "Occupational Health & Safety"],
@@ -290,7 +302,7 @@ const isoLabels = {
     "22000": ["♜", "ISO 22000:2018", "Food Safety Management System"],
     "22301": ["♜", "ISO 22301", "Business Continuity Management System"]
 
-};
+});
 
 function renderIsoList(filter = "") {
     isoList.innerHTML = "";
@@ -380,7 +392,7 @@ renderIsoList();
 // RENDER API LIST
 // ============================================================
 
-const apiData = {
+const apiData = localizedCatalog({
 
     "q1": {
         title: "API Spec Q1",
@@ -438,14 +450,14 @@ const apiData = {
         ]
     }
 
-};
+});
 
 
 // ============================================================
 // API LABELS
 // ============================================================
 
-const apiLabels = {
+const apiLabels = localizedCatalog({
 
     "q1": [
         "◈",
@@ -465,7 +477,7 @@ const apiLabels = {
         "Product Certification"
     ]
 
-};
+});
 
 
 // ============================================================
@@ -680,7 +692,7 @@ renderApiList();
 
 
 
-const contractingData = {
+const contractingData = localizedCatalog({
     hvac: {
         title: "HVAC Maintenance Services",
         subtitle: "Heating, Ventilation & Air Conditioning",
@@ -735,9 +747,9 @@ const contractingData = {
             "Energy yield optimization"
         ]
     }
-};
+});
 
-const contractingIndustries = [
+const contractingIndustries = localizedCatalog([
     "Hotels & Hospitality",
     "Hospitals & Healthcare",
     "Airports & Aviation",
@@ -753,7 +765,7 @@ const contractingIndustries = [
     "Residential Developments",
     "Oil & Gas Support Facilities",
     "Logistics & Warehousing Centers"
-];
+]);
 
 // ============================================================
 // RENDER CONTRACTING LIST
@@ -975,6 +987,7 @@ renderContractingList();
 
 const masterTabs = document.querySelectorAll(".master-tab");
 const servicePanels = document.querySelectorAll(".service-panel");
+const servicesBrowser = document.querySelector(".services-layout");
 
 function showService(service) {
     const targetTab = [...masterTabs].find(tab => tab.dataset.service === service);
@@ -995,12 +1008,8 @@ function showService(service) {
         );
     });
 
-    if (servicePanels.length) {
-        window.scrollTo({
-            top: 0,
-            behavior: "smooth"
-        });
-    }
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    servicesBrowser?.scrollIntoView({ behavior: reduceMotion ? "instant" : "smooth" });
 }
 
 masterTabs.forEach(tab => {

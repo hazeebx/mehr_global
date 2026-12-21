@@ -2,3 +2,24 @@ import "./header.js";
 import "../../js/prefetch_global.js";
 
 import "./globe_renderrer.js";
+
+const gallery = document.querySelector(".about-gallery-grid");
+const preview = document.querySelector(".about-gallery-preview");
+const previewPhoto = preview.querySelector(".about-gallery-preview-photo");
+
+gallery.addEventListener("click", event => {
+    const thumbnail = event.target.closest("button")?.querySelector("img");
+    if (!thumbnail) return;
+
+    const photo = new Image();
+    photo.src = thumbnail.currentSrc || thumbnail.src;
+    photo.alt = thumbnail.alt;
+    previewPhoto.replaceChildren(photo);
+    preview.showModal();
+});
+
+preview.addEventListener("click", event => {
+    if (event.target === preview) preview.close();
+});
+
+preview.addEventListener("close", () => previewPhoto.replaceChildren());

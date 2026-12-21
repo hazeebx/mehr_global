@@ -188,7 +188,7 @@ SPEED CONTROL
 -------------------------- */
 
 .ticker-right .ticker-track {
-    animation: tickerLeft 15s linear infinite;
+    animation: tickerLeft 18.75s linear infinite;
 }
 
 

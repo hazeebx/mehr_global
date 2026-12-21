@@ -1,0 +1,155 @@
+body {
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+:lang(ar) :is(h1, h2, h3, h4, p, span, a, button, label, small, figcaption) {
+    letter-spacing: normal !important;
+}
+
+.header .nav-left a,
+.header .nav-right a {
+    font-family: inherit;
+}
+
+.header .nav-right {
+    margin-left: 0;
+    margin-inline-start: auto;
+}
+
+.hero-left h1,
+.about-intro h1,
+.services-hero-content h1 {
+    line-height: 1.13;
+}
+
+.about-intro h1 {
+    max-width: none;
+}
+
+.about-journey-stages li {
+    padding-inline: 0 1.25rem;
+}
+
+.about-journey-stages li::before {
+    right: 0;
+    left: auto;
+}
+
+/* The panoramas, art and carousel controls use fixed physical positions. */
+.ventures-carousel,
+.ticker-track {
+    direction: ltr;
+}
+
+.venture-slide-copy,
+.venture-study-bar,
+.venture-study-content,
+.venture-view-detail-copy,
+.venture-medical-detail-head > *,
+.venture-medical-detail-notes,
+.venture-stadium-detail-copy,
+.venture-tower-detail-copy,
+.venture-qiddiya-detail-head,
+.stat-card {
+    direction: rtl;
+}
+
+.venture-slide-copy h3,
+.venture-study-panel h3 {
+    line-height: 1.06;
+}
+
+.venture-slide-copy h3 {
+    font-size: clamp(2.6rem, 6vw, 7rem);
+}
+
+.venture-slide--stc .venture-slide-copy h3 {
+    font-size: 6.5cqw;
+}
+
+.venture-slide-copy h3 em,
+.venture-study-panel h3 em {
+    font-family: inherit;
+    font-style: normal;
+}
+
+.venture-medical-detail-head h3 {
+    white-space: normal;
+}
+
+.venture-detail-services li {
+    padding-left: 0;
+    padding-inline-start: .7rem;
+    border-left: 0;
+    border-inline-start: 2px solid var(--study-line);
+}
+
+.venture-qiddiya-detail-logo {
+    right: auto;
+    left: 4%;
+}
+
+.detail-block a:is([href^="tel:"], [href^="mailto:"]),
+.contact-section input:is([type="tel"], [type="email"]) {
+    direction: ltr;
+    unicode-bidi: isolate;
+}
+
+.services-layout :is(.master-tab, .explorer-item) {
+    text-align: start;
+}
+
+.services-layout :is(.master-tab, .explorer-item).active::before {
+    right: 0;
+    left: auto;
+}
+
+.services-layout .item-arrow {
+    transform: scaleX(-1);
+}
+
+@media (max-width: 680px) {
+    .subpage .header {
+        align-content: center;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        column-gap: 1rem;
+        padding-inline: 1.25rem;
+    }
+
+    .subpage .nav-left {
+        position: static;
+        gap: clamp(.65rem, 4vw, 1.4rem);
+        transform: none;
+    }
+
+    .subpage .header a {
+        height: 2rem;
+        font-size: .8rem;
+    }
+
+    .subpage .header a::after {
+        bottom: 0;
+    }
+
+    .about-journey-stages li {
+        padding-inline: 1rem 0;
+        border-left: 0;
+        border-right: 1px solid #ae9167;
+    }
+
+    .about-journey-stages li::before {
+        right: -1px;
+        transform: translateX(50%);
+    }
+}
+
+@media (max-width: 600px) {
+    .venture-slide-copy h3 {
+        font-size: clamp(2.6rem, 10vw, 4.5rem);
+    }
+
+    .venture-slide--stc .venture-slide-copy h3 {
+        font-size: clamp(2.6rem, 10vw, 4.5rem);
+    }
+}

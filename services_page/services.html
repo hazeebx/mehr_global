@@ -21,15 +21,18 @@
 
     <link
         rel="stylesheet"
-        href="./css/style.css"
+        href="./css/style.css?v=services-hero-compact"
     >
 
-    <title>Mehr version Alpha v2</title>
+    <title>Services | Mehr Global</title>
 
+    <link rel="alternate" hreflang="en" href="services.html">
+    <link rel="alternate" hreflang="ar" href="services_ar.html">
+    <script type="module" src="../js/language.js?v=1"></script>
 </head>
 
 
-<body>
+<body class="services-page">
 
 
 
@@ -49,9 +52,11 @@
             Home
         </a>
 
-        <a
-            href="#"
-        >
+        <a href="../about_us_page/about_page.html">
+            About
+        </a>
+
+        <a href="./services.html" aria-current="page">
             Services
         </a>
 
@@ -72,50 +77,25 @@
 
     <div class="nav-right">
 
-        <a
-            href="#"
-            class="language"
-        >
-            ENGLISH &gt;
-        </a>
+        <a href="services_ar.html" class="language" hreflang="ar" lang="ar" dir="rtl">العربية</a>
 
     </div>
 
 </header>
 
 
-    <!-- =====================================================
-         HERO
-         ===================================================== -->
-
-    <section class="hero">
-
-        <!-- Globe canvas -->
-
-        <canvas id="c"></canvas>
-
-
-        <!-- Left Content -->
-
-        <div class="hero-left">
-
-            <!-- Hero content goes here -->
-
+<main>
+    <section class="hero services-hero" aria-labelledby="services-title">
+        <canvas id="c" aria-hidden="true"></canvas>
+        <div class="services-hero-content">
+            <h1 id="services-title">Our Services.</h1>
+            <p>Explore how Mehr supports your operations, from management systems and technology to contracting and design.</p>
         </div>
-
-
     </section>
 
-
-
-<main class="services-layout">
+<section class="services-layout" aria-label="Browse services">
 
     <aside class="service-master-nav">
-
-        <div class="service-master-brand">
-            <div class="eyebrow">MEHR GLOBAL</div>
-            <h1>Services</h1>
-        </div>
 
         <div class="master-tabs" role="tablist" aria-label="Services">
             <button class="master-tab" data-service="iso" type="button">
@@ -676,6 +656,7 @@
         </section>
 
     </section>
+</section>
 </main>
 
 
@@ -712,7 +693,7 @@
 
 <script
     type="module"
-    src="./js/script.js"
+    src="./js/script.js?v=services-hero"
 ></script>
 
 

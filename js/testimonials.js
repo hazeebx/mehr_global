@@ -99,7 +99,9 @@ if (stack) {
 
             dot.setAttribute(
                 "aria-label",
-                `Show testimonial ${index + 1}`
+                document.documentElement.lang === "ar"
+                    ? `عرض شهادة العميل ${index + 1}`
+                    : `Show testimonial ${index + 1}`
             );
 
             dot.setAttribute(

@@ -76,9 +76,24 @@ const faqAnswers = {
 QUESTION MATCHING
 ========================== */
 
+const arabicFaq = {
+    company: "مِهر العالمية شركة استشارات وخدمات مهنية. نساعد المؤسسات على تحسين نظمها وإجراءاتها وامتثالها وأدائها.",
+    type: "نحن شركة استشارات وخدمات مهنية نعمل مع مؤسسات في قطاعات مختلفة لتحسين عملياتها ونظم إدارتها.",
+    domains: "المجالات المعروضة في الموقع هي أبرز مجالات خبرتنا. إذا كان لديك احتياج مختلف، تواصل معنا لمناقشته مع الفريق.",
+    iso: "ندعم عدة معايير للأيزو حسب قطاع مؤسستك واحتياجاتها. نساعدك في التطبيق والتوثيق والاستعداد للحصول على الشهادة.",
+    fallback: "ليس لدي إجابة عن هذا السؤال بعد. جرّب السؤال عن الشركة أو الخدمات أو معايير الأيزو."
+};
+
 function getAnswer(question) {
 
     const q = question.toLowerCase();
+    if (document.documentElement.lang === "ar") {
+        if (/أيزو|ايزو|آيزو|إيزو|iso|معايير|شهاد/.test(q)) return arabicFaq.iso;
+        if (/محصور|محدود|مجال/.test(q)) return arabicFaq.domains;
+        if (/طبيعة|نوع الشركة|نوع شرك/.test(q)) return arabicFaq.type;
+        if (/تقدم|تعمل|خدمات|مِهر|مهر|شركة/.test(q)) return arabicFaq.company;
+        return arabicFaq.fallback;
+    }
 
 
     /* Company */
@@ -153,7 +168,8 @@ function addMessage(content, type) {
             : "bot-message"
     );
 
-    message.innerHTML = content;
+    if (type === "user") message.textContent = content;
+    else message.innerHTML = content;
 
     faqChat.appendChild(message);
 

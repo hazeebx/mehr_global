@@ -329,6 +329,9 @@
 ========================== */
 
 .office-switcher {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
     padding-top: .9rem;
     padding-bottom: 1rem;
 }
@@ -385,8 +388,15 @@
     animation: officePanelIn .25s ease both;
 }
 
-.office-panel[hidden] {
-    display: none;
+/* Stack each set of panels so the tallest one determines the row height. */
+.office-switcher > .office-panel {
+    grid-area: 3 / 1;
+}
+
+.office-phone-panels {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
 }
 
 .office-phone-panel {
@@ -395,8 +405,19 @@
     gap: .35rem;
 }
 
-.office-phone-panel[hidden] {
-    display: none;
+.office-phone-panels > .office-phone-panel {
+    grid-area: 1 / 1;
+}
+
+.office-switcher > .office-panel[hidden] {
+    display: block;
+    visibility: hidden;
+    animation: none;
+}
+
+.office-phone-panels > .office-phone-panel[hidden] {
+    display: flex;
+    visibility: hidden;
 }
 
 .office-location {

@@ -113,38 +113,28 @@ GRID
 ========================== */
 
 .clients-grid {
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(9, minmax(0, 1fr));
-
-    gap: 0.3rem;
-
+    --client-columns: 8;
+    --client-gap: 0.3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--client-gap);
 }
 
-.client-placeholder {
-    min-height: 7.3rem;
-    background: rgba(0, 0, 0, .025);
+.clients-grid > .client-card {
+    flex: 0 0 calc((100% + var(--client-gap)) / var(--client-columns) - var(--client-gap));
+    min-width: 0;
 }
 
 @media (max-width: 1100px) {
     .clients-grid {
-        grid-template-columns: repeat(7, minmax(0, 1fr));
-    }
-
-    .client-placeholder:not(.client-placeholder-logo) {
-        display: none;
+        --client-columns: 6;
     }
 }
 
 @media (max-width: 900px) {
     .clients-grid {
-        grid-template-columns: repeat(5, minmax(0, 1fr));
-    }
-
-    .client-placeholder:not(.client-placeholder-logo) {
-        display: none;
+        --client-columns: 4;
     }
 }
 

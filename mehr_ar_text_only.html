@@ -1,6 +1,5 @@
-
 <!DOCTYPE html>
-<html><head>
+<html lang="ar" dir="rtl"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
 
@@ -10,22 +9,31 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/style.css?v=office-stable-height">
 
 
-    <title>Mehr version Alpha v2</title>
+    <title>مِهر العالمية</title>
 
 
+<script>
+    if (sessionStorage.getItem("mehrLoaderShown")) {
+        document.documentElement.classList.add("skip-intro");
+    }
+</script>
 
+    <link rel="alternate" hreflang="en" href="./index.html">
+    <link rel="alternate" hreflang="ar" href="./mehr_ar_text_only.html">
+    <link rel="stylesheet" href="./css/arabic.css?v=1">
+    <script type="module" src="./js/language.js?v=1"></script>
 </head>
 
 
 
 <body>
 
-<div id="loader">
+<div id="loader" dir="ltr">
 
-    <div class="loader-words">
+    <div class="loader-words" lang="en">
 
         <div class="loader-word word-1">
             <span class="initial">M</span><span>ajestic.</span>
@@ -57,7 +65,7 @@
     </div>
 
     <div class="skip-loader">
-    Click anywhere to skip
+    انقر في أي مكان للتخطي
 </div>
 
 </div>
@@ -73,26 +81,26 @@
 
     <!-- Logo -->
     <a href="#" class="logo">
-        <img src="batch_white.png" alt="Mehr">
+        <img src="./assets/mgc_logo_old.png" alt="شعار مِهر العالمية">
     </a>
 
 
     <!-- Main Navigation -->
     <nav class="nav-left">
 
-        <a href="./about_us_page/about_page.html">
+        <a href="./about_us_page/about_ar.html">
             من نحن
         </a>
 
-        <a href="./services_page/services.html">
+        <a href="./services_page/services_ar.html">
             الخدمات
         </a>
 
-        <a href="#">
+        <a href="#contact_section">
             تواصل معنا
         </a>
 
-        <a href="./about_us_page/about_page.html#gallery">
+        <a href="./about_us_page/about_ar.html#gallery">
             المعرض
         </a>
 
@@ -102,10 +110,7 @@
     <!-- Right Side -->
     <div class="nav-right">
 
-        <a href="#" class="language">
-            العربية >
-
-        </a>
+        <a href="./index.html" class="language" hreflang="en" lang="en" dir="ltr">English</a>
 
     </div>
 
@@ -119,25 +124,23 @@
 
     <nav class="mobile-nav">
 
-        <a href="./about_us_page/about_page.html">
+        <a href="./about_us_page/about_ar.html">
             من نحن
         </a>
 
-        <a href="./services_page/services.html">
+        <a href="./services_page/services_ar.html">
             الخدمات
         </a>
 
-        <a href="#">
+        <a href="#contact_section">
             تواصل معنا
         </a>
 
-        <a href="./about_us_page/about_page.html#gallery">
+        <a href="./about_us_page/about_ar.html#gallery">
             المعرض
         </a>
 
-        <a href="#" class="mobile-language">
-            العربية >
-        </a>
+        <a href="./index.html" class="mobile-language" hreflang="en" lang="en" dir="ltr">English</a>
 
     </nav>
 
@@ -155,8 +158,8 @@
 
 
         <h1>
-            معًا<br>
-            نتجاوز حدود الإمكان
+            معًا.<br>
+            أبعد من حدود الممكن.
         </h1>
 
 
@@ -173,12 +176,12 @@
         </p>
 
         <h2>
-            مهما كان التحدي، فلنجد الاتصال المناسب
+            مهما كان التحدي، لنعثر على الشريك المناسب.
         </h2>
 
         <div class="hero_contact_actions">
 
-    <a href="#" class="hero_contact_btn">
+    <a href="#contact_section" class="hero_contact_btn">
         تواصل معنا
     </a>
 
@@ -209,22 +212,21 @@
     <div class="about-container">
 
         <span class="about-label">
-            MEHR GLOBAL - منذ 2002
+            مِهر العالمية منذ عام 2002
         </span>
 
         <h2 class="about-title">
             شبكة مترابطة
             <br>
-            تتجاوز الحدود
+            تتجاوز الحدود.
         </h2>
 
         <div class="about-grid">
 
             <p class="about-text">
 
-                تربط Mehr Global المؤسسات من خلال شبكة مترابطة من المواهب، <br>
-                والخبرات وشركاء السوق، بما يتيح حلولًا عبر
-                مختلف القطاعات والتخصصات والاحتياجات المعقدة
+                تربط مِهر العالمية المؤسسات بشبكة من المواهب <br>
+                والخبرات والشركاء لتقديم حلول تناسب احتياجات متنوعة ومعقدة عبر القطاعات والتخصصات.
 
             </p>
 
@@ -247,77 +249,77 @@
 
     <section class="services">
 
-    <h1 class="services-title">الخدمات</h1>
+    <h1 class="services-title">خدماتنا.</h1>
 
 <div class="services-grid">
 
-    <div class="service-card">
-        <img src="./assets/iso_temp.png" alt="شهادة ISO وفحص الجودة">
+    <a class="service-card" href="./services_page/services_ar.html#iso">
+        <img src="./assets/section_imgs/iso_img.webp" alt="شهادات الأيزو وفحص الجودة">
         <div class="service-card-content">
             <h3>ISO</h3>
-            <p>حلول المعايير وشهادات المطابقة المعترف بها دوليًا.</p>
+            <p>حلول لإدارة الجودة والشهادات والمعايير المعترف بها دوليًا، تساعد المؤسسات على تحسين الامتثال والكفاءة والأداء.</p>
         </div>
-    </div>
+    </a>
 
-    <div class="service-card">
-        <img src="./assets/api_temp.png" alt="API وتطوير الأعمال">
+    <a class="service-card" href="./services_page/services_ar.html#api">
+        <img src="./assets/section_imgs/api_img.webp" alt="خدمات API وتطوير الأعمال">
         <div class="service-card-content">
             <h3>API</h3>
-            <p>Lorem Ipsum Lorem Ipsum Lorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem Ipsum</p>
+            <p>دعم الحصول على شهادات API والامتثال لمتطلباتها في قطاع النفط والغاز.</p>
         </div>
-    </div>
+    </a>
 
-    <div class="service-card">
-        <img src="./assets/it_temp.png" alt="خدمات تقنية المعلومات">
+    <a class="service-card" href="./services_page/services_ar.html#it">
+        <img src="./assets/section_imgs/it_img.webp" alt="خدمات تقنية المعلومات">
         <div class="service-card-content">
-            <h3>IT</h3>
-            <p>Lorem Ipsum Lorem Ipsum Lorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem Ipsum</p>
+            <h3>تقنية المعلومات</h3>
+            <p>حلول تقنية عملية تساعد المؤسسات على تحديث أنظمتها وتحسين كفاءتها ودعم عملياتها الرقمية بأمان.</p>
         </div>
-    </div>
+    </a>
 
-    <div class="service-card">
-        <img src="./assets/contracting_temp.png" alt="المقاولات and project services">
+    <a class="service-card" href="./services_page/services_ar.html#contracting">
+        <img src="./assets/section_imgs/contracting_img.webp" alt="خدمات المقاولات والمشاريع">
         <div class="service-card-content">
             <h3>المقاولات</h3>
-            <p>Lorem Ipsum Lorem Ipsum Lorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem Ipsum</p>
+            <p>خدمات مقاولات ودعم للمشاريع تركز على موثوقية التنفيذ ومعايير الجودة وكفاءة التسليم.</p>
         </div>
-    </div>
+    </a>
 
-    <div class="service-card">
-        <img src="./assets/training_temp.png" alt="التدريب المهني">
+    <a class="service-card" href="./services_page/services_ar.html#training">
+        <img src="./assets/section_imgs/training_img.webp" alt="التدريب المهني">
         <div class="service-card-content">
             <h3>التدريب</h3>
-            <p>Lorem Ipsum Lorem Ipsum Lorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem Ipsum</p>
+            <p>برامج تدريب مهني لتنمية القدرات وتطوير الخبرات وتحسين الأداء المؤسسي.</p>
         </div>
-    </div>
+    </a>
 
     <div class="service-card">
-        <img src="./assets/consulting_temp.png" alt="الاستشارات الاستراتيجية للأعمال">
+        <img src="./assets/section_imgs/consulting_img.webp" alt="الاستشارات الاستراتيجية للأعمال">
         <div class="service-card-content">
             <h3>الاستشارات</h3>
-            <p>Lorem Ipsum Lorem Ipsum Lorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem Ipsum</p>
+            <p>استشارات استراتيجية وفنية تساعد المؤسسات على حل التحديات المعقدة وتحسين الإجراءات واتخاذ قرارات مدروسة.</p>
         </div>
     </div>
 
-    <div class="service-card">
-        <img src="./assets/design_temp.png" alt="الاستشارات الاستراتيجية للأعمال">
+    <a class="service-card" href="./services_page/services_ar.html#design">
+        <img src="./assets/section_imgs/design_img.webp" alt="الاستشارات الاستراتيجية للأعمال">
         <div class="service-card-content">
             <h3>التصميم</h3>
-            <p>Lorem Ipsum Lorem Ipsum Lorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem Ipsum</p>
+            <p>حلول تصميم إبداعية ومهنية تحوّل الأفكار إلى تجارب واضحة وفعالة وجذابة.</p>
         </div>
-    </div>
+    </a>
 
-    <div class="service-card">
-        <img src="./assets/saas_temp.png" alt="الاستشارات الاستراتيجية للأعمال">
+    <a class="service-card" href="./services_page/services_ar.html#saas">
+        <img src="./assets/section_imgs/saas_img.webp" alt="الاستشارات الاستراتيجية للأعمال">
         <div class="service-card-content">
             <h3>SaaS</h3>
-            <p>Lorem Ipsum Lorem Ipsum Lorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem IpsumLorem Ipsum</p>
+            <p>برمجيات سحابية عملية تساعد على تبسيط العمليات وتحسين الإنتاجية وإدارة الأعمال بكفاءة.</p>
         </div>
-    </div>
+    </a>
 
 </div>
 
-            <a href="./services_page/services.html" class="explore-button">
+            <a href="./services_page/services_ar.html" class="explore-button">
     استكشف <span>→</span>
 </a>
 
@@ -338,33 +340,42 @@
     <div class="clients-container">
 
         <p class="clients-title">
-            عملاؤنا
+            عملاؤنا.
         </p>
 
         <div class="clients-grid">
 
+            <div class="client-card"><img src="./assets/company_logo_icons/royal_commission.png" alt="الهيئة الملكية لمدينة مكة المكرمة والمشاعر المقدسة"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/scfhs_logo.png" alt="الهيئة السعودية للتخصصات الصحية"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/am.png"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/clsr.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/fadeco.png"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/arasco.png" alt="أراسكو"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/inno_sys.png"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/javatime.png"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/Advanced-Electronics-Company.png" alt="شركة الإلكترونيات المتقدمة"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/tuv_austria.png" alt="TÜV Austria"></div>
 
+            <div class="client-card"><img src="./assets/company_logo_icons/mefc_transparent.png" alt="شركة الشرق الأوسط لصناعة كابلات الألياف البصرية"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/total.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/ncb.png"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/casavia.png" alt="كاسافيا"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/mitsu_chan.png"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/nwc.png"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/rafal.png"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/Zamil_Steel_Holding_Logo.png" alt="الزامل للحديد"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/tobys_estate.jpg" alt="توبيز إستيت"></div>
 
-            <div class="client-card"><img src="./assets/company_logo_icons/sasco.png"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/Logo_Omya.svg" alt="أوميا"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/ascend.png" alt="أسيند"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/saptco.png"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/al_kholi.png"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/sidco.png"></div>
             <div class="client-card"><img src="./assets/company_logo_icons/torathuna.png"></div>
+            <div class="client-card"><img src="./assets/company_logo_icons/cenomi_logo.png" alt="سينومي"></div>
 
         </div>
 
         <p class="clients-label">
-            والمزيد الكثير
+            وغيرهم الكثير
         </p>
 
     </div>
@@ -380,14 +391,14 @@
 
 <img
         class="stats-map"
-        src="./assets/metrics_bg.png"
+        src="./assets/section_imgs/metrics_bg.webp"
         alt=""
     >
 
     <div class="stats-header">
 
         <h2>
-            أثرنا
+            أثرنا.
         </h2>
 
     </div>
@@ -398,28 +409,43 @@
         <div class="ticker-track">
 
             <div class="stat-card">
-                <h3>2</h3>
-                <p>إطلاقات ناجحة</p>
+                <h3>150+</h3>
+                <p>مشروعًا أُنجز بنجاح</p>
             </div>
 
             <div class="stat-card">
-                <h3>150</h3>
-                <p>مقابلات أُجريت</p>
+                <h3>5,000+</h3>
+                <p>متدربًا</p>
             </div>
 
             <div class="stat-card">
-                <h3>250+</h3>
-                <p>أشخاص تم توظيفهم</p>
+                <h3>25+</h3>
+                <p>عامًا من الخبرة في القطاع</p>
             </div>
 
             <div class="stat-card">
-                <h3>100</h3>
-                <p>مشاريع مكتملة</p>
+                <h3>15+</h3>
+                <p>معيارًا لنظم الإدارة</p>
             </div>
 
             <div class="stat-card">
-                <h3>40+</h3>
-                <p>دول نخدمها</p>
+                <h3>99%</h3>
+                <p>معدل رضا العملاء</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>95%</h3>
+                <p>معدل الاحتفاظ بالعملاء</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>9.5+/10</h3>
+                <p>تقييم التدريب المهني</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>85%</h3>
+                <p>من المشاريع سُلّمت في الموعد</p>
             </div>
 
         </div>
@@ -429,35 +455,11 @@
 </section>
 
 <!-- ===========================
-     آراء العملاء SECTION
+     TESTIMONIALS SECTION
 =========================== -->
 
 <section class="testimonials">
-
-
-
-    <!-- Left Side -->
-
-    <div class="testimonial-left">
-
-        <p class="testimonial-eyebrow">
-            آراء العملاء
-        </p>
-
-        <h2>
-            موثوق بنا من قِبل الشركات
-            <br>
-            في مختلف القطاعات
-        </h2>
-
-        <div class="testimonial-loader">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-
-    </div>
+    <h2 class="testimonial-backdrop-title">آراء العملاء</h2>
 
 
 <!-- ===========================
@@ -476,7 +478,7 @@
 
             <img
                 src="./assets/mug_shots/fawzi_q.jpg"
-                alt="K.T. Tukol"
+                alt="كي تي توكول"
             >
 
         </div>
@@ -491,9 +493,7 @@
             </div>
 
             <p>
-                Mehr Global provided expert, user-friendly consultation
-                for our ISO 9001, 14001, and 45001 certifications.
-                Their support was key to achieving success efficiently.
+                قدمت مِهر العالمية استشارات متخصصة وسهلة التطبيق للحصول على شهادات ISO 9001 وISO 14001 وISO 45001. وكان دعمهم أساسيًا لتحقيق هذا الإنجاز بكفاءة.
             </p>
 
         </div>
@@ -508,7 +508,7 @@
 
                 <img
                     src="./assets/logo_for_testimonials/st_eng.png"
-                    alt="ST Engineering Saudi Ltd."
+                    alt="إس تي إنجينيرينغ السعودية المحدودة"
                 >
 
             </div>
@@ -517,11 +517,11 @@
             <div class="testimonial-author">
 
                 <strong>
-                    K.T. Tukol
+                    كي تي توكول
                 </strong>
 
                 <small>
-                    ST Engineering Saudi Ltd.
+                    إس تي إنجينيرينغ السعودية المحدودة
                 </small>
 
             </div>
@@ -548,7 +548,7 @@
 
             <img
                 src="./assets/mug_shots/fawzi_q.jpg"
-                alt="Fawzi Al Quaid"
+                alt="فوزي القعيد"
             >
 
         </div>
@@ -561,9 +561,7 @@
             </div>
 
             <p>
-                Mehr Global Consultancy delivered exceptional support
-                for ISO 9001:2015, meeting tight deadlines. We're grateful
-                for their work and look forward to future projects together.
+                قدمت مِهر العالمية للاستشارات دعمًا متميزًا للحصول على شهادة ISO 9001:2015 في وقت ضيق. نقدّر عملهم ونتطلع إلى التعاون معهم في مشاريع مقبلة.
             </p>
 
         </div>
@@ -575,7 +573,7 @@
 
                 <img
                     src="./assets/logo_for_testimonials/spectra.png"
-                    alt="Tri Spectrum Co. LTD"
+                    alt="شركة تري سبيكترم المحدودة"
                 >
 
             </div>
@@ -584,11 +582,11 @@
             <div class="testimonial-author">
 
                 <strong>
-                    Fawzi Al Quaid
+                    فوزي القعيد
                 </strong>
 
                 <small>
-                    Tri Spectrum Co. LTD
+                    شركة تري سبيكترم المحدودة
                 </small>
 
             </div>
@@ -615,7 +613,7 @@
 
             <img
                 src="./assets/mug_shots/fawzi_q.jpg"
-                alt="Khalid Ghalib Al-Qudsi"
+                alt="خالد غالب القدسي"
             >
 
         </div>
@@ -628,9 +626,7 @@
             </div>
 
             <p>
-                Thanks to Mehr Global Consultancy, we achieved
-                ISO 9001:2015 certification on our first audit
-                with zero nonconformities.
+                بفضل دعم مِهر العالمية للاستشارات، حصلنا على شهادة ISO 9001:2015 في أول تدقيق دون أي حالات عدم مطابقة.
             </p>
 
         </div>
@@ -642,7 +638,7 @@
 
                 <img
                     src="./assets/logo_for_testimonials/mea.png"
-                    alt="Middle East Abrasive Factory"
+                    alt="مصنع الشرق الأوسط للمواد الكاشطة"
                 >
 
             </div>
@@ -651,11 +647,11 @@
             <div class="testimonial-author">
 
                 <strong>
-                    Khalid Ghalib Al-Qudsi
+                    خالد غالب القدسي
                 </strong>
 
                 <small>
-                    Middle East Abrasive Factory
+                    مصنع الشرق الأوسط للمواد الكاشطة
                 </small>
 
             </div>
@@ -682,7 +678,7 @@
 
             <img
                 src="./assets/mug_shots/fawzi_q.jpg"
-                alt="Prof. Ayman A. Abdo"
+                alt="الأستاذ الدكتور أيمن عبدو"
             >
 
         </div>
@@ -695,9 +691,7 @@
             </div>
 
             <p>
-                We are pleased with Mehr Global's exceptional contribution
-                to our ISO 9001:2015 certification process. Their expertise
-                and support were invaluable to our success.
+                نقدّر مساهمة مِهر العالمية في حصولنا على شهادة ISO 9001:2015. كان لخبرتهم ودعمهم أثر كبير في نجاحنا.
             </p>
 
         </div>
@@ -709,7 +703,7 @@
 
                 <img
                     src="./assets/logo_for_testimonials/shfc.png"
-                    alt="Saudi Commission for Health Specialties"
+                    alt="الهيئة السعودية للتخصصات الصحية"
                 >
 
             </div>
@@ -718,11 +712,11 @@
             <div class="testimonial-author">
 
                 <strong>
-                    Prof. Ayman A. Abdo
+                    الأستاذ الدكتور أيمن عبدو
                 </strong>
 
                 <small>
-                    Saudi Commission for Health Specialties
+                    الهيئة السعودية للتخصصات الصحية
                 </small>
 
             </div>
@@ -748,8 +742,8 @@
         <div class="testimonial-person">
 
             <img
-                src="./assets/mug_shots/fawzi_q.jpg"
-                alt="Majed Al Harbi"
+                src="./assets/mug_shots/majed_al_harby.webp"
+                alt="ماجد الحربي"
             >
 
         </div>
@@ -762,10 +756,7 @@
             </div>
 
             <p>
-                We express our satisfaction with Mehr Global's support
-                in achieving ISO9001:2015 certification. Their team was
-                professional, providing user-friendly services and
-                valuable support throughout.
+                نحن سعداء بدعم مِهر العالمية في الحصول على شهادة ISO 9001:2015. تعامل الفريق بمهنية وقدم خدمات واضحة ودعمًا قيّمًا طوال العملية.
             </p>
 
         </div>
@@ -777,7 +768,7 @@
 
                 <img
                     src="./assets/logo_for_testimonials/torathuna.png"
-                    alt="Torathuna Social Responsibility Company"
+                    alt="شركة تراثنا للمسؤولية الاجتماعية"
                 >
 
             </div>
@@ -786,11 +777,11 @@
             <div class="testimonial-author">
 
                 <strong>
-                    Majed Al Harbi
+                    ماجد الحربي
                 </strong>
 
                 <small>
-                    Torathuna Social Responsibility Company
+                    شركة تراثنا للمسؤولية الاجتماعية
                 </small>
 
             </div>
@@ -798,7 +789,7 @@
 
             <div class="testimonial-role">
 
-                CEO
+                الرئيس التنفيذي
 
             </div>
 
@@ -809,27 +800,28 @@
 
 </div>
 
+    <div class="testimonial-loader" aria-label="اختر شهادة عميل"></div>
+
 </section>
 
 
 <!-- REBRANDING SECTION -->
 
-<section class="evolution_section">
+<section class="evolution_section" hidden>
     <div class="evolution_container">
 
-        <div class="evolution_eyebrow">مسيرتنا وتطورنا</div>
+        <div class="evolution_eyebrow">مسيرة تطورنا</div>
 
-        <h1 class="evolution_title">هوية جديدة. هدف متجدد</h1>
+        <h1 class="evolution_title">هوية جديدة وهدف متجدد.</h1>
 
         <p class="evolution_lead">
-            تعكس هويتنا الجديدة من نحن اليوم—أكثر جرأة ووضوحًا والتزامًا من أي وقت مضى
+            تعكس هويتنا الجديدة ما نحن عليه اليوم: أكثر جرأة ووضوحًا والتزامًا.
         </p>
 
         <div class="evolution_logos">
 
-            <div class="evolution_card">
-                <img src="old-logo.png" alt="">
-                <span>الشعار السابق</span>
+            <div class="evolution_card evolution_card-old">
+                <img src="./assets/mg-company-logo.png" alt="شعار مِهر العالمية">
             </div>
 
             <div class="evolution_arrow">→</div>
@@ -850,218 +842,261 @@
 PROJECTS
 ============================== -->
 
-<section class="projects-section">
-
-    <div class="projects-header">
-
-        <div class="projects-heading">
-
-            <h2>
-                مشاريعنا
-            </h2>
-
-        </div>
-
-
-        <a href="#" class="projects-all">
-            <span>جميع المشاريع</span>
-            <span class="projects-arrow">→</span>
-        </a>
-
+<section class="projects-section" id="ventures" aria-labelledby="ventures-title">
+    <div class="ventures-heading">
+        <h2 id="ventures-title">مشاريعنا.</h2>
     </div>
 
+    <div class="ventures-carousel" role="region" aria-roledescription="carousel" aria-label="مشاريع مِهر العالمية">
+        <div class="ventures-slides" aria-live="polite">
+            <article class="venture-slide venture-slide--stc is-active" data-venture-slide role="group" aria-roledescription="slide" aria-label="مشروع تمديد قنوات الألياف البصرية في الوجه" aria-hidden="false">
+                <div class="venture-slide-visual venture-stc-scene" aria-hidden="true">
+                    <img class="venture-stc-logo" src="./assets/ventures/stc-logo.svg" alt="" width="1000" height="500" decoding="async">
+                    <img class="venture-stc-land" src="./assets/ventures/alwajh-foreground.png" alt="" width="1774" height="887" decoding="async">
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">إس تي سي / الوجه</span>
+                    <h3>تمديد قنوات<br><em>الألياف البصرية.</em></h3>
+                    <p>طريق البحر الأحمر، الوجه</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="0" aria-controls="venture-case-study" aria-expanded="false">
+                        <span>استكشف المشروع</span><span aria-hidden="true">↗</span>
+                    </button>
+                </div>
+                <span class="venture-slide-side-note">الاتصالات / البنية التحتية</span>
+            </article>
 
-    <div class="projects-showcase">
+            <article class="venture-slide venture-slide--view" data-venture-slide role="group" aria-roledescription="slide" aria-label="صيانة أنظمة التكييف في ذا فيو مول بالرياض" aria-hidden="true">
+                <div class="venture-slide-visual venture-view-scene" aria-hidden="true">
+                    <span class="venture-view-wordmark">ذا فيو</span>
+                    <div class="venture-view-fan"><span></span><span></span><span></span><span></span><i></i></div>
+                    <span class="venture-view-air venture-view-air--one"></span>
+                    <span class="venture-view-air venture-view-air--two"></span>
+                    <span class="venture-view-air venture-view-air--three"></span>
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">ذا فيو مول / الرياض</span>
+                    <h3>صيانة أنظمة<br><em>التكييف.</em></h3>
+                    <p>يوليو إلى سبتمبر 2026 / ذا فيو مول، الرياض</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="1" aria-controls="venture-case-study" aria-expanded="false"><span>استكشف المشروع</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">الهواء / الراحة / استمرارية التشغيل</span>
+            </article>
 
-        <!-- COUNTER -->
+            <article class="venture-slide venture-slide--medical" data-venture-slide role="group" aria-roledescription="slide" aria-label="اختبار الزيوت في مدينة الأمير سلطان الطبية العسكرية" aria-hidden="true">
+                <div class="venture-slide-visual venture-medical-scene" aria-hidden="true">
+                    <span class="venture-medical-drop"></span>
+                    <div class="venture-medical-vial"><span class="venture-medical-vial-neck"></span><span class="venture-medical-fluid"></span><span class="venture-medical-glint"></span></div>
+                    <span class="venture-medical-ripple"></span>
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">مدينة الأمير سلطان الطبية العسكرية</span>
+                    <h3>اختبار<br><em>الزيوت.</em></h3>
+                    <p>اختبار المعدات الكهربائية والميكانيكية</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="2" aria-controls="venture-case-study" aria-expanded="false"><span>استكشف المشروع</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">المعدات / الاختبار / الموثوقية</span>
+            </article>
 
-        <div class="projects-counter">
+            <article class="venture-slide venture-slide--stadium" data-venture-slide role="group" aria-roledescription="slide" aria-label="خدمات التفتيش المستقل في مجمع الملك فهد الرياضي بالرياض" aria-hidden="true">
+                <div class="venture-slide-visual venture-stadium-scene" aria-hidden="true">
+                    <span class="venture-stadium-artwork"><img src="./assets/ventures/king-fahd-stadium-illustration.png" alt="" loading="lazy" decoding="async"></span>
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">مجمع الملك فهد الرياضي / الرياض</span>
+                    <h3>خدمات التفتيش<br><em>المستقل.</em></h3>
+                    <p>الأنظمة الكهربائية / مراقبة الجودة في الموقع</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="3" aria-controls="venture-case-study" aria-expanded="false"><span>استكشف المشروع</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">مستقل / ميداني / دقيق</span>
+            </article>
 
-            <span class="projects-current">01</span>
+            <article class="venture-slide venture-slide--tower" data-venture-slide role="group" aria-roledescription="slide" aria-label="تجديد فندق فور سيزونز في مركز المملكة بالرياض" aria-hidden="true">
+                <div class="venture-slide-visual venture-tower-scene" aria-hidden="true">
+                    <svg class="venture-tower-silhouette" viewBox="0 0 320 560" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M66 0h188l-35 540H101L66 0Zm49 69 8 90c2 21 15 33 37 33s35-12 37-33l8-90h-90Z"/><path fill="currentColor" d="M90 520h140v40H90z"/></svg>
+                    <img class="venture-fs-tree" src="./assets/ventures/four-seasons-tree.svg" alt="" width="667" height="1018" decoding="async">
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">فور سيزونز / مركز المملكة</span>
+                    <h3>تجديد معلم<br><em>بارز.</em></h3>
+                    <p>أعمال مدنية وسباكة ودهان دورات المياه</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="4" aria-controls="venture-case-study" aria-expanded="false"><span>استكشف المشروع</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">الضيافة / التجديد / الرياض</span>
+            </article>
 
-            <span class="projects-slash">/</span>
-
-            <span class="projects-total">05</span>
-
+            <article class="venture-slide venture-slide--qiddiya" data-venture-slide role="group" aria-roledescription="slide" aria-label="اختبارات القبول في المصنع لمشروع منتزه القدية الرياضي" aria-hidden="true">
+                <div class="venture-slide-visual venture-qiddiya-scene" aria-hidden="true">
+                    <img class="venture-qiddiya-logo" src="./assets/ventures/qiddiya-logo.svg" alt="" width="1000" height="1000" decoding="async">
+                </div>
+                <div class="venture-slide-copy">
+                    <span class="venture-slide-kicker">منتزه القدية الرياضي</span>
+                    <h3>اختبارات القبول<br><em>في المصنع.</em></h3>
+                    <p>اختبارات المولدات والمحولات ووحدات RMU ولوحات المفاتيح</p>
+                    <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="5" aria-controls="venture-case-study" aria-expanded="false"><span>استكشف المشروع</span><span aria-hidden="true">↗</span></button>
+                </div>
+                <span class="venture-slide-side-note">المنتزه الرياضي / اختبارات القبول / القدية</span>
+            </article>
         </div>
 
-
-        <!-- GALLERY -->
-
-        <div class="projects-viewport">
-
-            <div class="projects-track">
-
-
-                <!-- PROJECT 1 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_1.jpg"
-                        alt="Project 1"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            01
-                        </span>
-
-                        <h3>
-                            اسم المشروع
-                        </h3>
-
-                        <p>
-                            التصنيف
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 2 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_2.jpg"
-                        alt="Project 2"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            02
-                        </span>
-
-                        <h3>
-                            اسم المشروع
-                        </h3>
-
-                        <p>
-                            التصنيف
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 3 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_3.jpg"
-                        alt="Project 3"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            03
-                        </span>
-
-                        <h3>
-                            اسم المشروع
-                        </h3>
-
-                        <p>
-                            التصنيف
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 4 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_4.jpg"
-                        alt="Project 4"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            04
-                        </span>
-
-                        <h3>
-                            اسم المشروع
-                        </h3>
-
-                        <p>
-                            التصنيف
-                        </p>
-
-                    </div>
-
-                </article>
-
-
-                <!-- PROJECT 5 -->
-
-                <article class="project-slide">
-
-                    <img
-                        src="./assets/landing_page_imgs/img_5.jpg"
-                        alt="Project 5"
-                    >
-
-                    <div class="project-info">
-
-                        <span class="project-number">
-                            05
-                        </span>
-
-                        <h3>
-                            اسم المشروع
-                        </h3>
-
-                        <p>
-                            التصنيف
-                        </p>
-
-                    </div>
-
-                </article>
-
+        <section class="venture-case-study" id="venture-case-study" aria-label="تفاصيل المشروع" hidden>
+            <img class="venture-stadium-detail-art" src="./assets/ventures/king-fahd-stadium-illustration.png" alt="" loading="lazy" decoding="async" aria-hidden="true">
+            <div class="venture-study-bar">
+                <span>إس تي سي / نبذة عن المشروع</span>
+                <button type="button" class="venture-study-close" data-close-venture-study>العودة إلى الغلاف <span aria-hidden="true">↶</span></button>
             </div>
 
+            <div class="venture-study-panel venture-study-panel--stc" data-study-panel="0">
+            <div class="venture-study-layout">
+                <div class="venture-study-gallery" aria-label="صور موقع مشروع إس تي سي">
+                    <figure class="venture-study-photo venture-study-photo--hero">
+                        <img src="./assets/ventures/stc-alwajh-excavator-ducts.jpeg" alt="حفّارة وقنوات برتقالية في موقع العمل على الطريق في الوجه" loading="lazy" decoding="async">
+                        <figcaption>01 / الأعمال الميدانية</figcaption>
+                    </figure>
+                    <figure class="venture-study-photo">
+                        <img src="./assets/ventures/stc-alwajh-duct-trench.jpeg" alt="عاملان بجانب خندق يحتوي على قنوات برتقالية" loading="lazy" decoding="async">
+                        <figcaption>02 / مسار القنوات</figcaption>
+                    </figure>
+                    <figure class="venture-study-photo">
+                        <img src="./assets/ventures/stc-alwajh-excavation-crew.jpeg" alt="حفّارة وفريق ميداني يعملان على امتداد الخندق" loading="lazy" decoding="async">
+                        <figcaption>03 / الفريق الميداني</figcaption>
+                    </figure>
+                </div>
+
+                <div class="venture-study-content">
+                    <span class="venture-study-eyebrow">الوجه / طريق البحر الأحمر</span>
+                    <h3 id="venture-case-study-title">تمديد قنوات <em>الألياف البصرية.</em></h3>
+                    <p>تُضاف تفاصيل المشروع لاحقًا.</p>
+                    <div class="venture-study-progress" aria-label="تم تمديد 8.2 كيلومتر من قنوات الألياف البصرية">
+                        <strong>8.2 <span>كم</span></strong>
+                        <span>من قنوات الألياف البصرية</span>
+                    </div>
+                    <span class="venture-study-work">حفر الخنادق / تمديد القنوات</span>
+                </div>
+            </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--view" data-study-panel="1" hidden>
+                <div class="venture-view-detail-copy">
+                    <span class="venture-detail-kicker">ذا فيو مول / الرياض</span>
+                    <h3>صيانة أنظمة<br>التكييف.</h3>
+                    <p class="venture-detail-period">يوليو إلى سبتمبر 2026</p>
+                    <ul class="venture-detail-services">
+                        <li>الفحص بالروبوتات</li>
+                        <li>التنظيف بالروبوتات</li>
+                        <li>إزالة التلوث الميكروبي</li>
+                        <li>التنظيف العميق لأنظمة التكييف</li>
+                        <li>تحسين جودة الهواء الداخلي</li>
+                    </ul>
+                </div>
+                <div class="venture-view-detail-visual">
+                    <figure class="venture-view-detail-photo venture-view-detail-photo--equipment">
+                        <img src="./assets/ventures/view-mall-hvac-equipment.jpeg" alt="فريق الصيانة يعمل على معدات التكييف في ذا فيو مول" loading="lazy" decoding="async">
+                        <figcaption>01 / صيانة المعدات</figcaption>
+                    </figure>
+                    <figure class="venture-view-detail-photo venture-view-detail-photo--site">
+                        <img src="./assets/ventures/view-mall-hvac-site.jpeg" alt="أعمال صيانة التكييف في موقع ذا فيو مول" loading="lazy" decoding="async">
+                        <figcaption>02 / الأعمال الميدانية</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--medical" data-study-panel="2" hidden>
+                <div class="venture-medical-detail-head">
+                    <span class="venture-detail-kicker">مدينة الأمير سلطان الطبية العسكرية</span>
+                    <h3>اختبار <em>الزيوت.</em></h3>
+                    <p>اختبار المعدات الكهربائية والميكانيكية.</p>
+                </div>
+                <div class="venture-medical-detail-body">
+                    <div class="venture-medical-detail-sample" aria-hidden="true"><span class="venture-medical-detail-drop"></span><span>الجودة / التحليل</span></div>
+                    <div class="venture-medical-detail-notes">
+                        <p>تُضاف تفاصيل المشروع لاحقًا.</p>
+                        <div class="venture-placeholder">صورة المعدات ستُضاف لاحقًا</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--stadium" data-study-panel="3" hidden>
+                <div class="venture-stadium-detail-copy">
+                    <div class="venture-stadium-detail-top">
+                        <span class="venture-detail-kicker">مجمع الملك فهد الرياضي / الرياض</span>
+                        <span class="venture-stadium-detail-stamp">تفتيش مستقل في الموقع</span>
+                    </div>
+                    <h3>خدمات التفتيش<br><em>المستقل.</em></h3>
+                    <ul class="venture-detail-services">
+                        <li>تقييم سلامة الأنظمة الكهربائية</li>
+                        <li>مراقبة الجودة في الموقع</li>
+                        <li>فحص جودة الأعمال الكهربائية</li>
+                        <li>مراقبة جودة التركيب</li>
+                    </ul>
+                </div>
+                <div class="venture-stadium-detail-frames">
+                    <figure class="venture-stadium-detail-photo"><img src="./assets/ventures/king-fahad-sports-city-inspection-site.jpeg" alt="فريق التفتيش في موقع مجمع الملك فهد الرياضي" loading="lazy" decoding="async"></figure>
+                    <figure class="venture-stadium-detail-photo"><img src="./assets/ventures/king-fahad-sports-city-inspection-team.jpeg" alt="المفتشون يفحصون المعدات في مجمع الملك فهد الرياضي" loading="lazy" decoding="async"></figure>
+                </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--tower" data-study-panel="4" hidden>
+                <div class="venture-tower-detail-copy">
+                    <span class="venture-detail-kicker">فور سيزونز / مركز المملكة</span>
+                    <h3>تجديد معلم<br><em>بارز.</em></h3>
+                    <p>أعمال مدنية وسباكة</p>
+                    <ul class="venture-detail-services">
+                        <li>أعمال دورات مياه قسم التدبير الفندقي</li>
+                        <li>أعمال الدهان</li>
+                    </ul>
+                </div>
+                <div class="venture-tower-detail-art">
+                    <figure class="venture-tower-detail-photo venture-tower-detail-photo--main">
+                        <img src="./assets/ventures/four-seasons-renovation-works.jpeg" alt="فريق التجديد يعمل داخل فندق فور سيزونز" loading="lazy" decoding="async">
+                    </figure>
+                    <figure class="venture-tower-detail-photo">
+                        <img src="./assets/ventures/four-seasons-finishing-works.jpeg" alt="عمال ينفذون أعمال التشطيبات الداخلية" loading="lazy" decoding="async">
+                    </figure>
+                    <figure class="venture-tower-detail-photo">
+                        <img src="./assets/ventures/four-seasons-work-area.jpeg" alt="منطقة أعمال التجديد المعزولة في فندق فور سيزونز" loading="lazy" decoding="async">
+                    </figure>
+                </div>
+            </div>
+
+            <div class="venture-study-panel venture-study-panel--qiddiya" data-study-panel="5" hidden>
+                <div class="venture-qiddiya-detail-head">
+                    <img class="venture-qiddiya-detail-logo" src="./assets/ventures/qiddiya-logo.svg" alt="شعار القدية" width="1000" height="1000" loading="lazy" decoding="async">
+                    <span class="venture-detail-kicker">منتزه القدية الرياضي</span>
+                    <h3>اختبارات القبول <em>في المصنع.</em></h3>
+                    <ul class="venture-detail-services">
+                        <li>فحص المولدات واختبارها</li>
+                        <li>اختبار قبول محولات القدرة في المصنع</li>
+                        <li>فحص جودة وحدات الربط الحلقي (RMU)</li>
+                        <li>اختبار قبول لوحات الجهد المنخفض والمتوسط في المصنع</li>
+                        <li>ضمان جودة الأعمال الكهربائية والامتثال</li>
+                    </ul>
+                </div>
+                <div class="venture-qiddiya-detail-track">
+                    <div class="venture-qiddiya-detail-gallery">
+                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-test-equipment.jpeg" alt="معدات كهربائية مجهزة لاختبار القبول في المصنع" loading="lazy" decoding="async"></figure>
+                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-electrical-connections.jpeg" alt="توصيلات كهربائية مجهزة للاختبار" loading="lazy" decoding="async"></figure>
+                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-power-analyzer.jpeg" alt="جهاز تحليل جودة الطاقة أثناء الاختبار" loading="lazy" decoding="async"></figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <button class="venture-arrow venture-arrow--prev" type="button" aria-label="المشروع السابق"><span aria-hidden="true">←</span></button>
+        <button class="venture-arrow venture-arrow--next" type="button" aria-label="المشروع التالي"><span aria-hidden="true">→</span></button>
+        <div class="venture-carousel-footer">
+            <div class="venture-carousel-progress" aria-label="اختر مشروعًا">
+                <button class="is-active" type="button" data-venture-go="0" aria-label="عرض مشروع إس تي سي" aria-current="true"></button>
+                <button type="button" data-venture-go="1" aria-label="عرض مشروع ذا فيو مول"></button>
+                <button type="button" data-venture-go="2" aria-label="عرض مشروع مدينة الأمير سلطان الطبية العسكرية"></button>
+                <button type="button" data-venture-go="3" aria-label="عرض مشروع مجمع الملك فهد الرياضي"></button>
+                <button type="button" data-venture-go="4" aria-label="عرض مشروع فندق فور سيزونز"></button>
+                <button type="button" data-venture-go="5" aria-label="عرض مشروع منتزه القدية الرياضي"></button>
+            </div>
         </div>
-
     </div>
-
-
-    <!-- NAVIGATION -->
-
-    <div class="projects-navigation">
-
-        <button
-            class="project-nav project-prev"
-            aria-label="المشروع السابق"
-        >
-            ←
-        </button>
-
-        <button
-            class="project-nav project-next"
-            aria-label="المشروع التالي"
-        >
-            →
-        </button>
-
-    </div>
-
 </section>
 
-    <!-- ==========================
+<!-- ==========================
 MIIKU CHAN
 ========================== -->
 
@@ -1074,17 +1109,17 @@ MIIKU CHAN
     </button>
 
 
-    <!-- الأسئلة الشائعة Panel -->
+    <!-- FAQ Panel -->
     <div class="faq-panel" id="faqPanel">
 
         <!-- Header -->
         <div class="faq-header">
             <div>
-                <span class="faq-eyebrow">وحدة المعرفة التفاعلية الذكية من MEHR</span>
+                <span class="faq-eyebrow">وحدة المعرفة التفاعلية الذكية من مِهر</span>
                 <h3>MIIKU v1</h3>
             </div>
 
-            <button class="faq-close" id="faqClose" aria-label="Close الأسئلة الشائعة">
+            <button class="faq-close" id="faqClose" aria-label="إغلاق الأسئلة الشائعة">
                 ×
             </button>
         </div>
@@ -1098,36 +1133,34 @@ MIIKU CHAN
         مرحبًا!
         <br>
 
-        أنا <strong>MIIKU</strong>!
+        أنا <strong>ميكو</strong>!
         <br>
         <br>
 
-        أنا المساعد الافتراضي للمعلومات في Mehr Global.
-        يمكنني مساعدتك في العثور على إجابات حول ما نقدمه،
-        وخدماتنا ومعايير ISO وغير ذلك.
+        أنا المساعد الافتراضي لمِهر العالمية. يمكنني مساعدتك في معرفة المزيد عن أعمالنا وخدماتنا ومعايير الأيزو.
         <br><br>
 
         ماذا تود أن تعرف؟
     </div>
 
 
-    <!-- الأسئلة الشائعة Questions -->
+    <!-- FAQ Questions -->
     <div class="faq-questions" id="faqQuestions">
 
         <button data-question="ماذا تقدمون؟">
             ماذا تقدمون؟
         </button>
 
-        <button data-question="ما نوع الشركة هذه؟">
-            ما نوع الشركة التي أنتم؟
+        <button data-question="ما طبيعة شركتكم؟">
+            ما طبيعة شركتكم؟
         </button>
 
-        <button data-question="هل الخدمات مقتصرة على المجالات المذكورة؟">
-            هل خدماتكم مقتصرة على هذه المجالات؟
+        <button data-question="هل خدماتكم محصورة في هذه المجالات؟">
+            هل خدماتكم محصورة في هذه المجالات؟
         </button>
 
-        <button data-question="كم عدد معايير ISO التي تقدمونها؟">
-            كم عدد معايير ISO التي تقدمونها؟
+        <button data-question="ما معايير الأيزو التي تدعمونها؟">
+            ما معايير الأيزو التي تدعمونها؟
         </button>
 
     </div>
@@ -1140,11 +1173,11 @@ MIIKU CHAN
             <input
                 type="text"
                 id="faqInput"
-                placeholder="اكتب سؤالك..."
+                placeholder="اكتب سؤالك…"
                 autocomplete="off"
             >
 
-            <button type="submit" aria-label="Send question">
+            <button type="submit" aria-label="إرسال السؤال">
                 <svg viewBox="0 0 24 24">
                     <path d="M3 20L21 12L3 4V10L16 12L3 14V20Z"/>
                 </svg>
@@ -1156,13 +1189,14 @@ MIIKU CHAN
 
 </div>
 
- <section class="contact-section">
+ <section class="contact-section" id="contact_section">
 
     <!-- FULL SECTION BACKGROUND -->
     <img
         class="contact-bg"
-        src="./assets/pexels-roberto-nickson-2478248.jpg"
+        src="./assets/section_imgs/contact_saudi_riyadh_nightscape.png"
         alt=""
+        data-office-background="saudi"
     >
 
     <!-- DARK OVERLAY -->
@@ -1178,8 +1212,8 @@ MIIKU CHAN
         <div class="info-content">
 
             <h1>
-                هل لديك مشروع؟<br>
-                .لنجعله واقعًا
+                هل لديك مشروع في ذهنك؟<br>
+                لنعمل عليه معًا.
             </h1>
 
 
@@ -1191,20 +1225,55 @@ MIIKU CHAN
 
                 <!-- ADDRESS -->
 
-                <div class="detail-block">
+                <div class="detail-block office-switcher">
 
                     <h2>العنوان</h2>
 
-                    <p>
+                    <div class="office-tabs" role="tablist" aria-label="مواقع مكاتب مِهر العالمية">
+                        <button class="office-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="office-saudi" id="office-tab-saudi" data-office="saudi">
+                            <svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" rx="1.5" fill="#006c35"/><path d="M5 6.4h14M6.3 9.4h11.4M9.1 11.7h6.1" stroke="#fff" stroke-width=".85" stroke-linecap="round"/><path d="M9 13.2h6" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/></svg>
+                            <span class="office-tab-name">السعودية</span>
+                        </button>
+                        <button class="office-tab" type="button" role="tab" aria-selected="false" aria-controls="office-canada" id="office-tab-canada" data-office="canada" tabindex="-1">
+                            <svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" rx="1.5" fill="#fff"/><path d="M0 0h5.2v16H0zm18.8 0H24v16h-5.2z" fill="#d52b1e"/><path d="m12 3.3.72 2.02 1.65-.67-.6 1.74 1.65.26-1.53 1.06 1.01 1.2-1.94-.2-.96 1.64-.96-1.64-1.94.2 1.01-1.2L8.62 6.66l1.65-.26-.6-1.74 1.65.67z" fill="#d52b1e"/></svg>
+                            <span class="office-tab-name">كندا</span>
+                        </button>
+                        <button class="office-tab" type="button" role="tab" aria-selected="false" aria-controls="office-australia" id="office-tab-australia" data-office="australia" tabindex="-1">
+                            <svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" rx="1.5" fill="#012169"/><path d="M0 0h10v7H0z" fill="#012169"/><path d="m0 .7 8.8 5.6M9 0 .9 7" stroke="#fff" stroke-width="1.6"/><path d="M4.15 0v7M0 3.5h10" stroke="#c8102e" stroke-width=".85"/><g fill="#fff"><circle cx="16.5" cy="4" r="1.1"/><circle cx="19.2" cy="8.2" r=".8"/><circle cx="14" cy="10.3" r=".75"/><circle cx="18" cy="12.5" r="1"/></g></svg>
+                            <span class="office-tab-name">أستراليا</span>
+                        </button>
+                        <button class="office-tab" type="button" role="tab" aria-selected="false" aria-controls="office-india" id="office-tab-india" data-office="india" tabindex="-1">
+                            <svg viewBox="0 0 24 16" aria-hidden="true"><rect width="24" height="16" rx="1.5" fill="#fff"/><path d="M0 0h24v5.33H0z" fill="#ff9933"/><path d="M0 10.67h24V16H0z" fill="#138808"/><circle cx="12" cy="8" r="1.55" fill="none" stroke="#000080" stroke-width=".45"/><circle cx="12" cy="8" r=".28" fill="#000080"/></svg>
+                            <span class="office-tab-name">الهند</span>
+                        </button>
+                    </div>
+
+                    <div class="office-panel is-active" id="office-saudi" role="tabpanel" aria-labelledby="office-tab-saudi" data-office-panel="saudi">
+                        <span class="office-location">الرياض، السعودية</span>
                         <a
                             href="https://www.google.com/maps/place/24%C2%B039'52.0%22N+46%C2%B042'27.1%22E/@24.6644619,46.7075248,20.69z/data=!4m4!3m3!8m2!3d24.664434!4d46.70753?entry=ttu&g_ep=EgoyMDI2MDgxOS4wIKXMDSoASAFQAw%3D%3D"
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            <span>Al Dabab Street</span>
-                            <span>P.O. Box 038503 · Riyadh 11355</span>
+                            <span>شارع الضباب</span>
+                            <span>ص.ب. 038503 · الرياض 11355</span>
                         </a>
-                    </p>
+                    </div>
+
+                    <div class="office-panel" id="office-canada" role="tabpanel" aria-labelledby="office-tab-canada" data-office-panel="canada" hidden>
+                        <span class="office-location">تورونتو، كندا</span>
+                        <p>275 شارع سامون<br>إيست يورك، أونتاريو، كندا · M4J 1Z8</p>
+                    </div>
+
+                    <div class="office-panel" id="office-australia" role="tabpanel" aria-labelledby="office-tab-australia" data-office-panel="australia" hidden>
+                        <span class="office-location">كانبرا، أستراليا</span>
+                        <p>مكتب رقم 308، الطابق الثامن<br>121 شارع ماركوس كلارك، كانبرا، ACT 2601</p>
+                    </div>
+
+                    <div class="office-panel" id="office-india" role="tabpanel" aria-labelledby="office-tab-india" data-office-panel="india" hidden>
+                        <span class="office-location">جايبور، الهند</span>
+                        <p>A-25، ناندبوري، الممر 6، قرب بايس غودام<br>هاوا ساداك، جايبور 302006، راجستان، الهند</p>
+                    </div>
 
                 </div>
 
@@ -1228,13 +1297,24 @@ MIIKU CHAN
 
                     <h2>الهاتف</h2>
 
-                    <a href="tel:+966507985330">
-                        +966 50 798 5330
-                    </a>
+                    <div class="office-phone-panels">
+                        <div class="office-phone-panel is-active" data-office-panel="saudi">
+                            <a href="tel:+966507985330">+966 50 798 5330</a>
+                            <a href="tel:+966550873619">+966 55 087 3619</a>
+                        </div>
 
-                    <a href="tel:+966550873619">
-                        +966 55 087 3619
-                    </a>
+                        <div class="office-phone-panel" data-office-panel="canada" hidden>
+                            <a href="tel:+14372249095">+1 (437) 224-9095</a>
+                        </div>
+
+                        <div class="office-phone-panel" data-office-panel="australia" hidden>
+                            <a href="tel:+61448699419">+61 448 699 419</a>
+                        </div>
+
+                        <div class="office-phone-panel" data-office-panel="india" hidden>
+                            <a href="tel:+919829833394">+91 98298 33394</a>
+                        </div>
+                    </div>
 
                 </div>
 
@@ -1260,7 +1340,7 @@ MIIKU CHAN
                         </span>
 
                         <small>
-                            نحن على بُعد رسالة واحدة
+                            راسلنا وسنساعدك.
                         </small>
 
                     </div>
@@ -1399,14 +1479,14 @@ MIIKU CHAN
                     id="message"
                     name="message"
                     required
-                    placeholder="مرحبًا، أرغب في مناقشة مشروع مع فريقكم..."
+                    placeholder="مرحبًا، أود مناقشة مشروع مع فريقكم…"
                 ></textarea>
 
             </div>
 
 
             <!-- ==========================
-     إرسال
+     SUBMIT
 ========================== -->
 
 <div class="submit-wrapper">
@@ -1418,7 +1498,7 @@ MIIKU CHAN
     >
         <span class="submit-text">إرسال</span>
         <span class="submit-loading" aria-hidden="true">
-            جارٍ الإرسال...
+            جارٍ الإرسال…
         </span>
     </button>
 
@@ -1443,31 +1523,31 @@ MIIKU CHAN
 
         <!-- TOP LEFT -->
         <div class="footer-brand">
-            <h2>MEHR Global</h2>
-            <p>نتجاوز حدود الإمكان.</p>
+            <h2>مِهر العالمية</h2>
+            <p>أبعد من حدود الممكن.</p>
         </div>
 
 
         <!-- TOP RIGHT -->
         <div class="footer-links">
-            <a href="./services_page/services.html">الخدمات</a>
+            <a href="./services_page/services_ar.html">الخدمات</a>
         </div>
 
 
         <!-- BOTTOM LEFT -->
         <div class="footer-bottom">
-            <p>© 2026 MEHR Global. جميع الحقوق محفوظة.</p>
+            <p>© 2026 مِهر العالمية. جميع الحقوق محفوظة.</p>
         </div>
 
 
         <!-- BOTTOM RIGHT -->
         <div class="footer-socials">
 
-    <a href="#" aria-label="LinkedIn">
+    <a href="#" aria-label="لينكدإن">
         <i class="fa-brands fa-linkedin-in"></i>
     </a>
 
-    <a href="#" aria-label="Facebook">
+    <a href="#" aria-label="فيسبوك">
         <i class="fa-brands fa-facebook-f"></i>
     </a>
 
@@ -1488,7 +1568,7 @@ MIIKU CHAN
 <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 
-<script type="module" src="./js/script.js"></script>
+<script type="module" src="./js/script.js?v=arabic-pages"></script>
 
 </body>
 
