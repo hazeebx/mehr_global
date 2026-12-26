@@ -135,6 +135,8 @@ for (const i of [0,1]) {
     function annotate(file,type,entity,entities=[]) {
         const prefix = file.includes('/') ? '../' : './'
         const consent = `    <!-- mehr-consent -->
+    <link rel="stylesheet" href="${prefix}css/responsive.css?v=1">
+    <script defer src="${prefix}js/mobile-nav.js?v=1"></script>
     <link rel="stylesheet" href="${prefix}css/consent.css">
     <script defer src="${prefix}js/consent.js"></script>
     <template id="goji-source">

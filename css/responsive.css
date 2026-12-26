@@ -1,0 +1,58 @@
+.menu-trigger {display:none}
+html:has(.site-menu[open],.mobile-menu.active) {overflow:hidden}
+.site-menu {position:fixed;inset:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:84px 16px 32px;background:#111;color:white;font-family:inherit}
+.site-menu[open] {display:flex;flex-direction:column}
+.site-menu button,.menu-trigger {width:44px;height:44px;border:0;background:transparent;color:white;cursor:pointer}
+.site-menu button,.site-menu .menu-language {position:absolute;top:18px;right:14px;font-size:30px;line-height:44px}
+.site-menu .menu-language {right:74px;color:#edd49b;text-decoration:none;font-size:16px}
+.site-menu nav {display:flex;flex-direction:column;align-items:center;gap:16px;margin:auto;width:100%;padding:0}
+.site-menu nav a {color:white;text-decoration:none;font-size:clamp(24px,4svh,32px);font-weight:500;line-height:1.5;margin:0}
+@media(max-width:900px){
+    body header.menu-ready {position:relative;height:80px;display:flex;align-items:center;padding:0 18px;direction:ltr}
+    body.services-page header.header.menu-ready,body.subpage header.header.menu-ready,body header.header.menu-ready {position:absolute;inset:0 0 auto;transform:none;height:90px;padding:0}
+    header.menu-ready .nav-left,header.menu-ready .nav-right,header.menu-ready > nav:not(.nav-left) a:not(:first-child) {display:none}
+    header.menu-ready > nav:not(.nav-left) {margin:0;padding:0;font-size:17px}
+    header.menu-ready .menu-trigger {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;position:absolute;right:12px;top:50%;transform:translateY(-50%)}
+    .menu-trigger span {width:22px;height:2px;background:currentColor}
+    body:has(.menu-ready) .about-intro-content,body.services-page:has(.menu-ready) .services-hero.hero {padding-top:108px}
+}
+@media(max-width:1050px){
+    .contact-section {grid-template-columns:minmax(0,1fr);padding:40px 5vw;gap:24px}
+    .contact-info,.contact-form-wrapper {min-width:0;max-width:38rem;margin-inline:auto;top:auto}
+    .info-content {padding:0}
+    .contact-form-wrapper {padding:clamp(16px,4vw,30px)}
+    .contact-section :is(input,textarea,select) {min-width:0;max-width:100%;font-size:16px}
+    .form-group {min-width:0}
+}
+@media(max-width:560px){
+    .form-row {grid-template-columns:minmax(0,1fr)}
+    .whatsapp-cta {flex-direction:column;align-items:stretch;gap:12px}
+    .whatsapp-button {justify-content:center}
+    .contact-details {padding:20px}
+}
+@media(max-width:768px){
+    header.header:has(.mobile-menu-btn) {direction:ltr}
+    .header .mobile-menu-btn {right:12px;width:44px;height:44px;align-items:center}
+    .faq-bot {position:absolute;right:60px;top:10px;bottom:auto;height:40px}
+    .faq-toggle,.faq-toggle:hover {width:40px;justify-content:center;padding:0;background:transparent;box-shadow:none}
+    .faq-toggle-text {display:none}
+    .faq-panel {position:fixed;inset:auto 0 0;width:min(380px,100vw);height:min(560px,100dvh)}
+    .hero-left h1:lang(en) {font-size:min(11vw,4.5rem)}
+}
+@media(min-width:769px){
+    .hero-left h1:lang(en) {font-size:min(4.15vw,60px)}
+}
+.venture-slide-copy {container-type:inline-size}
+.venture-slide-copy h3:lang(en) {font-size:min(17cqw,8.6vw)}
+.venture-slide--view .venture-slide-copy h3:lang(en) {font-size:min(14.5cqw,8vw)}
+@media(max-width:900px){
+    .venture-slide-copy h3:lang(en),.venture-slide--stc .venture-slide-copy h3:lang(en) {font-size:min(17cqw,5.5rem)}
+    .venture-slide--view .venture-slide-copy h3:lang(en) {font-size:min(14.5cqw,5rem)}
+}
+@media(max-width:600px){
+    .venture-slide--view .venture-slide-copy {width:84%}
+    .venture-qiddiya-logo {top:auto;bottom:10%;right:12%;width:76%;height:34%}
+}
+@media(min-width:901px){
+    .venture-slide--stc .venture-slide-copy h3:lang(en) {font-size:min(17cqw,8vw)}
+}

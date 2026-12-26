@@ -1655,7 +1655,7 @@
     outline-offset: 3px;
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1300px) {
     .design-service-heading { align-items: flex-start; flex-direction: column; }
     .design-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .design-card,
@@ -2343,4 +2343,58 @@ body.saas-image-lightbox-open { overflow: hidden; }
     background: #ffffff14;
     outline: 1px solid currentColor;
     outline-offset: -3px;
+}
+
+/* Services explorer on narrow screens */
+@media (max-width: 1360px) {
+    .content-top, .content-bottom {grid-template-columns:minmax(0,1fr);gap:24px}
+    .hero-image {max-width:100%;height:auto;aspect-ratio:16/9}
+    .explorer-content {padding:24px}
+}
+@media (max-width: 1100px) {
+    .services-page .services-layout {grid-template-columns:minmax(0,1fr);gap:16px;padding:20px 16px 36px}
+    .services-layout .service-master-nav {padding:8px}
+    .services-layout .master-tabs {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+    .services-layout .master-tab {justify-content:center;padding:0 4px;min-height:44px;font-size:14px}
+    .master-tab-dot {display:none}
+    .services-layout .explorer {grid-template-columns:minmax(0,260px) minmax(0,1fr);height:auto;min-height:0}
+    .explorer-list {max-height:460px}
+    .services-layout .explorer-content {overflow:visible}
+    .services-hero-content {grid-template-columns:1fr 1fr;gap:20px}
+    .services-page .nav-left {gap:20px}
+}
+@media (max-width: 800px) {
+    .services-page .header {padding:0 18px;display:block;height:auto}
+    .services-page .nav-right {position:absolute;right:18px;top:20px}
+    .services-page .header a {font-size:clamp(12px,3.5vw,15px);height:44px}
+    .services-page .nav-left {position:static;transform:none;margin-top:92px;justify-content:space-between;gap:4px}
+    .services-page .header a::after {bottom:4px}
+    .services-hero.hero {padding:154px 18px 24px}
+    .services-hero-content,.services-layout .explorer,.check-grid {grid-template-columns:minmax(0,1fr)}
+    .services-hero-content {gap:14px}
+    .services-layout .explorer-list {max-height:225px;flex:auto}
+    .services-layout .explorer-content {padding:22px 16px}
+    .content-top h2 {font-size:clamp(26px,7vw,36px)}
+    .service-stage {overflow-wrap:anywhere}
+    .content-top > *, .content-bottom > *, .search-box input {min-width:0}
+}
+@media (max-width: 520px) {
+    .services-layout .master-tabs {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .services-page .services-layout {padding-inline:12px}
+}
+.services-layout :is(.item-code,.item-name) {white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+@media(max-width:1100px){
+    .services-layout .item-code {font-size:13px}
+    .services-layout .item-name,.services-layout .explorer-sidebar-head p {font-size:12px}
+    .services-layout .search-box input {font-size:16px}
+    .services-layout .check-item {font-size:14px}
+}
+@media(max-width:800px){
+    .services-page .header {padding-top:92px}
+    .services-page .nav-left {margin-top:0}
+}
+@media (max-width:1100px) {
+    .services-layout .content-top > div > p {font-size:15px}
+    .services-layout .section-title {font-size:13px}
+    .services-layout .consultation-card p {font-size:14px}
 }
