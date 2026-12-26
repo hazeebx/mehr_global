@@ -89,6 +89,9 @@ ${body}
     page(privacy,notice,t('How Mehr Global handles website enquiries and how to contact us about your information.','كيف تتعامل مهر جلوبال مع الاستفسارات وكيف تتواصل معنا بشأن بياناتك'),`<h1>${notice}</h1>
 <h2>${t('Contact form','نموذج التواصل')}</h2>
 <p>${t('When you submit the form, Formspree receives your name, email address, phone number, subject and message and forwards your enquiry to Mehr Global. We use these details to review your request and respond. Please leave sensitive information out of your message.','عند إرسال النموذج تستقبل خدمة Formspree اسمك وبريدك الإلكتروني ورقم هاتفك وموضوع رسالتك ومحتواها وتحيل استفسارك إلى مهر جلوبال. نستخدم هذه البيانات لدراسة طلبك والرد عليك. يرجى عدم تضمين معلومات حساسة في رسالتك')}</p>
+<h2>${t('Optional visitor tracking','تتبع الزيارات الاختياري')}</h2>
+<p>${t('If you accept, we load Gojiberry to help identify companies visiting our site. Gojiberry may process your IP address, browser information and pages visited and may use cookies. Declining does not limit access to this website.', 'إذا وافقت نحمّل خدمة Gojiberry لمساعدتنا في معرفة الشركات التي تزور موقعنا. قد تعالج الخدمة عنوان الإنترنت ومعلومات المتصفح والصفحات التي تزورها وقد تستخدم ملفات تعريف الارتباط. لن يؤثر الرفض على استخدامك للموقع')}</p>
+<p>${t('We save your choice in this browser’s local storage when available. To stop future tracking, open Cookie settings at the bottom of any page and select Decline. This reloads pages running the tracker. It does not erase data already sent. You can clear stored cookies in your browser settings.', 'نحفظ اختيارك في التخزين المحلي للمتصفح عند توفره. لإيقاف التتبع مستقبلا افتح إعدادات ملفات تعريف الارتباط أسفل أي صفحة واختر رفض. ستتم إعادة تحميل الصفحات التي تعمل فيها الخدمة. لا يؤدي ذلك إلى حذف البيانات المرسلة سابقا. يمكنك مسح ملفات تعريف الارتباط من إعدادات المتصفح')}</p>
 <h2>${t('Website storage and external services','التخزين وخدمات الأطراف الأخرى')}</h2>
 <p>${t('Your browser remembers whether the introduction has played during this session and can cache project images. External providers of fonts, images and scripts may receive technical information such as your IP address. When you follow links to WhatsApp, LinkedIn or Facebook, their privacy notices apply.','يتذكر متصفحك عرض المقدمة خلال الجلسة وقد يخزن صور المشاريع مؤقتا. قد يتلقى مزودو الخطوط والصور والبرمجيات معلومات تقنية مثل عنوان الإنترنت الخاص بك. عند الانتقال إلى واتساب أو لينكدإن أو فيسبوك تسري إشعارات الخصوصية الخاصة بها')}</p>
 <h2>${t('Your information','بياناتك')}</h2>
@@ -127,7 +130,20 @@ for (const i of [0,1]) {
     const site = {'@type':'WebSite','@id':siteId,name,url:origin,inLanguage:['en','ar'],publisher:{'@id':orgId}}
     const directory = []
     function annotate(file,type,entity,entities=[]) {
-        const html = readFileSync(file,'utf8').replace(/\s*<script type="application\/ld\+json" id="mehr-schema">[\s\S]*?<\/script>/g,'')
+        const prefix = file.includes('/') ? '../' : './'
+        const consent = `    <!-- mehr-consent -->
+    <link rel="stylesheet" href="${prefix}css/consent.css">
+    <script defer src="${prefix}js/consent.js"></script>
+    <template id="goji-source">
+        <!-- Goji Website visitors -->
+        <!-- Cookie banner: to track only after consent, uncomment the next line and call window.GojiberryVisitors.init() from your banner's "Accept" handler. -->
+        <script>window.GojiberryVisitors=window.GojiberryVisitors||{init:function(){window.GojiberryVisitors.initCalled=true}};</script>
+        <script async src="https://visitor.wv.gojiberry.ai/wv.js?uid=76440&aid=46866"></script>
+    </template>
+    <!-- /mehr-consent -->`
+        const html = readFileSync(file,'utf8')
+            .replace(/\s*<!-- mehr-consent -->[\s\S]*?<!-- \/mehr-consent -->/g,'')
+            .replace(/\s*<script type="application\/ld\+json" id="mehr-schema">[\s\S]*?<\/script>/g,'')
         const page = {
             '@type':type,'@id':url(file)+'#webpage',url:url(file),inLanguage:lang,
             name:html.match(/<title>(.*?)<\/title>/)[1].replaceAll('&amp;','&'),
@@ -135,7 +151,7 @@ for (const i of [0,1]) {
         }
         const graph = [page,site,file===root[i] ? company : {'@type':'Organization','@id':orgId,name,url:origin},...entities]
         const json = JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')
-        writeFileSync(file,html.replace('</head>',()=> '    <script type="application/ld+json" id="mehr-schema">'+json+'</script>\n</head>'))
+        writeFileSync(file,html.replace('</head>',()=> '    <script type="application/ld+json" id="mehr-schema">'+json+'</script>\n'+consent+'\n</head>'))
     }
     for (const group of ['iso','it','api','contracting']) {
         for (const [key,item] of Object.entries(catalog[group+'Data'])) {

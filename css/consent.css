@@ -1,0 +1,38 @@
+#visitor-choice[hidden], body:has(#loader) #visitor-choice { display: none; }
+#visitor-choice {
+    position: fixed;
+    z-index: 2147483646;
+    inset-inline: 0;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    margin: auto;
+    width: min(32rem, 94vw);
+    max-height: 85vh;
+    overflow: auto;
+    box-sizing: border-box;
+    padding: 1.2rem;
+    background: #161719;
+    color: #fffaf0;
+    border: 1px solid #776542;
+    border-radius: 16px;
+    box-shadow: 0 10px 38px #0004;
+    text-align: start;
+    font: 16px/1.5 Inter, Arial, sans-serif;
+}
+#visitor-choice p { color: inherit; margin: .5rem 0 1rem; font: 14px/1.55 Inter, Arial, sans-serif; }
+#visitor-choice a, #visitor-settings { text-decoration: underline; color: #edd398; }
+#visitor-choice div { display: flex; gap: .75rem; }
+#visitor-choice button {
+    flex: 1;
+    min-height: 44px;
+    border: 1px solid #e6c37c;
+    background: transparent;
+    color: #fffaf0;
+    font: 600 15px Inter, Arial, sans-serif;
+    border-radius: 24px;
+    cursor: pointer;
+}
+#visitor-choice button:hover { color: #171717; background: #e6c37c; }
+.visitor-bar { padding: .5rem 4%; text-align: center; background: #111316; }
+#visitor-settings { background: none; border: 0; padding: .6rem 0; font: 14px/1.5 Inter, Arial, sans-serif; cursor: pointer; }
+#visitor-settings:focus-visible, #visitor-choice :focus-visible { outline: 2px solid white; outline-offset: 3px; }
+
