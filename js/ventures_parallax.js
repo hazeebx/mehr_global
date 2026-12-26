@@ -2,6 +2,34 @@ const carousel = document.querySelector('.ventures-carousel');
 const isArabicVentures = document.documentElement.lang === 'ar';
 
 if (carousel) {
+    const ventureImages = [...carousel.querySelectorAll('img[src]')];
+    const serviceWorker = navigator.serviceWorker;
+    const cacheRegistration = serviceWorker?.register(new URL('../ventures-cache.js', import.meta.url))
+        .catch(() => null);
+
+    const preloadImages = () => {
+        for (const image of ventureImages) image.loading = 'eager';
+
+        if (cacheRegistration && !serviceWorker.controller) {
+            const sources = [...new Set(ventureImages.map(image => image.src))];
+            cacheRegistration
+                .then(registration => registration && serviceWorker.ready)
+                .then(registration => registration?.active?.postMessage({ type: 'cache-venture-images', sources }))
+                .catch(() => {});
+        }
+    };
+
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => {
+            if (!entries.some(entry => entry.isIntersecting)) return;
+            observer.disconnect();
+            preloadImages();
+        }, { rootMargin: '800px 0px' });
+        observer.observe(carousel.closest('#ventures') || carousel);
+    } else {
+        preloadImages();
+    }
+
     const slides = [...carousel.querySelectorAll('[data-venture-slide]')];
     const selectors = [...carousel.querySelectorAll('[data-venture-go]')];
     const previous = carousel.querySelector('.venture-arrow--prev');

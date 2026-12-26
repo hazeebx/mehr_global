@@ -1,4 +1,4 @@
-import { RINGS } from "./rings.js";
+import { RINGS } from "../../js/globe-20.js";
 
 (function () {
 
@@ -334,7 +334,7 @@ import { RINGS } from "./rings.js";
     // Higher number = fewer particles.
     // 10 is a good balance for this small globe.
 
-    const PARTICLE_STEP = 20;
+    // Coordinates are pre-sampled in the shared globe module.
 
 
     for (
@@ -344,7 +344,7 @@ import { RINGS } from "./rings.js";
         for (
             let i = 0;
             i < ring.length;
-            i += PARTICLE_STEP
+            i++
         ) {
 
             const [

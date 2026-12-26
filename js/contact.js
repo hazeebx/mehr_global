@@ -214,16 +214,7 @@ if (contactForm) {
                 document.getElementById("message");
 
 
-            console.log(
-                "Form fields:",
-                {
-                    name,
-                    email,
-                    phone,
-                    subject,
-                    message
-                }
-            );
+
 
 
             /* ==============================
@@ -440,23 +431,6 @@ if (contactForm) {
             /* ==============================
                DEBUG FORM DATA
             ============================== */
-
-            console.log(
-                "Form data being sent:"
-            );
-
-            for (
-                const [key, value]
-                of formData.entries()
-            ) {
-
-                console.log(
-                    `${key}:`,
-                    value
-                );
-
-            }
-
 
             /* ==============================
                SEND TO FORMSPREE
@@ -737,7 +711,7 @@ const contactBackground =
     document.querySelector(".contact-bg");
 
 const officeBackgrounds = {
-    saudi: "./assets/section_imgs/contact_saudi_riyadh_nightscape.png",
+    saudi: "./assets/optimized/section_imgs/contact_saudi_riyadh_nightscape.webp",
     canada: "./assets/section_imgs/contact_canada_gold.webp",
     australia: "./assets/section_imgs/contact_australia_gold.webp",
     india: "./assets/section_imgs/contact_india_gold.webp"
@@ -749,16 +723,16 @@ let backgroundRequest = 0;
 function setOfficeBackground(office) {
 
     const source = officeBackgrounds[office];
+    const request = ++backgroundRequest;
 
     if (
         !contactBackground ||
         !source ||
-        contactBackground.dataset.officeBackground === office
+        (contactBackground.dataset.officeBackground === office && !contactBackground.classList.contains("is-changing"))
     ) {
         return;
     }
 
-    const request = ++backgroundRequest;
     const image = new Image();
 
     image.onload = () => {
@@ -782,10 +756,7 @@ function setOfficeBackground(office) {
 }
 
 
-Object.values(officeBackgrounds).forEach(source => {
-    const image = new Image();
-    image.src = source;
-});
+// Other office backgrounds load on selection.
 
 
 if (officeTabs.length && officePanels.length) {

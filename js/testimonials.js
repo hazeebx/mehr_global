@@ -4,7 +4,7 @@
 
 const stack = document.querySelector(".testimonial-stack");
 
-if (stack) {
+if (stack && window.gsap) {
 
     const cards = [...stack.querySelectorAll(".testimonial-card")];
     const loader = document.querySelector(".testimonial-loader");

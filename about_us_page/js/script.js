@@ -1,7 +1,7 @@
 import "./header.js";
-import "../../js/prefetch_global.js";
+import "../../js/prefetch_global.js?v=intent";
 
-import "./globe_renderrer.js";
+import "./globe_renderrer.js?v=compact";
 
 const gallery = document.querySelector(".about-gallery-grid");
 const preview = document.querySelector(".about-gallery-preview");
@@ -12,7 +12,7 @@ gallery.addEventListener("click", event => {
     if (!thumbnail) return;
 
     const photo = new Image();
-    photo.src = thumbnail.currentSrc || thumbnail.src;
+    photo.src = thumbnail.dataset.full || thumbnail.src;
     photo.alt = thumbnail.alt;
     previewPhoto.replaceChildren(photo);
     preview.showModal();

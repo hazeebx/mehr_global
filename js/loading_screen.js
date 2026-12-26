@@ -1,4 +1,4 @@
-document.addEventListener("DOMContentLoaded", () => {
+(() => {
 
     const loader =
         document.getElementById("loader");
@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // CHECK IF LOADER WAS ALREADY SHOWN
     // ==========================
 
-    if (sessionStorage.getItem("mehrLoaderShown")) {
+    if (!loader || !window.gsap || sessionStorage.getItem("mehrLoaderShown")) {
 
         if (loader) {
             loader.remove();
@@ -19,6 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
     }
 
+    loader.dataset.started = "true";
     // Mark loader as shown for this browser session
     sessionStorage.setItem("mehrLoaderShown", "true");
 
@@ -407,4 +408,4 @@ document.addEventListener("DOMContentLoaded", () => {
 
     });
 
-});
+})();

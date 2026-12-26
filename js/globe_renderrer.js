@@ -1,4 +1,4 @@
-import { RINGS } from "./rings.js";
+import { RINGS } from "./globe-8.js";
 
 (function () {
 
@@ -232,7 +232,7 @@ import { RINGS } from "./rings.js";
     const particles = [];
 
 
-    const PARTICLE_STEP = 8;
+    // Coordinates are pre-sampled in the shared globe module.
 
 
     for (
@@ -242,7 +242,7 @@ import { RINGS } from "./rings.js";
         for (
             let i = 0;
             i < ring.length;
-            i += PARTICLE_STEP
+            i++
         ) {
 
             const [

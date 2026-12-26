@@ -13,7 +13,11 @@
     <link rel="stylesheet" href="./css/style.css?v=language-right">
 
 
-    <title>Mehr version Alpha v2</title>
+    <title>Mehr Global Company</title>
+    <meta name="description" content="Explore Mehr Global Company’s ISO and API consulting, technology services, contracting and project experience.">
+    <link rel="canonical" href="https://www.mehrconsultants.com/">
+    <link rel="alternate" hreflang="en" href="https://www.mehrconsultants.com/">
+    <link rel="alternate" hreflang="ar" href="https://www.mehrconsultants.com/mehr_ar_text_only.html">
 
 
 <script>
@@ -21,10 +25,10 @@
         document.documentElement.classList.add("skip-intro");
     }
 </script>
-
-    <link rel="alternate" hreflang="en" href="./index.html">
-    <link rel="alternate" hreflang="ar" href="./mehr_ar_text_only.html">
     <script type="module" src="./js/language.js?v=1"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script defer src="./js/loading_screen.js?v=independent"></script>
+    <script type="application/ld+json" id="mehr-schema">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.mehrconsultants.com/#webpage","url":"https://www.mehrconsultants.com/","inLanguage":"en","name":"Mehr Global Company","isPartOf":{"@id":"https://www.mehrconsultants.com/#website"},"mainEntity":{"@id":"https://www.mehrconsultants.com/#organization"}},{"@type":"WebSite","@id":"https://www.mehrconsultants.com/#website","name":"Mehr Global","url":"https://www.mehrconsultants.com/","inLanguage":["en","ar"],"publisher":{"@id":"https://www.mehrconsultants.com/#organization"}},{"@type":"Organization","@id":"https://www.mehrconsultants.com/#organization","name":"Mehr Global","url":"https://www.mehrconsultants.com/","logo":"https://www.mehrconsultants.com/assets/optimized/mgc_logo_old.png","email":"info@mehrconsultants.com","sameAs":["https://www.linkedin.com/company/mehr-global-consultancy-pvt.-ltd?originalSubdomain=sa","https://www.facebook.com/mehrglobal/"],"address":[{"@type":"PostalAddress","addressCountry":"SA","addressLocality":"Riyadh","streetAddress":"Al Dabab Street","postalCode":"11355"},{"@type":"PostalAddress","addressCountry":"CA","addressLocality":"Toronto","streetAddress":"275 Sammon Avenue, East York, Ontario","postalCode":"M4J 1Z8"},{"@type":"PostalAddress","addressCountry":"AU","addressLocality":"Canberra","streetAddress":"Office No. 308, Level 8, 121 Marcus Clarke Street","postalCode":"2601"},{"@type":"PostalAddress","addressCountry":"IN","addressLocality":"Jaipur","streetAddress":"A-25, Nandpuri, Lane 6, Near Baees Godam, Hawa Sadak","postalCode":"302006"}],"contactPoint":[{"@type":"ContactPoint","areaServed":"SA","telephone":"+966507985330","contactType":"General enquiries"},{"@type":"ContactPoint","areaServed":"SA","telephone":"+966550873619","contactType":"General enquiries"},{"@type":"ContactPoint","areaServed":"CA","telephone":"+14372249095","contactType":"General enquiries"},{"@type":"ContactPoint","areaServed":"AU","telephone":"+61448699419","contactType":"General enquiries"},{"@type":"ContactPoint","areaServed":"IN","telephone":"+919829833394","contactType":"General enquiries"}]}]}</script>
 </head>
 
 
@@ -32,6 +36,16 @@
 <body>
 
 <div id="loader">
+    <script>
+        // Keep a stalled animation dependency from trapping visitors.
+        setTimeout(() => {
+            const overlay = document.getElementById('loader');
+            if (overlay && !overlay.dataset.started) {
+                overlay.remove();
+                document.body.style.overflow = '';
+            }
+        }, 3000);
+    </script>
 
     <div class="loader-words">
 
@@ -81,7 +95,7 @@
 
     <!-- Logo -->
     <a href="#" class="logo">
-        <img src="./assets/mgc_logo_old.png" alt="MG Company">
+        <img src="./assets/optimized/mgc_logo_old.png" alt="MG Company">
     </a>
 
 
@@ -132,7 +146,7 @@
             Services
         </a>
 
-        <a href="#">
+        <a href="#contact_section">
             Contact
         </a>
 
@@ -165,43 +179,6 @@
 
     </div>
 
-
-<!-- Right Content -->
-<div class="hero_contact">
-
-    <div class="hero_contact_card">
-
-        <p class="hero_contact_eyebrow">
-            GET IN TOUCH
-        </p>
-
-        <h2>
-            Whatever the challenge, let’s find the right connection.
-        </h2>
-
-        <div class="hero_contact_actions">
-
-    <a href="#" class="hero_contact_btn">
-        Contact Us
-    </a>
-
-    <a
-        href="https://wa.me/966507985330"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="hero_whatsapp_btn"
-        aria-label="Chat with us on WhatsApp"
-    >
-        <i class="fa-brands fa-whatsapp"></i>
-        <span>WhatsApp</span>
-    </a>
-
-</div>
-
-
-    </div>
-
-</div>
 
 </section>
 
@@ -255,7 +232,7 @@
 <div class="services-grid">
 
     <a class="service-card" href="./services_page/services.html#iso">
-        <img src="./assets/section_imgs/iso_img.webp" alt="ISO certification and quality inspection">
+        <img loading="lazy" decoding="async" src="./assets/section_imgs/iso_img.webp" alt="ISO certification and quality inspection">
         <div class="service-card-content">
             <h3>ISO</h3>
             <p>Internationally recognized standards, certification, and quality management solutions that help organizations improve compliance, efficiency, and performance.</p>
@@ -263,7 +240,7 @@
     </a>
 
     <a class="service-card" href="./services_page/services.html#api">
-        <img src="./assets/section_imgs/api_img.webp" alt="API and business development">
+        <img loading="lazy" decoding="async" src="./assets/section_imgs/api_img.webp" alt="API and business development">
         <div class="service-card-content">
             <h3>API</h3>
             <p>API certification and compliance support for organizations operating across the oil and gas industry.</p>
@@ -271,7 +248,7 @@
     </a>
 
     <a class="service-card" href="./services_page/services.html#it">
-        <img src="./assets/section_imgs/it_img.webp" alt="Information technology services">
+        <img loading="lazy" decoding="async" src="./assets/section_imgs/it_img.webp" alt="Information technology services">
         <div class="service-card-content">
             <h3>IT</h3>
             <p>Practical information technology solutions that help organizations modernize systems, improve efficiency, and support secure digital operations.</p>
@@ -279,7 +256,7 @@
     </a>
 
     <a class="service-card" href="./services_page/services.html#contracting">
-        <img src="./assets/section_imgs/contracting_img.webp" alt="Contracting and project services">
+        <img loading="lazy" decoding="async" src="./assets/section_imgs/contracting_img.webp" alt="Contracting and project services">
         <div class="service-card-content">
             <h3>Contracting</h3>
             <p>Professional contracting and project support services focused on reliable execution, quality standards, and efficient project delivery.</p>
@@ -287,7 +264,7 @@
     </a>
 
     <a class="service-card" href="./services_page/services.html#training">
-        <img src="./assets/section_imgs/training_img.webp" alt="Professional training">
+        <img loading="lazy" decoding="async" src="./assets/section_imgs/training_img.webp" alt="Professional training">
         <div class="service-card-content">
             <h3>Training</h3>
             <p>Professional training programs designed to strengthen capabilities, develop expertise, and improve organizational performance.</p>
@@ -295,7 +272,7 @@
     </a>
 
     <div class="service-card">
-        <img src="./assets/section_imgs/consulting_img.webp" alt="Strategic business consulting">
+        <img loading="lazy" decoding="async" src="./assets/section_imgs/consulting_img.webp" alt="Strategic business consulting">
         <div class="service-card-content">
             <h3>Consulting</h3>
             <p>Strategic and technical consulting that helps organizations solve complex challenges, improve processes, and make informed business decisions.</p>
@@ -303,7 +280,7 @@
     </div>
 
     <a class="service-card" href="./services_page/services.html#design">
-        <img src="./assets/section_imgs/design_img.webp" alt="Strategic business consulting">
+        <img loading="lazy" decoding="async" src="./assets/section_imgs/design_img.webp" alt="Strategic business consulting">
         <div class="service-card-content">
             <h3>Design</h3>
             <p>Creative and professional design solutions that transform ideas into clear, effective, and visually compelling experiences.</p>
@@ -311,7 +288,7 @@
     </a>
 
     <a class="service-card" href="./services_page/services.html#saas">
-        <img src="./assets/section_imgs/saas_img.webp" alt="Strategic business consulting">
+        <img loading="lazy" decoding="async" src="./assets/section_imgs/saas_img.webp" alt="Strategic business consulting">
         <div class="service-card-content">
             <h3>SaaS</h3>
             <p>Practical cloud-based software solutions designed to simplify operations, improve productivity, and support smarter business management.</p>
@@ -346,32 +323,32 @@
 
         <div class="clients-grid">
 
-            <div class="client-card"><img src="./assets/company_logo_icons/royal_commission.png" alt="Royal Commission for Makkah City and Holy Sites"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/scfhs_logo.png" alt="Saudi Commission for Health Specialties"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/am.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/clsr.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/arasco.png" alt="ARASCO"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/inno_sys.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/javatime.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/Advanced-Electronics-Company.png" alt="Advanced Electronics Company"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/tuv_austria.png" alt="TÜV Austria"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/royal_commission.png" alt="Royal Commission for Makkah City and Holy Sites"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/scfhs_logo.png" alt="Saudi Commission for Health Specialties"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/am.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/clsr.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/arasco.png" alt="ARASCO"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/inno_sys.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/javatime.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/Advanced-Electronics-Company.png" alt="Advanced Electronics Company"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/company_logo_icons/tuv_austria.png" alt="TÜV Austria"></div>
 
-            <div class="client-card"><img src="./assets/company_logo_icons/mefc_transparent.png" alt="Middle East Fiber Cable Manufacturing Company"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/total.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/casavia.png" alt="Casavia"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/mitsu_chan.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/nwc.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/rafal.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/Zamil_Steel_Holding_Logo.png" alt="Zamil Steel"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/tobys_estate.jpg" alt="Toby's Estate"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/mefc_transparent.png" alt="Middle East Fiber Cable Manufacturing Company"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/total.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/casavia.png" alt="Casavia"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/mitsu_chan.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/nwc.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/rafal.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/Zamil_Steel_Holding_Logo.png" alt="Zamil Steel"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/tobys_estate.webp" alt="Toby's Estate"></div>
 
-            <div class="client-card"><img src="./assets/company_logo_icons/Logo_Omya.svg" alt="Omya"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/ascend.png" alt="Ascend"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/saptco.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/al_kholi.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/sidco.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/torathuna.png"></div>
-            <div class="client-card"><img src="./assets/company_logo_icons/cenomi_logo.png" alt="Cenomi"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/company_logo_icons/Logo_Omya.svg" alt="Omya"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/ascend.png" alt="Ascend"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/saptco.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/al_kholi.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/sidco.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/torathuna.png"></div>
+            <div class="client-card"><img loading="lazy" decoding="async" src="./assets/optimized/company_logo_icons/cenomi_logo.webp" alt="Cenomi"></div>
 
         </div>
 
@@ -390,7 +367,7 @@
 <section class="stats">
     <!-- Background Image -->
 
-<img
+<img loading="lazy" decoding="async"
         class="stats-map"
         src="./assets/section_imgs/metrics_bg.webp"
         alt=""
@@ -477,9 +454,8 @@
         <!-- Person's DP -->
         <div class="testimonial-person">
 
-            <img
-                src="./assets/mug_shots/fawzi_q.jpg"
-                alt="K.T. Tukol"
+            <img loading="lazy" decoding="async"
+                src="./assets/mug_shots/anonymous.svg" alt=""
             >
 
         </div>
@@ -509,8 +485,8 @@
             <!-- Company Logo -->
             <div class="testimonial-company-logo">
 
-                <img
-                    src="./assets/logo_for_testimonials/st_eng.png"
+                <img loading="lazy" decoding="async"
+                    src="./assets/optimized/logo_for_testimonials/st_eng.png"
                     alt="ST Engineering Saudi Ltd."
                 >
 
@@ -549,9 +525,8 @@
         <!-- Person's DP -->
         <div class="testimonial-person">
 
-            <img
-                src="./assets/mug_shots/fawzi_q.jpg"
-                alt="Fawzi Al Quaid"
+            <img loading="lazy" decoding="async"
+                src="./assets/optimized/mug_shots/fawzi_q.webp" alt="Fawzi Al Quaid"
             >
 
         </div>
@@ -576,8 +551,8 @@
 
             <div class="testimonial-company-logo">
 
-                <img
-                    src="./assets/logo_for_testimonials/spectra.png"
+                <img loading="lazy" decoding="async"
+                    src="./assets/optimized/logo_for_testimonials/spectra.png"
                     alt="Tri Spectrum Co. LTD"
                 >
 
@@ -616,9 +591,8 @@
         <!-- Person's DP -->
         <div class="testimonial-person">
 
-            <img
-                src="./assets/mug_shots/fawzi_q.jpg"
-                alt="Khalid Ghalib Al-Qudsi"
+            <img loading="lazy" decoding="async"
+                src="./assets/mug_shots/anonymous.svg" alt=""
             >
 
         </div>
@@ -643,8 +617,8 @@
 
             <div class="testimonial-company-logo">
 
-                <img
-                    src="./assets/logo_for_testimonials/mea.png"
+                <img loading="lazy" decoding="async"
+                    src="./assets/optimized/logo_for_testimonials/mea.png"
                     alt="Middle East Abrasive Factory"
                 >
 
@@ -683,9 +657,8 @@
         <!-- Person's DP -->
         <div class="testimonial-person">
 
-            <img
-                src="./assets/mug_shots/fawzi_q.jpg"
-                alt="Prof. Ayman A. Abdo"
+            <img loading="lazy" decoding="async"
+                src="./assets/mug_shots/anonymous.svg" alt=""
             >
 
         </div>
@@ -710,8 +683,8 @@
 
             <div class="testimonial-company-logo">
 
-                <img
-                    src="./assets/logo_for_testimonials/shfc.png"
+                <img loading="lazy" decoding="async"
+                    src="./assets/optimized/logo_for_testimonials/shfc.png"
                     alt="Saudi Commission for Health Specialties"
                 >
 
@@ -750,7 +723,7 @@
         <!-- Person's DP -->
         <div class="testimonial-person">
 
-            <img
+            <img loading="lazy" decoding="async"
                 src="./assets/mug_shots/majed_al_harby.webp"
                 alt="Majed Al Harbi"
             >
@@ -778,8 +751,8 @@
 
             <div class="testimonial-company-logo">
 
-                <img
-                    src="./assets/logo_for_testimonials/torathuna.png"
+                <img loading="lazy" decoding="async"
+                    src="./assets/optimized/logo_for_testimonials/torathuna.png"
                     alt="Torathuna Social Responsibility Company"
                 >
 
@@ -833,13 +806,13 @@
         <div class="evolution_logos">
 
             <div class="evolution_card evolution_card-old">
-                <img src="./assets/mg-company-logo.png" alt="MG Company logo">
+                <img data-src="./assets/mg-company-logo.png" alt="MG Company logo">
             </div>
 
             <div class="evolution_arrow">→</div>
 
             <div class="evolution_card evolution_card-dark">
-                <img src="new-logo.png" alt="">
+                <img data-src="new-logo.png" alt="">
                 <span>NEW LOGO</span>
             </div>
 
@@ -861,14 +834,14 @@ PROJECTS
 
     <div class="ventures-carousel" role="region" aria-roledescription="carousel" aria-label="Mehr Global projects">
         <div class="ventures-slides" aria-live="polite">
-            <article class="venture-slide venture-slide--stc is-active" data-venture-slide role="group" aria-roledescription="slide" aria-label="Fibre Duct Laying Project, Al Wajh" aria-hidden="false">
+            <article class="venture-slide venture-slide--stc is-active" data-venture-slide role="group" aria-roledescription="slide" aria-label="OSP, Al Wajh" aria-hidden="false">
                 <div class="venture-slide-visual venture-stc-scene" aria-hidden="true">
-                    <img class="venture-stc-logo" src="./assets/ventures/stc-logo.svg" alt="" width="1000" height="500" decoding="async">
-                    <img class="venture-stc-land" src="./assets/ventures/alwajh-foreground.png" alt="" width="1774" height="887" decoding="async">
+                    <img class="venture-stc-logo" src="./assets/ventures/stc-logo.svg" alt="" width="1000" height="500" decoding="async" loading="lazy">
+                    <img class="venture-stc-land" src="./assets/ventures/alwajh-foreground.png" alt="" width="1774" height="887" decoding="async" loading="lazy">
                 </div>
                 <div class="venture-slide-copy">
                     <span class="venture-slide-kicker">STC / AL WAJH</span>
-                    <h3>Fibre duct<br><em>laying.</em></h3>
+                    <h3 dir="ltr">OSP</h3>
                     <p>Red Sea Highway, Al Wajh</p>
                     <button class="venture-study-trigger" type="button" data-open-venture-study data-venture-index="0" aria-controls="venture-case-study" aria-expanded="false">
                         <span>Explore this project</span><span aria-hidden="true">↗</span>
@@ -925,7 +898,7 @@ PROJECTS
             <article class="venture-slide venture-slide--tower" data-venture-slide role="group" aria-roledescription="slide" aria-label="Four Seasons Hotel renovation at Kingdom Centre Riyadh" aria-hidden="true">
                 <div class="venture-slide-visual venture-tower-scene" aria-hidden="true">
                     <svg class="venture-tower-silhouette" viewBox="0 0 320 560" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M66 0h188l-35 540H101L66 0Zm49 69 8 90c2 21 15 33 37 33s35-12 37-33l8-90h-90Z"/><path fill="currentColor" d="M90 520h140v40H90z"/></svg>
-                    <img class="venture-fs-tree" src="./assets/ventures/four-seasons-tree.svg" alt="" width="667" height="1018" decoding="async">
+                    <img class="venture-fs-tree" src="./assets/ventures/four-seasons-tree.svg" alt="" width="667" height="1018" decoding="async" loading="lazy">
                 </div>
                 <div class="venture-slide-copy">
                     <span class="venture-slide-kicker">FOUR SEASONS / KINGDOM CENTRE</span>
@@ -938,7 +911,7 @@ PROJECTS
 
             <article class="venture-slide venture-slide--qiddiya" data-venture-slide role="group" aria-roledescription="slide" aria-label="FAT Inspection for Qiddiya Sport Park Project" aria-hidden="true">
                 <div class="venture-slide-visual venture-qiddiya-scene" aria-hidden="true">
-                    <img class="venture-qiddiya-logo" src="./assets/ventures/qiddiya-logo.svg" alt="" width="1000" height="1000" decoding="async">
+                    <img class="venture-qiddiya-logo" src="./assets/ventures/qiddiya-logo.svg" alt="" width="1000" height="1000" decoding="async" loading="lazy">
                 </div>
                 <div class="venture-slide-copy">
                     <span class="venture-slide-kicker">QIDDIYA SPORT PARK</span>
@@ -961,23 +934,22 @@ PROJECTS
             <div class="venture-study-layout">
                 <div class="venture-study-gallery" aria-label="STC project site photos">
                     <figure class="venture-study-photo venture-study-photo--hero">
-                        <img src="./assets/ventures/stc-alwajh-excavator-ducts.jpeg" alt="Backhoe and orange ducts at the Al Wajh roadside worksite" loading="lazy" decoding="async">
+                        <img src="./assets/ventures/stc-alwajh-excavator-ducts.webp" alt="Backhoe and orange ducts at the Al Wajh roadside worksite" loading="lazy" decoding="async">
                         <figcaption>01 / SITE OPERATIONS</figcaption>
                     </figure>
                     <figure class="venture-study-photo">
-                        <img src="./assets/ventures/stc-alwajh-duct-trench.jpeg" alt="Two workers beside a trench carrying orange ducts" loading="lazy" decoding="async">
+                        <img src="./assets/ventures/stc-alwajh-duct-trench.webp" alt="Two workers beside a trench carrying orange ducts" loading="lazy" decoding="async">
                         <figcaption>02 / DUCT ROUTE</figcaption>
                     </figure>
                     <figure class="venture-study-photo">
-                        <img src="./assets/ventures/stc-alwajh-excavation-crew.jpeg" alt="Excavator and site crew working along the trench" loading="lazy" decoding="async">
+                        <img src="./assets/ventures/stc-alwajh-excavation-crew.webp" alt="Excavator and site crew working along the trench" loading="lazy" decoding="async">
                         <figcaption>03 / FIELD TEAM</figcaption>
                     </figure>
                 </div>
 
                 <div class="venture-study-content">
                     <span class="venture-study-eyebrow">AL WAJH / RED SEA HIGHWAY</span>
-                    <h3 id="venture-case-study-title">Fibre duct <em>laying.</em></h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+                    <p>The team excavated trenches and installed fibre ducts along the Red Sea Highway in Al Wajh.</p>
                     <div class="venture-study-progress" aria-label="8.2 kilometres of fibre duct laid">
                         <strong>8.2 <span>km</span></strong>
                         <span>Fibre duct laid</span>
@@ -1002,11 +974,11 @@ PROJECTS
                 </div>
                 <div class="venture-view-detail-visual">
                     <figure class="venture-view-detail-photo venture-view-detail-photo--equipment">
-                        <img src="./assets/ventures/view-mall-hvac-equipment.jpeg" alt="Maintenance team working on HVAC equipment at The View Mall" loading="lazy" decoding="async">
+                        <img src="./assets/ventures/view-mall-hvac-equipment.webp" alt="Maintenance team working on HVAC equipment at The View Mall" loading="lazy" decoding="async">
                         <figcaption>01 / EQUIPMENT MAINTENANCE</figcaption>
                     </figure>
                     <figure class="venture-view-detail-photo venture-view-detail-photo--site">
-                        <img src="./assets/ventures/view-mall-hvac-site.jpeg" alt="HVAC maintenance work at The View Mall site" loading="lazy" decoding="async">
+                        <img src="./assets/ventures/view-mall-hvac-site.webp" alt="HVAC maintenance work at The View Mall site" loading="lazy" decoding="async">
                         <figcaption>02 / SITE WORKS</figcaption>
                     </figure>
                 </div>
@@ -1021,8 +993,7 @@ PROJECTS
                 <div class="venture-medical-detail-body">
                     <div class="venture-medical-detail-sample" aria-hidden="true"><span class="venture-medical-detail-drop"></span><span>QUALITY / ANALYSIS</span></div>
                     <div class="venture-medical-detail-notes">
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                        <div class="venture-placeholder">EQUIPMENT PHOTO TO COME</div>
+                        <p>Oil testing helps assess the condition of equipment by checking the oil for signs of wear or contamination.</p>
                     </div>
                 </div>
             </div>
@@ -1042,8 +1013,8 @@ PROJECTS
                     </ul>
                 </div>
                 <div class="venture-stadium-detail-frames">
-                    <figure class="venture-stadium-detail-photo"><img src="./assets/ventures/king-fahad-sports-city-inspection-site.jpeg" alt="Inspection team at the King Fahad Sports Complex work site" loading="lazy" decoding="async"></figure>
-                    <figure class="venture-stadium-detail-photo"><img src="./assets/ventures/king-fahad-sports-city-inspection-team.jpeg" alt="Inspectors examining equipment at King Fahad Sports Complex" loading="lazy" decoding="async"></figure>
+                    <figure class="venture-stadium-detail-photo"><img src="./assets/ventures/king-fahad-sports-city-inspection-site.webp" alt="Inspection team at the King Fahad Sports Complex work site" loading="lazy" decoding="async"></figure>
+                    <figure class="venture-stadium-detail-photo"><img src="./assets/ventures/king-fahad-sports-city-inspection-team.webp" alt="Inspectors examining equipment at King Fahad Sports Complex" loading="lazy" decoding="async"></figure>
                 </div>
             </div>
 
@@ -1059,13 +1030,13 @@ PROJECTS
                 </div>
                 <div class="venture-tower-detail-art">
                     <figure class="venture-tower-detail-photo venture-tower-detail-photo--main">
-                        <img src="./assets/ventures/four-seasons-renovation-works.jpeg" alt="Renovation crew working inside the Four Seasons Hotel" loading="lazy" decoding="async">
+                        <img src="./assets/ventures/four-seasons-renovation-works.webp" alt="Renovation crew working inside the Four Seasons Hotel" loading="lazy" decoding="async">
                     </figure>
                     <figure class="venture-tower-detail-photo">
-                        <img src="./assets/ventures/four-seasons-finishing-works.jpeg" alt="Workers carrying out interior finishing work" loading="lazy" decoding="async">
+                        <img src="./assets/ventures/four-seasons-finishing-works.webp" alt="Workers carrying out interior finishing work" loading="lazy" decoding="async">
                     </figure>
                     <figure class="venture-tower-detail-photo">
-                        <img src="./assets/ventures/four-seasons-work-area.jpeg" alt="Cordoned renovation area at the Four Seasons Hotel" loading="lazy" decoding="async">
+                        <img src="./assets/ventures/four-seasons-work-area.webp" alt="Cordoned renovation area at the Four Seasons Hotel" loading="lazy" decoding="async">
                     </figure>
                 </div>
             </div>
@@ -1085,9 +1056,9 @@ PROJECTS
                 </div>
                 <div class="venture-qiddiya-detail-track">
                     <div class="venture-qiddiya-detail-gallery">
-                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-test-equipment.jpeg" alt="Electrical equipment prepared for factory acceptance testing" loading="lazy" decoding="async"></figure>
-                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-electrical-connections.jpeg" alt="Electrical connections set up for testing" loading="lazy" decoding="async"></figure>
-                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-power-analyzer.jpeg" alt="Power quality analyzer used during testing" loading="lazy" decoding="async"></figure>
+                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-test-equipment.webp" alt="Electrical equipment prepared for factory acceptance testing" loading="lazy" decoding="async"></figure>
+                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-electrical-connections.webp" alt="Electrical connections set up for testing" loading="lazy" decoding="async"></figure>
+                        <figure class="venture-qiddiya-detail-photo"><img src="./assets/ventures/qiddiya-fat-power-analyzer.webp" alt="Power quality analyzer used during testing" loading="lazy" decoding="async"></figure>
                     </div>
                 </div>
             </div>
@@ -1206,9 +1177,9 @@ MIIKU CHAN
  <section class="contact-section" id="contact_section">
 
     <!-- FULL SECTION BACKGROUND -->
-    <img
+    <img loading="lazy" decoding="async"
         class="contact-bg"
-        src="./assets/section_imgs/contact_saudi_riyadh_nightscape.png"
+        src="./assets/optimized/section_imgs/contact_saudi_riyadh_nightscape.webp"
         alt=""
         data-office-background="saudi"
     >
@@ -1363,7 +1334,7 @@ MIIKU CHAN
 
 
                 <a
-                    href="https://wa.me/966507985330"
+                    href="https://wa.me/966534583177"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="whatsapp-button"
@@ -1503,6 +1474,7 @@ MIIKU CHAN
      SUBMIT
 ========================== -->
 
+<p style="color:white;font-size:.85rem;line-height:1.5;margin:0">Formspree processes your details so we can reply to your enquiry. <a href="privacy.html" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">Privacy notice</a></p>
 <div class="submit-wrapper">
 
     <button
@@ -1551,21 +1523,23 @@ MIIKU CHAN
         <!-- BOTTOM LEFT -->
         <div class="footer-bottom">
             <p>© 2026 MEHR Global. All rights reserved.</p>
+            <p>Designed by H</p>
+            <p><a style="color:inherit;text-decoration:underline" href="privacy.html">Privacy notice</a></p>
         </div>
 
 
         <!-- BOTTOM RIGHT -->
         <div class="footer-socials">
 
-    <a href="#" aria-label="LinkedIn">
+    <a href="https://www.linkedin.com/company/mehr-global-consultancy-pvt.-ltd?originalSubdomain=sa" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
         <i class="fa-brands fa-linkedin-in"></i>
     </a>
 
-    <a href="#" aria-label="Facebook">
+    <a href="https://www.facebook.com/mehrglobal/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
         <i class="fa-brands fa-facebook-f"></i>
     </a>
 
-    <a href="#" aria-label="WhatsApp">
+    <a href="https://wa.me/966534583177" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
@@ -1579,10 +1553,10 @@ MIIKU CHAN
 </main>
 
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
 
-<script type="module" src="./js/script.js?v=office-wallpapers"></script>
+
+
+<script type="module" src="./js/script.js?v=performance"></script>
 
 </body>
 
