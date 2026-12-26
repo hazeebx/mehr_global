@@ -3,6 +3,8 @@ import { RINGS } from "../../js/globe-20.js";
 (function () {
 
     let globeRunning = false;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+
 
 
     // ============================================================
@@ -1101,12 +1103,13 @@ import { RINGS } from "../../js/globe-20.js";
         ctx.globalAlpha = 1;
 
 
-        requestAnimationFrame(frame);
-
+        if (reduced.matches) globeRunning = false;
+        else requestAnimationFrame(frame);
     }
+    window.addEventListener('resize', () => {
+        if (reduced.matches) { globeRunning = true; requestAnimationFrame(frame); }
+    });
 
-
-    // ============================================================
     // INITIAL START
     // ============================================================
 

@@ -1,7 +1,4 @@
-
-@import url("hero.css");
-@import url("header.css");
-@import url("about_sections.css?v=core-team-roles");
+@import url("about_sections.css?v=story13");
 
 :root {
   --primary: #050d28;

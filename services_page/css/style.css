@@ -1,7 +1,7 @@
 
 @import url("hero.css?v=hero-globe");
 @import url("header.css");
-@import url("services.css");
+@import url("services.css?v=picker");
 
 :root {
   --primary: #050d28;

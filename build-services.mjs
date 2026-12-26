@@ -47,19 +47,25 @@ ${body}
 </html>
 `)
     }
-    const links = []
-    for (const group of ['iso','it','api','contracting']) {
+    const links = {}
+    for (const group of ['iso','it','api','contracting','consulting']) {
         for (const [key,item] of Object.entries(catalog[group+'Data'])) {
             const pair = [false,true].map(ar=>'services_page/'+catalog.servicePath(group,key,ar))
             const title = translate(item.title)
             const subtitle = translate(item.subtitle)
             const description = translate(item.description)
-            const list = (item.benefits || item.capabilities).map(x=>'<li>'+esc(translate(x))+'</li>').join('\n')
-            links.push(`<a href="./${pair[i].split('/')[1]}">${esc(title)}</a>`)
+            const list = (item.benefits || item.capabilities).map((x,n) => {
+                const heading = esc(translate(x))
+                return item.details
+                    ? '<li><strong>'+heading+'</strong><p>'+esc(translate(item.details[n]))+'</p></li>'
+                    : '<li>'+heading+'</li>'
+            }).join('\n')
+            const context = group === 'consulting' ? '<p>'+t('Mehr Global Company coordinates projects in Saudi Arabia with international sustainability specialists and green technology providers.', 'تنسق مهر جلوبال المشاريع في السعودية بالتعاون مع خبراء دوليين في الاستدامة ومزودي التقنيات الخضراء')+'</p>' : '';
+            (links[group] ??= []).push(`<a href="./${pair[i].split('/')[1]}">${esc(title)}</a>`)
             page(pair,title+' – '+subtitle,description,`<article>
     <h1><bdi>${esc(title)}</bdi></h1>
     <h2>${esc(subtitle)}</h2>
-    <p>${esc(description)}</p>
+    <p>${esc(description)}</p>${context}
     <h2>${item.benefits?t('Benefits','الفوائد'):t('Key capabilities','القدرات الرئيسية')}</h2>
     <ul>${list}</ul>
     <a href="./${services[i].split('/')[1]}#${group}">${t('Explore related services','استكشف الخدمات ذات الصلة')}</a>
@@ -74,14 +80,11 @@ ${body}
         let html = readFileSync(pair[i],'utf8').replace(/\s*<(?:meta name="description"|link rel="(?:canonical|alternate)")[^>]*>/g,'')
         html = html.replace('</title>','</title>\n    '+meta(pair,desc))
         if (pair===services) {
-            html = html.replace(/<details id="service-directory"[\s\S]*?<\/details>\s*/,'')
-            html = html.replace('</main>',`<details id="service-directory" style="margin:2rem 4%;color:#172134">
-    <summary style="cursor:pointer;font-weight:600">${t('Service directory','دليل الخدمات')}</summary>
-    <div style="display:flex;flex-wrap:wrap;gap:1rem;padding-block:1rem">
-        ${links.join('\n        ')}
-    </div>
-</details>
-</main>`)
+            // Keep direct links in the picker before JavaScript builds the interactive rows.
+            for (const [group, entries] of Object.entries(links)) {
+                const list = new RegExp('(<div[^>]*id="' + group + 'List"[^>]*>)[^]*?</div>')
+                html = html.replace(list, (_, open) => open + entries.join('\n') + '</div>')
+            }
         }
         writeFileSync(pair[i],html)
     }
@@ -153,7 +156,7 @@ for (const i of [0,1]) {
         const json = JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')
         writeFileSync(file,html.replace('</head>',()=> '    <script type="application/ld+json" id="mehr-schema">'+json+'</script>\n'+consent+'\n</head>'))
     }
-    for (const group of ['iso','it','api','contracting']) {
+    for (const group of ['iso','it','api','contracting','consulting']) {
         for (const [key,item] of Object.entries(catalog[group+'Data'])) {
             const file = 'services_page/'+catalog.servicePath(group,key,i)
             const id = origin+'services_page/'+catalog.servicePath(group,key,false)+'#service'

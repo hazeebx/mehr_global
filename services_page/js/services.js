@@ -1,5 +1,5 @@
-import * as catalog from "./catalog.js";
-import arabicServiceCopy from "./services-ar-copy.js?v=1";
+import * as catalog from "./catalog.js?v=green";
+import arabicServiceCopy from "./services-ar-copy.js?v=green";
 
 const isArabicServices = document.documentElement.lang === "ar";
 
@@ -26,6 +26,19 @@ const isoData = localizedCatalog(catalog.isoData);
 // ============================================================
 
 const itList = document.getElementById("itList");
+
+function appendServiceRow(list, button, group, key, title) {
+    const row = document.createElement('div');
+    row.className = 'service-picker-row';
+    const link = document.createElement('a');
+    link.href = catalog.servicePath(group, key, isArabicServices);
+    link.className = 'item-arrow';
+    link.textContent = '›';
+    link.title = (isArabicServices ? 'تفاصيل الخدمة — ' : 'Open service page — ') + title;
+    link.setAttribute('aria-label', link.title);
+    row.append(button, link);
+    list.append(row);
+}
 
 function renderItList(filter = "") {
     itList.innerHTML = "";
@@ -55,10 +68,9 @@ function renderItList(filter = "") {
                     <span class="item-code">${item.title}</span>
                     <span class="item-name">${item.subtitle}</span>
                 </span>
-                <span class="item-arrow">›</span>
             `;
 
-            itList.appendChild(button);
+            appendServiceRow(itList, button, 'it', key, item.title);
         });
 
     const first = itList.querySelector(".explorer-item");
@@ -72,7 +84,6 @@ function updateItPanel(key) {
     const item = itData[key];
 
     if (!item) return;
-    document.getElementById("itPage").href = catalog.servicePath("it", key, isArabicServices);
 
     document.querySelectorAll("#itList .explorer-item").forEach(btn => {
         btn.classList.toggle("active", btn.dataset.it === key);
@@ -115,7 +126,6 @@ renderItList();
 // RENDER ISO LIST
 // ============================================================
 
-const isoList = document.getElementById("isoList");
 
 const isoLabels = localizedCatalog({
     "9001": ["◎", "ISO 9001:2015", "Quality Management System"],
@@ -128,89 +138,56 @@ const isoLabels = localizedCatalog({
 
 });
 
-function renderIsoList(filter = "") {
-    isoList.innerHTML = "";
+function setupExplorer(group, items, labels) {
+    const get = suffix => document.getElementById(group + suffix);
+    const list = get('List');
+    const content = list.closest('.explorer').querySelector('.explorer-content');
 
-    Object.entries(isoData)
-        .filter(([key, item]) => {
-            const q = filter.trim().toLowerCase();
-            if (!q) return true;
-
-            return (
-                item.title.toLowerCase().includes(q) ||
-                item.subtitle.toLowerCase().includes(q)
-            );
-        })
-        .forEach(([key, item], index) => {
-
-            const [icon, code, name] = isoLabels[key];
-
-            const button = document.createElement("button");
-
-            button.type = "button";
-            button.className = "explorer-item" + (index === 0 ? " active" : "");
-            button.dataset.iso = key;
-
-            button.innerHTML = `
-                <span class="item-icon">${icon}</span>
-                <span class="item-copy">
-                    <span class="item-code">${code}</span>
-                    <span class="item-name">${name}</span>
-                </span>
-                <span class="item-arrow">›</span>
-            `;
-
-            isoList.appendChild(button);
+    function select(key) {
+        const item = items[key];
+        list.querySelectorAll('button').forEach(button => {
+            const selected = button.dataset.key === key;
+            button.classList.toggle('active', selected);
+            button.setAttribute('aria-pressed', String(selected));
         });
-
-    const first = isoList.querySelector(".explorer-item");
-
-    if (first) {
-        updateIsoPanel(first.dataset.iso);
+        get('Title').textContent = item.title;
+        get('Subtitle').textContent = item.subtitle;
+        get('Description').textContent = item.description;
+        get('Image').src = item.image;
+        get('Image').alt = item.alt || item.title;
+        get('Benefits').innerHTML = (item.benefits || item.capabilities).map(text =>
+            `<div class="check-item"><span class="check">✓</span><span>${text}</span></div>`
+        ).join('');
     }
+
+    function render() {
+        const q = get('Search').value.trim().toLowerCase();
+        list.replaceChildren();
+        for (const [key, item] of Object.entries(items)) {
+            if (![item.title, item.subtitle, ...(item.capabilities || [])].join(' ').toLowerCase().includes(q)) continue;
+            const [icon, code, name] = labels?.[key] || [item.icon, item.title, item.subtitle];
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'explorer-item';
+            button.dataset.key = key;
+            button.innerHTML = `<span class="item-icon">${icon}</span>
+                <span class="item-copy"><span class="item-code">${code}</span>
+                    <span class="item-name">${name}</span></span>`;
+            button.onclick = () => select(key);
+            appendServiceRow(list, button, group, key, item.title);
+        }
+        const first = list.querySelector('button');
+        content.style.display = first ? '' : 'none';
+        if (first) select(first.dataset.key);
+        else list.textContent = isArabicServices ? 'لا توجد نتائج' : 'No results found';
+    }
+
+    get('Search').addEventListener('input', render);
+    render();
 }
 
-function updateIsoPanel(key) {
-    const item = isoData[key];
-
-    if (!item) return;
-    document.getElementById("isoPage").href = catalog.servicePath("iso", key, isArabicServices);
-
-    document.querySelectorAll("#isoList .explorer-item").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.iso === key);
-    });
-
-    document.getElementById("isoTitle").textContent = item.title;
-    document.getElementById("isoSubtitle").textContent = item.subtitle;
-    document.getElementById("isoDescription").textContent = item.description;
-
-    const image = document.getElementById("isoImage");
-    image.src = item.image;
-    image.alt = item.title;
-
-    document.getElementById("isoBenefits").innerHTML =
-        item.benefits
-            .map(text => `
-                <div class="check-item">
-                    <span class="check">✓</span>
-                    <span>${text}</span>
-                </div>
-            `)
-            .join("");
-}
-
-isoList.addEventListener("click", (event) => {
-    const button = event.target.closest(".explorer-item");
-    if (!button) return;
-
-    updateIsoPanel(button.dataset.iso);
-});
-
-document.getElementById("isoSearch").addEventListener("input", (event) => {
-    renderIsoList(event.target.value);
-});
-
-renderIsoList();
+setupExplorer('iso', isoData, isoLabels);
+setupExplorer('consulting', localizedCatalog(catalog.consultingData));
 
 
 // ============================================================
@@ -308,13 +285,9 @@ function renderApiList(filter = "") {
 
                 </span>
 
-                <span class="item-arrow">
-                    ›
-                </span>
-
             `;
 
-            apiList.appendChild(button);
+            appendServiceRow(apiList, button, 'api', key, item.title);
 
         });
 
@@ -342,7 +315,6 @@ function updateApiPanel(key) {
     const item = apiData[key];
 
     if (!item) return;
-    document.getElementById("apiPage").href = catalog.servicePath("api", key, isArabicServices);
 
 
     document
@@ -542,13 +514,9 @@ function renderContractingList(filter = "") {
                     </span>
 
                 </span>
-
-                <span class="item-arrow">
-                    ›
-                </span>
             `;
 
-            contractingList.appendChild(button);
+            appendServiceRow(contractingList, button, 'contracting', key, item.title);
 
         });
 
@@ -580,7 +548,6 @@ function updateContractingPanel(key) {
         contractingData[key];
 
     if (!item) return;
-    document.getElementById("contractingPage").href = catalog.servicePath("contracting", key, isArabicServices);
 
 
     document

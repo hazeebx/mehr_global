@@ -1,14 +1,14 @@
 import "./header.js";
 import "../../js/prefetch_global.js?v=intent";
 
-import "./globe_renderrer.js?v=compact";
+import "./globe_renderrer.js?v=globe2";
 
-const gallery = document.querySelector(".about-gallery-grid");
+const gallery = document.querySelector("main");
 const preview = document.querySelector(".about-gallery-preview");
 const previewPhoto = preview.querySelector(".about-gallery-preview-photo");
 
 gallery.addEventListener("click", event => {
-    const thumbnail = event.target.closest("button")?.querySelector("img");
+    const thumbnail = event.target.closest('button[aria-haspopup="dialog"]')?.querySelector("img");
     if (!thumbnail) return;
 
     const photo = new Image();

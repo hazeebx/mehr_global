@@ -2323,3 +2323,24 @@ body.saas-image-lightbox-open { overflow: hidden; }
     .saas-image-lightbox,
     .saas-image-lightbox-dialog { transition: none; }
 }
+
+.service-picker-row { position: relative; }
+.services-layout .service-picker-row .explorer-item { padding-inline-end: 44px; }
+.services-layout .service-picker-row .item-arrow {
+    position: absolute;
+    inset-inline-end: 0;
+    top: 0;
+    bottom: 0;
+    width: 44px;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 7px;
+}
+.services-layout .service-picker-row .item-arrow:is(:hover, :focus-visible) {
+    color: #ffda80;
+    background: #ffffff14;
+    outline: 1px solid currentColor;
+    outline-offset: -3px;
+}

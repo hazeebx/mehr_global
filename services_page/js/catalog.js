@@ -297,6 +297,77 @@ export const contractingData = {
     }
 };
 
+export const consultingData = {
+    "esg": {
+        "title": "ESG",
+        "subtitle": "Strategy, GHG accounting and reporting",
+        "description": "We help businesses identify their environmental, social and governance priorities, measure greenhouse gas emissions and prepare sustainability reports.",
+        "alt": "Two colleagues reviewing a sustainability report overlooking Riyadh",
+        "icon": "◎",
+        "image": "../assets/consulting/esg.webp",
+        "capabilities": [
+            "ESG strategy and materiality",
+            "GRI and CDP reporting",
+            "Scope 1, 2 and 3 inventories",
+            "Digital carbon management",
+            "Sustainability training"
+        ],
+        "details": [
+            "We assess gaps, consult stakeholders and identify the issues most relevant to the business. We then help teams define policies and performance indicators.",
+            "We help teams organise evidence and prepare sustainability reports and disclosures aligned with applicable frameworks, including GRI and CDP.",
+            "We calculate carbon footprints across operations and supply chains, compile GHG inventories and prepare emissions records for verification.",
+            "Digital dashboards bring together emissions data and supplier performance, automate reporting and help teams monitor changes over time.",
+            "We tailor onsite and online programmes covering ESG, carbon accounting, sustainable finance, reporting, life cycle assessment and net zero strategies."
+        ]
+    },
+    "energy-consulting": {
+        "title": "Energy Consulting",
+        "subtitle": "Energy efficiency and net zero planning",
+        "description": "We model how buildings use energy and compare efficiency upgrades with renewable energy options. The results help project teams set emissions targets and prioritise investments.",
+        "alt": "Rows of solar panels in a desert landscape",
+        "icon": "ϟ",
+        "image": "../assets/consulting/energy-consulting.webp",
+        "capabilities": [
+            "Building energy modelling",
+            "HVAC, lighting and smart controls",
+            "Renewables and passive design",
+            "Net zero roadmaps",
+            "Carbon credits and offsets"
+        ],
+        "details": [
+            "We assess heating, ventilation, cooling and lighting needs and compare alternative designs through energy simulations.",
+            "We assess efficient equipment, smart controls and building management systems (BMS) to reduce energy demand while maintaining occupant comfort.",
+            "We assess renewable energy options and the feasibility of passive systems such as solar chimneys and earth-air tunnels for the local climate.",
+            "We help industrial and commercial organisations set emissions reduction targets and plan changes to energy and resource use in support of Saudi Vision 2030.",
+            "We advise on how carbon credits and offsets fit into a wider decarbonisation plan alongside direct emissions reductions."
+        ]
+    },
+    "environmental-sustainability": {
+        "title": "Environmental Sustainability",
+        "subtitle": "Green buildings and LEED certification support",
+        "description": "We work with owners, architects, engineers and contractors in Saudi Arabia to reduce the environmental impact of buildings, from site planning through LEED submission.",
+        "alt": "Office building with shaded windows and planted terraces",
+        "icon": "◈",
+        "image": "../assets/consulting/environmental-sustainability.webp",
+        "capabilities": [
+            "Sustainable site design",
+            "Water, waste and materials",
+            "Life cycle assessment (LCA)",
+            "Indoor environmental quality",
+            "LEED feasibility and scoring",
+            "Documentation and GBCI review"
+        ],
+        "details": [
+            "We study local climate, transport access and site conditions to guide decisions about shading, insulation, green roofs and daylight.",
+            "We assess water-saving systems, construction and operational waste, and opportunities to use recycled and low-emission materials.",
+            "We compare environmental impacts across a product’s life cycle to guide material selection, reduce waste and identify opportunities for reuse.",
+            "We evaluate indoor air quality, thermal comfort and visual comfort to identify improvements for building occupants.",
+            "For eligible commercial and mixed-use projects, we review designs, prepare a preliminary LEED BD+C scorecard and assess the cost and feasibility of credits, including innovation and regional priority credits.",
+            "We monitor construction, coordinate credit documentation with consultants, review evidence and support submission to Green Business Certification Inc. (GBCI) and responses to review comments."
+        ]
+    }
+};
+
 export function servicePath(group, key, arabic) {
     const slug = /^\d+$/.test(key) ? 'iso-' + key :
         group === 'api' ? 'api-' + key :

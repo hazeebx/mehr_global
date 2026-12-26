@@ -20,11 +20,10 @@
 
     const panel = document.createElement('section')
     panel.id = 'visitor-choice'
-    panel.setAttribute('aria-labelledby', 'visitor-title')
+    panel.setAttribute('aria-label', t('Cookie preferences', 'تفضيلات ملفات تعريف الارتباط'))
     panel.hidden = true
     panel.innerHTML = `
-        <strong id="visitor-title">${t('Optional visitor tracking', 'تتبع الزيارات الاختياري')}</strong>
-        <p>${t('With your permission, Gojiberry uses cookies and visit data to help us identify companies visiting this site. You can decline and still use the entire site.', 'بموافقتك تستخدم Gojiberry ملفات تعريف الارتباط وبيانات الزيارة لمساعدتنا في معرفة الشركات التي تزور موقعنا. يمكنك الرفض واستخدام الموقع بالكامل')}
+        <p>${t('We use optional cookies to understand how businesses engage with our website.', 'نستخدم ملفات تعريف ارتباط اختيارية لفهم كيفية تفاعل الشركات مع موقعنا الإلكتروني')}
         <a href="${privacy.href}">${t('Privacy notice','إشعار الخصوصية')}</a></p>
         <div><button type="button" value="no">${t('Decline','رفض')}</button>
         <button type="button" value="yes">${t('Accept','قبول')}</button></div>`
