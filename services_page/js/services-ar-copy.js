@@ -1,8 +1,14 @@
 export default {
+    "Steel pipe section on a production line": "مقطع أنبوب فولاذي على خط الإنتاج",
+    "Pipelines and process equipment at an oil refinery": "أنابيب ومعدات معالجة في مصفاة نفط",
+    "Stainless steel pipes and industrial valves": "أنابيب وصمامات صناعية من الفولاذ المقاوم للصدأ",
+    "Technician inspecting an outdoor air conditioning unit": "فني يفحص وحدة تكييف خارجية",
+    "Red industrial fire sprinkler pipes and valves": "أنابيب وصمامات حمراء لنظام رشاشات الحريق الصناعي",
+    "Technician working on a solar panel": "فني يعمل على لوح للطاقة الشمسية",
+
     "ESG": "ESG",
     "Strategy, GHG accounting and reporting": "الاستراتيجية وحصر انبعاثات غازات الدفيئة (GHG) وإعداد التقارير",
     "We help businesses identify their environmental, social and governance priorities, measure greenhouse gas emissions and prepare sustainability reports.": "نساعد الشركات على تحديد أولوياتها البيئية والاجتماعية والحوكمة وقياس انبعاثات غازات الدفيئة وإعداد تقارير الاستدامة",
-    "Two colleagues reviewing a sustainability report overlooking Riyadh": "زميلان يراجعان تقرير الاستدامة في مكتب يطل على الرياض",
     "ESG strategy and materiality": "استراتيجية الاستدامة والأهمية النسبية",
     "We assess gaps, consult stakeholders and identify the issues most relevant to the business. We then help teams define policies and performance indicators.": "نقيّم الفجوات ونتشاور مع أصحاب المصلحة لتحديد القضايا الأكثر أهمية للمؤسسة ثم نساعد فرق العمل على وضع السياسات ومؤشرات الأداء",
     "GRI and CDP reporting": "تقارير GRI وإفصاحات CDP",
@@ -16,7 +22,6 @@ export default {
     "Energy Consulting": "استشارات الطاقة",
     "Energy efficiency and net zero planning": "كفاءة الطاقة والتخطيط للحياد الصفري",
     "We model how buildings use energy and compare efficiency upgrades with renewable energy options. The results help project teams set emissions targets and prioritise investments.": "نضع نماذج لاستهلاك الطاقة في المباني ونقارن تحسينات الكفاءة بخيارات الطاقة المتجددة لمساعدة فرق المشاريع على تحديد أهداف خفض الانبعاثات وترتيب أولويات الاستثمار",
-    "Rows of solar panels in a desert landscape": "صفوف من الألواح الشمسية في منطقة صحراوية",
     "Building energy modelling": "نمذجة استهلاك الطاقة",
     "We assess heating, ventilation, cooling and lighting needs and compare alternative designs through energy simulations.": "نقيّم احتياجات التدفئة والتهوية والتبريد والإضاءة ونقارن بدائل التصميم باستخدام محاكاة استهلاك الطاقة",
     "HVAC, lighting and smart controls": "التكييف والإضاءة والتحكم الذكي",
@@ -30,7 +35,6 @@ export default {
     "Environmental Sustainability": "الاستدامة البيئية",
     "Green buildings and LEED certification support": "المباني الخضراء ودعم الحصول على شهادة LEED",
     "We work with owners, architects, engineers and contractors in Saudi Arabia to reduce the environmental impact of buildings, from site planning through LEED submission.": "نعمل مع الملاك والمعماريين والمهندسين والمقاولين في السعودية للحد من الأثر البيئي للمباني من تخطيط الموقع حتى تقديم طلب شهادة LEED",
-    "Office building with shaded windows and planted terraces": "مبنى مكاتب بنوافذ مظللة وشرفات مزروعة",
     "Sustainable site design": "التصميم المستدام للموقع",
     "We study local climate, transport access and site conditions to guide decisions about shading, insulation, green roofs and daylight.": "ندرس المناخ المحلي وسهولة الوصول إلى وسائل النقل وظروف الموقع لتوجيه قرارات التظليل والعزل والأسطح الخضراء والإضاءة الطبيعية",
     "Water, waste and materials": "المياه والنفايات والمواد",
@@ -184,5 +188,15 @@ export default {
     "Oil & Gas Support Facilities": "مرافق دعم النفط والغاز",
     "Logistics & Warehousing Centers": "المراكز اللوجستية والمستودعات",
     "ISO 9001:2015 is the internationally recognized standard for quality management systems (QMS). It helps organizations improve performance, meet customer expectations and demonstrate their commitment to quality.": "المواصفة ISO 9001:2015 معيار دولي لنظم إدارة الجودة. تساعد المؤسسات على تحسين أدائها وتلبية توقعات العملاء وإظهار التزامها بالجودة.",
-    "API Monogram": "علامة API"
+    "API Monogram": "علامة API",
+    "Worker measuring a steel beam with a caliper": "عامل يقيس عارضة فولاذية باستخدام قدم قياس",
+    "Medical equipment and monitors in a hospital room": "معدات وشاشات طبية في غرفة بالمستشفى",
+    "Aerial view of a wastewater treatment facility": "منظر جوي لمنشأة معالجة مياه الصرف الصحي",
+    "Laboratory technician using a pipette": "فني مختبر يستخدم ماصة",
+    "Gloved hands handling products on a production line": "أيدٍ ترتدي قفازات تتعامل مع منتجات على خط إنتاج",
+    "Team monitoring screens in a control room": "فريق يراقب الشاشات في غرفة تحكم",
+    "Factory worker wearing a hard hat and safety vest": "عامل في مصنع يرتدي خوذة وسترة سلامة",
+    "Industrial stacks releasing white plumes into the air": "مداخن صناعية تطلق سحباً بيضاء في الهواء",
+    "Solar panels in an arid landscape": "ألواح شمسية في منطقة قاحلة",
+    "High-rise building with planted terraces": "مبنى شاهق بمدرجات مزروعة"
 };

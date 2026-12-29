@@ -1,5 +1,5 @@
-import * as catalog from "./catalog.js?v=green";
-import arabicServiceCopy from "./services-ar-copy.js?v=green";
+import * as catalog from "./catalog.js?v=servicesphotos1";
+import arabicServiceCopy from "./services-ar-copy.js?v=servicesphotos1";
 
 const isArabicServices = document.documentElement.lang === "ar";
 
@@ -95,7 +95,7 @@ function updateItPanel(key) {
 
     const image = document.getElementById("itImage");
     image.src = item.image;
-    image.alt = item.title;
+    image.alt = item.alt || item.title;
 
     document.getElementById("itCapabilities").innerHTML =
         item.capabilities
@@ -345,7 +345,7 @@ function updateApiPanel(key) {
         document.getElementById("apiImage");
 
     image.src = item.image;
-    image.alt = item.title;
+    image.alt = item.alt || item.title;
 
 
     document.getElementById("apiCapabilities")
@@ -587,7 +587,7 @@ function updateContractingPanel(key) {
 
     image.src = item.image;
 
-    image.alt = item.title;
+    image.alt = item.alt || item.title;
 
 
     document
@@ -670,7 +670,7 @@ const masterTabs = document.querySelectorAll(".master-tab");
 const servicePanels = document.querySelectorAll(".service-panel");
 const servicesBrowser = document.querySelector(".services-layout");
 
-function showService(service) {
+function showService(service, scroll = true) {
     const targetTab = [...masterTabs].find(tab => tab.dataset.service === service);
 
     if (!targetTab || targetTab.disabled) return;
@@ -690,7 +690,7 @@ function showService(service) {
     });
 
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    servicesBrowser?.scrollIntoView({ behavior: reduceMotion ? "instant" : "smooth" });
+    if (scroll) servicesBrowser?.scrollIntoView({ behavior: reduceMotion ? "instant" : "smooth" });
 }
 
 masterTabs.forEach(tab => {
@@ -707,15 +707,14 @@ masterTabs.forEach(tab => {
 
 function showServiceFromHash() {
     const service = window.location.hash.slice(1);
+    const valid = [...masterTabs].some(tab => tab.dataset.service === service && !tab.disabled);
 
-    if (
-        service &&
-        [...masterTabs].some(tab => tab.dataset.service === service && !tab.disabled)
-    ) {
+    if (valid) {
         showService(service);
+    } else {
+        showService("iso", false);
     }
 }
-
 showServiceFromHash();
 
 window.addEventListener("hashchange", showServiceFromHash);

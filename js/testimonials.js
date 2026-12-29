@@ -432,6 +432,19 @@ if (stack && window.gsap) {
     cards.forEach(card => {
 
 
+        const resumeAfterHover = event => {
+            if (event.pointerType === "touch" || !paused) return;
+            paused = false;
+            startAutoCycle();
+        };
+
+        card.addEventListener("pointerenter", event => {
+            if (event.pointerType === "touch" || card !== cards[currentIndex]) return;
+            paused = true;
+            stopAutoCycle();
+        });
+        card.addEventListener("pointerleave", resumeAfterHover);
+        card.addEventListener("pointercancel", resumeAfterHover);
         /* --------------------------
            MOUSE MOVE
         -------------------------- */

@@ -60,8 +60,8 @@ export const isoData = {
         subtitle: "Quality Management System",
         description:
             "ISO 9001:2015 is the internationally recognized standard for quality management systems (QMS). It helps organizations improve performance, meet customer expectations and demonstrate their commitment to quality.",
-        image:
-            "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/9001.webp",
+        "alt": "Worker measuring a steel beam with a caliper",
         benefits: [
             "Improves customer satisfaction and loyalty",
             "Increases credibility and market opportunities",
@@ -77,8 +77,8 @@ export const isoData = {
         subtitle: "Environmental Management System",
         description:
             "A framework for managing environmental responsibilities in a systematic way while supporting operational improvement and stronger environmental performance.",
-        image:
-            "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/14001.webp",
+        "alt": "Aerial view of a wastewater treatment facility",
         benefits: [
             "Improves environmental performance",
             "Supports regulatory compliance",
@@ -94,8 +94,8 @@ export const isoData = {
         subtitle: "Occupational Health & Safety",
         description:
             "A management system framework focused on improving occupational health and safety performance and reducing workplace risk.",
-        image:
-            "https://images.unsplash.com/photo-1581091215367-59ab6ad3c27f?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/45001.webp",
+        "alt": "Factory worker wearing a hard hat and safety vest",
         benefits: [
             "Reduces workplace risks",
             "Strengthens safety processes",
@@ -111,8 +111,8 @@ export const isoData = {
         subtitle: "Medical Devices QMS",
         description:
             "A quality management system framework for organizations involved in the design, production and lifecycle support of medical devices.",
-        image:
-            "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/13485.webp",
+        "alt": "Medical equipment and monitors in a hospital room",
         benefits: [
             "Supports consistent quality",
             "Improves traceability",
@@ -128,8 +128,8 @@ export const isoData = {
         subtitle: "Laboratory Management System",
         description:
             "A framework for laboratory competence, consistent testing and dependable measurement practices.",
-        image:
-            "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/17025.webp",
+        "alt": "Laboratory technician using a pipette",
         benefits: [
             "Demonstrates laboratory competence",
             "Improves testing consistency",
@@ -145,8 +145,8 @@ export const isoData = {
         subtitle: "Food Safety Management System",
         description:
             "A management system approach for organizations involved in the food chain to manage food safety hazards systematically.",
-        image:
-            "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/22000.webp",
+        "alt": "Gloved hands handling products on a production line",
         benefits: [
             "Strengthens food safety controls",
             "Supports regulatory compliance",
@@ -162,8 +162,8 @@ export const isoData = {
         subtitle: "Business Continuity Management System",
         description:
             "A management system framework that helps organizations prepare for, respond to and recover from disruptive incidents while maintaining critical business operations.",
-        image:
-            "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/22301.webp",
+        "alt": "Team monitoring screens in a control room",
         benefits: [
             "Strengthens business resilience",
             "Improves preparedness for disruptions",
@@ -187,8 +187,8 @@ export const apiData = {
         subtitle: "Quality Management System",
         description:
             "API Spec Q1 is a quality management system standard designed for organizations manufacturing products for the petroleum and natural gas industry. It provides a structured framework for quality, operational control and continual improvement.",
-        image:
-            "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/q1.webp",
+        alt: "Steel pipe section on a production line",
         icon: "◈",
         capabilities: [
             "Quality management system implementation",
@@ -206,8 +206,8 @@ export const apiData = {
         subtitle: "Service Supply Organization QMS",
         description:
             "API Spec Q2 provides a quality management system framework for organizations involved in service-related activities within the petroleum and natural gas industry.",
-        image:
-            "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/q2.webp",
+        alt: "Pipelines and process equipment at an oil refinery",
         icon: "◇",
         capabilities: [
             "Service quality management",
@@ -225,8 +225,8 @@ export const apiData = {
         subtitle: "Product Certification",
         description:
             "The API Monogram Program supports manufacturers seeking recognition that their products conform to applicable API specifications and quality requirements.",
-        image:
-            "https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/monogram.webp",
+        alt: "Stainless steel pipes and industrial valves",
         icon: "◎",
         capabilities: [
             "API Monogram certification support",
@@ -246,8 +246,8 @@ export const contractingData = {
         subtitle: "Heating, Ventilation & Air Conditioning",
         description:
             "Integrated HVAC maintenance services focused on reliable system performance, energy efficiency and long-term equipment reliability across critical facilities.",
-        image:
-            "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/hvac.webp",
+        alt: "Technician inspecting an outdoor air conditioning unit",
         icon: "❄",
         capabilities: [
             "Preventive maintenance",
@@ -265,8 +265,8 @@ export const contractingData = {
         subtitle: "Fire Safety & Protection",
         description:
             "Comprehensive fire protection maintenance designed to keep critical safety systems operational, compliant and ready to respond when required.",
-        image:
-            "https://images.unsplash.com/photo-1586864387789-628af9feed72?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/fireProtection.webp",
+        alt: "Red industrial fire sprinkler pipes and valves",
         icon: "♨",
         capabilities: [
             "Fire pump testing & inspection",
@@ -282,8 +282,8 @@ export const contractingData = {
         subtitle: "Solar Energy & Performance",
         description:
             "Solar system services covering design, installation, maintenance and performance optimization to support reliable and efficient energy generation.",
-        image:
-            "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=85",
+        image: "../assets/services/solar.webp",
+        alt: "Technician working on a solar panel",
         icon: "☀",
         capabilities: [
             "Solar plant design & engineering",
@@ -302,9 +302,9 @@ export const consultingData = {
         "title": "ESG",
         "subtitle": "Strategy, GHG accounting and reporting",
         "description": "We help businesses identify their environmental, social and governance priorities, measure greenhouse gas emissions and prepare sustainability reports.",
-        "alt": "Two colleagues reviewing a sustainability report overlooking Riyadh",
+        "alt": "Industrial stacks releasing white plumes into the air",
         "icon": "◎",
-        "image": "../assets/consulting/esg.webp",
+        "image": "../assets/services/esg.webp",
         "capabilities": [
             "ESG strategy and materiality",
             "GRI and CDP reporting",
@@ -324,9 +324,9 @@ export const consultingData = {
         "title": "Energy Consulting",
         "subtitle": "Energy efficiency and net zero planning",
         "description": "We model how buildings use energy and compare efficiency upgrades with renewable energy options. The results help project teams set emissions targets and prioritise investments.",
-        "alt": "Rows of solar panels in a desert landscape",
+        "alt": "Solar panels in an arid landscape",
         "icon": "ϟ",
-        "image": "../assets/consulting/energy-consulting.webp",
+        "image": "../assets/services/energy-consulting.webp",
         "capabilities": [
             "Building energy modelling",
             "HVAC, lighting and smart controls",
@@ -346,9 +346,9 @@ export const consultingData = {
         "title": "Environmental Sustainability",
         "subtitle": "Green buildings and LEED certification support",
         "description": "We work with owners, architects, engineers and contractors in Saudi Arabia to reduce the environmental impact of buildings, from site planning through LEED submission.",
-        "alt": "Office building with shaded windows and planted terraces",
+        "alt": "High-rise building with planted terraces",
         "icon": "◈",
-        "image": "../assets/consulting/environmental-sustainability.webp",
+        "image": "../assets/services/environmental-sustainability.webp",
         "capabilities": [
             "Sustainable site design",
             "Water, waste and materials",

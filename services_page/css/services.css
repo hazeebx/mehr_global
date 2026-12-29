@@ -2398,3 +2398,43 @@ body.saas-image-lightbox-open { overflow: hidden; }
     .services-layout .section-title {font-size:13px}
     .services-layout .consultation-card p {font-size:14px}
 }
+/* Readable service details */
+.services-layout .service-panel:is([data-panel="iso"],[data-panel="contracting"],[data-panel="it"],[data-panel="api"],[data-panel="consulting"]) {
+    --service-body-size: 1rem;
+}
+.services-layout .service-panel:is([data-panel="iso"],[data-panel="contracting"],[data-panel="it"],[data-panel="api"],[data-panel="consulting"]) .content-top > div > p {
+    font-size: var(--service-body-size);
+    line-height: 1.65;
+}
+.services-layout .service-panel:is([data-panel="iso"],[data-panel="contracting"],[data-panel="it"],[data-panel="api"],[data-panel="consulting"]) .content-top h3 {
+    font-size: 1.0625rem;
+    line-height: 1.4;
+}
+.services-layout .service-panel:is([data-panel="iso"],[data-panel="contracting"],[data-panel="it"],[data-panel="api"],[data-panel="consulting"]) .section-title {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+.services-layout .service-panel:is([data-panel="iso"],[data-panel="contracting"],[data-panel="it"],[data-panel="api"],[data-panel="consulting"]) .check-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+    gap: 12px 20px;
+}
+.services-layout .service-panel:is([data-panel="iso"],[data-panel="contracting"],[data-panel="it"],[data-panel="api"],[data-panel="consulting"]) .check-item {
+    font-size: .9375rem;
+    line-height: 1.5;
+    min-width: 0;
+}
+.services-layout .service-panel:is([data-panel="iso"],[data-panel="contracting"],[data-panel="it"],[data-panel="api"],[data-panel="consulting"]) .check {
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    margin-top: 1px;
+}
+.services-layout .service-panel:is([data-panel="it"],[data-panel="api"]) .content-bottom {
+    grid-template-columns: minmax(0, 1fr);
+}
+.services-layout .service-panel:is([data-panel="iso"],[data-panel="contracting"],[data-panel="it"],[data-panel="api"],[data-panel="consulting"]) .consultation-card p {
+    font-size: .9375rem;
+    line-height: 1.55;
+}
